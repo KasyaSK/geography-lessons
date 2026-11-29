@@ -1,0 +1,7 @@
+---
+export const prerender = false;
+const exam = Astro.params.exam || '';
+const allowed = ['05-pryroda','06-geo','07-geo','08-geo','08-prof','09-geo','09-prof','10-geo','11-geo','teacher','all'];
+if (!allowed.includes(exam)) return new Response('Сторінку не знайдено',{status:404});
+---
+<!doctype html><html lang="uk"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><meta name="author" content="Скринченко К.А. · Василівський ліцей «Сузір’я»"/><title>II чверть · Комплексні контрольні</title><link rel="stylesheet" href="/quarter2-assets/style.css"/><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="anonymous"/><script is:inline src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="anonymous" defer></script></head><body data-exam={exam}><header><strong>СУЗІР’Я · КОНТРОЛЬНІ 2026/27</strong><nav><a class="btn" href="/quarter2/all">Учнівські роботи</a><a class="btn" href="/quarter2/teacher">Вчительський журнал</a></nav></header><main id="app"><section class="hero"><h1>Завантаження контрольної</h1><p>Підключення до сервера…</p></section></main><footer>Автор: Скринченко К.А. · Василівський ліцей «Сузір’я»</footer><script is:inline src="/quarter2-assets/app.js" defer></script></body></html>
