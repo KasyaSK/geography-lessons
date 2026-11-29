@@ -11,3 +11,5 @@
 
 /* Illustrated covers: preserve the complete scene at every viewport. */
 .intro-art{background:#edf6ef;padding:0;align-items:center;justify-content:center}.intro-art img{width:100%;height:auto;min-height:0;max-height:none;aspect-ratio:5/3;object-fit:contain;display:block}.intro-cover{align-items:center}.intro-copy{align-self:stretch}.intro-art{align-self:stretch}@media(max-width:850px){.intro-art img{height:auto;max-height:none;min-height:0;object-fit:contain}.intro-cover{align-items:stretch}}
+
+.open-label{font-weight:650;font-size:14px;color:#5e497f;background:#f4eefb;padding:10px 12px;border-radius:9px;margin:12px 0}.open-answer{resize:vertical;min-height:125px;line-height:1.65;border-color:#c9bde0;background:#fdfbff}.open-review{border-color:#b7a4d7;background:#faf7ff}.pending-label{background:#fff1d5;color:#77551b;border-radius:10px;padding:10px 14px;font-weight:700;margin:12px 0}.metric-grid{grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:850px){.metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
