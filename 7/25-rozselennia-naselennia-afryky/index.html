@@ -176,4 +176,4 @@ function grade(){if(document.getElementById('test').classList.contains('locked')
 
 ;(()=>{const old=grade;window.grade=function(){let v=old.apply(this,arguments);const test=document.getElementById('test'),box=document.getElementById('scoreBox');if(test&&!test.classList.contains('locked')&&Array.from({length:10},(_,i)=>document.querySelector('input[name=q'+(i+1)+']:checked')).every(Boolean)){let p=document.createElement('p');p.className='a7-result-identity';box.querySelector('.a7-result-identity')?.remove();p.textContent=document.getElementById('surname').value.trim()+' '+document.getElementById('name').value.trim()+' • '+document.getElementById('klass').value+' • урок №26 • '+new Date().toLocaleString('uk-UA')+' • зробіть скриншот';box.append(p);}return v;}})();</script>
 <script src="https://kasyask.github.io/geography-lessons/assets/textbook-access.js?v=20260911-ebook" data-textbook-access="global"></script>
-</body></html>
+<script src="../../assets/lesson-discovery-data.js?v=20261129"></script><script src="../../assets/lesson-discovery-studio.js?v=20261129"></script></body></html>
