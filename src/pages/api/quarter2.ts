@@ -2,10 +2,10 @@ import type { APIRoute } from 'astro';
 import { bank, current } from '../../lib/quarter2-bank-v3';
 import { dbFrom, json, sameOrigin, hashToken } from '../../lib/core';
 export const prerender=false;
-const SALT='103a4a4cbfc51937d538673386461edf', HASH='1ffcc6408a72c6f7a1d7a5ecb2875b7db219a8be1d676b1ac41b3c2eb5d2b471';
+const SALT='103a4a4cbfc51937d538673386461edf', HASH='1956e63563ff8f7cdf4225905d84569d5b701f4d7587e067cb9e789e5c5d9a25';
 const enc=new TextEncoder();
 function hex(s:string){return Uint8Array.from(s.match(/../g)||[],x=>parseInt(x,16))}
-async function passwordOK(pw:string){if(pw.length<16||pw.length>100)return false;const key=await crypto.subtle.importKey('raw',enc.encode(pw),'PBKDF2',false,['deriveBits']);const bits=new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:hex(SALT),iterations:150000},key,256));const expected=hex(HASH);let diff=0;for(let i=0;i<bits.length;i++)diff|=bits[i]^expected[i];return diff===0}
+async function passwordOK(pw:string){if(pw.length<16||pw.length>100)return false;const key=await crypto.subtle.importKey('raw',enc.encode(pw),'PBKDF2',false,['deriveBits']);const bits=new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:hex(SALT),iterations:50000},key,256));const expected=hex(HASH);let diff=0;for(let i=0;i<bits.length;i++)diff|=bits[i]^expected[i];return diff===0}
 async function init(db:any){
  await db.prepare("CREATE TABLE IF NOT EXISTS quarter2_attempts (id TEXT PRIMARY KEY, exam TEXT NOT NULL, full_name TEXT NOT NULL, class_name TEXT NOT NULL, answers TEXT NOT NULL, marks TEXT NOT NULL, automatic_marks TEXT NOT NULL, total INTEGER NOT NULL, grade INTEGER NOT NULL, groups_json TEXT NOT NULL, duration INTEGER NOT NULL, submitted_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP, note TEXT NOT NULL DEFAULT '')").run();
  await db.prepare("CREATE TABLE IF NOT EXISTS quarter2_sessions (token_hash TEXT PRIMARY KEY, expires_at TEXT NOT NULL)").run();
@@ -50,5 +50,5 @@ export const POST:APIRoute=async({request,locals})=>{
  const row=await db.prepare("SELECT exam,full_name,class_name,answers,total,grade,groups_json,submitted_at FROM quarter2_attempts WHERE id=?").bind(id).first();
  if(!row||row.exam!==e.id||row.full_name!==name||row.class_name!==cls||row.answers!==answers)return json({error:'Конфлікт ідентифікатора спроби'},409);
  return json({saved:true,grade:row.grade,total:row.total,groups:JSON.parse(row.groups_json),submittedAt:row.submitted_at});
- }catch(e){console.error('quarter2 request failed');return json({error:'Сервер не підтвердив запис. Не закривайте сторінку; повторіть спробу.'},503)}
+ }catch(e){console.error('quarter2 request failed',e instanceof Error?e.name:'UnknownError');return json({error:b?.action==='login'?'Помилка серверної авторизації. Повторіть вхід.':'Сервер не підтвердив запис. Не закривайте сторінку; повторіть спробу.'},503)}
 };
