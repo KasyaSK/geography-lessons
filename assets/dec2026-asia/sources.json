@@ -1,0 +1,54 @@
+[
+  {
+    "asset": "tokyo.webp",
+    "source": "https://science.nasa.gov/earth/earth-observatory/turning-on-the-lights-in-tokyo-148728/",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/148000/148728/iss064e015098.jpg?w=720&h=480&fit=clip",
+    "credit": [
+      "Astronaut photograph ISS064-E-15098 was acquired on December 23, 2020, with a Nikon D5 digital camera using a 400 millimeter focal length and is provided by the ISS Crew Earth Observations Facility and the Earth Science and Remote Sensing Unit, Johnson Space Center. The image was taken by a member of the Expedition 64 crew . The image has been cropped and enhanced to improve contrast, and lens artifacts have been removed. The International Space Station Program supports the laboratory as part of the ISS National Lab to help astronauts take pictures of Earth that will be of the greatest value to scientists and the public, and to make those images freely available on the Internet. Additional images taken by astronauts and cosmonauts can be viewed at the NASA/JSC Gateway to Astronaut Photography of Earth . Caption by Alex Stoken, Jacobs, JETS Contract at NASA-JSC."
+    ],
+    "size": [
+      720,
+      480
+    ],
+    "sha256": "2b01736523ee94bf323725d1df28164115bd6810b2e03a2dbad9fb5cbaff13a9"
+  },
+  {
+    "asset": "singapore.webp",
+    "source": "https://science.nasa.gov/earth/earth-observatory/singapore-and-malaysia-at-night-154170/",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/154000/154170/iss070e-080842.jpg?w=720&h=600&fit=clip",
+    "credit": [
+      "Astronaut photograph ISS070-E-80842 was acquired on January 26, 2024, with a Nikon D5 digital camera using a focal length of 116 millimeters. It is provided by the ISS Crew Earth Observations Facility and the Earth Science and Remote Sensing Unit, Johnson Space Center. The image was taken by a member of the Expedition 70 crew . The International Space Station Program supports the laboratory as part of the ISS National Lab to help astronauts take pictures of Earth that will be of the greatest value to scientists and the public, and to make those images freely available on the Internet. Additional images taken by astronauts and cosmonauts can be viewed at the NASA/JSC Gateway to Astronaut Photography of Earth . Caption by Sara Schmidt, GeoControl Systems, JETS II Contract at NASA-JSC, and Randall Walker, University of Texas at El Paso, JETS II Contract at NASA-JSC."
+    ],
+    "size": [
+      720,
+      600
+    ],
+    "sha256": "d675e6242c93d966de439220e8cc673935ef9b1e5e4c7caeb197a1ea629b1d8f"
+  },
+  {
+    "asset": "mekong.webp",
+    "source": "https://science.nasa.gov/earth/earth-observatory/flooding-on-the-mekong-river-13982/",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/13000/13982/terra_mekong_21sep04.jpg?w=540&h=543&fit=clip",
+    "credit": [
+      "NASA image created by Jesse Allen, Earth Observatory using data obtained from the MODIS Rapid Response team."
+    ],
+    "size": [
+      540,
+      543
+    ],
+    "sha256": "b00e2f9a1257653e5095b07ff29e330441414cc8b98351b5e120b94a6ef402d7"
+  },
+  {
+    "asset": "busan.webp",
+    "source": "https://science.nasa.gov/earth/earth-observatory/decades-of-growth-at-port-of-busan-92703/",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/92000/92703/portbusan_oli_2017320.jpg?w=720&h=480&fit=clip",
+    "credit": [
+      "NASA Earth Observatory images by Lauren Dauphin, using Landsat data from the U.S. Geological Survey . Story by Adam Voiland."
+    ],
+    "size": [
+      720,
+      480
+    ],
+    "sha256": "ff3ac0c51d01b43644a419353587def8d0cbfe64510b50e91d7e38091998a68c"
+  }
+]
