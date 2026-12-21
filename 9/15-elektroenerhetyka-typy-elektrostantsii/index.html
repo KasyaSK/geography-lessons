@@ -24,4 +24,5 @@ $('q1').onchange=()=>{$('f1').textContent=$('q1').selectedIndex===2?'Так! В�
 $('factory').onchange=()=>{$('factoryfeedback').textContent=$('factory').value==='Б'?'Так: електрика та порт знижують витрати.':'Підказка: алюміній потребує багато електрики, а глинозем привозять.'};
 function balance(){let b=+$('base').value,w=+$('wind').value,t=b+w;$('bv').textContent=b+' МВт';$('wv').textContent=w+' МВт';$('bar').style.width=t/160*100+'%';$('balance').textContent='Генерація '+t+' МВт. '+(t===100?'Баланс досягнуто!':t<100?'Дефіцит '+(100-t)+' МВт':'Надлишок '+(t-100)+' МВт')};$('base').oninput=$('wind').oninput=balance;balance();
 $('report').onclick=()=>save('geo9-zvit.txt',['Учень: '+$('student').value+' '+$('class').value,'Карта: '+marks.map(m=>stations[m.i][0]).join(', '),'ГЕС: '+$('mapreason').value,'Франція / Німеччина (2024): '+$('fr').value+' / '+$('de').value,'Висновок: '+$('worldreason').value,'Завод: '+$('factory').value,'Чинники: '+$('metalreason').value,$('balance').textContent].join('\n'),'text/plain;charset=utf-8');
-</script></body></html>
+</script><script src="https://kasyask.github.io/geography-lessons/assets/textbook-access.js?v=20260911-ebook" data-textbook-access="global"></script>
+</body></html>
