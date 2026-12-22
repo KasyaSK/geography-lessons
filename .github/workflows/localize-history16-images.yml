@@ -1,0 +1,53 @@
+name: Localize history lesson 16 images
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/localize-history16-images.yml'
+permissions:
+  contents: write
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python - <<'PY'
+          import pathlib,re,urllib.request,urllib.parse,json,html,time
+          p=pathlib.Path('history/7/16-serednovichna-torhivlia-miske-samovriaduvannia/index.html')
+          s=p.read_text()
+          folder=p.parent/'media'
+          folder.mkdir(exist_ok=True)
+          def get(url):
+              req=urllib.request.Request(url,headers={'User-Agent':'GeographyLessons/1.0 (https://github.com/KasyaSK/geography-lessons)'})
+              with urllib.request.urlopen(req,timeout=40) as r:
+                  return r.read()
+          def replace(m):
+              tag=m.group()
+              src=re.search(r'\bsrc="(https://[^"]+)"',tag)
+              if not src or 'wikimedia.org' not in src[1]: return tag
+              url=src[1]
+              name=urllib.parse.unquote(url.split('/')[-2] if '/thumb/' in url else url.split('/')[-1])
+              try:
+                  q=urllib.parse.urlencode({'action':'query','titles':'File:'+name,'prop':'imageinfo','iiprop':'url|extmetadata','iiurlwidth':800,'format':'json'})
+                  info=next(iter(json.loads(get('https://commons.wikimedia.org/w/api.php?'+q))['query']['pages'].values()))['imageinfo'][0]
+                  data=get(info.get('thumburl',info['url']))
+                  ext='.png' if data.startswith(b'\x89PNG') else '.jpg' if data.startswith(b'\xff\xd8') else None
+                  if not ext: raise ValueError('Not an image')
+                  local='image-'+str(len(list(folder.glob('image-*.*')))+1)+ext
+                  (folder/local).write_bytes(data)
+                  meta=info.get('extmetadata',{})
+                  credit='; '.join(re.sub('<[^>]+>','',meta.get(k,{}).get('value','')) for k in ('Artist','LicenseShortName'))
+                  alt=re.search(r'alt="[^"]*"',tag)
+                  time.sleep(2)
+                  return '<img '+(alt[0] if alt else '')+' loading="lazy" src="media/'+local+'"/><small><a href="'+html.escape(info['descriptionurl'],quote=True)+'">'+html.escape(credit or 'Wikimedia Commons')+'</a></small>'
+              except Exception as e:
+                  print(name,e)
+                  return tag
+          s=re.sub(r'<img\b[^>]*>',replace,s,flags=re.I)
+          p.write_text(s)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add history/7/16-serednovichna-torhivlia-miske-samovriaduvannia
+          if ! git diff --cached --quiet; then git commit -m "Store lesson images locally"; git push; fi
