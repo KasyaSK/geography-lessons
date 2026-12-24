@@ -7,6 +7,189 @@
 @media(max-width:900px){.startcard{grid-template-columns:1fr}.fieldgrid{grid-template-columns:1fr}.atlasgrid{grid-template-columns:1fr 1fr}.river-layout{grid-template-columns:1fr}.sticky-main{flex-wrap:wrap;gap:7px;padding:8px 0}.nav{order:3;width:100%}.progress-wrap{max-width:100%;min-width:120px}.hero:after{inset:0 0 0 35%;opacity:.4}html{scroll-padding-top:132px}.block,.q{scroll-margin-top:132px}}
 @media(max-width:620px){.wrap{width:calc(100% - 20px)}.hero{padding:30px 0}.herostats{gap:6px}.stat{padding:7px 10px}.stat strong{font-size:1.15rem}.mapgrid,.atlasgrid,.result{grid-template-columns:1fr}.three{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.photo figcaption{font-size:.68rem;padding:6px}.imagewrap{aspect-ratio:4/3}.imagewrap b{font-size:.68rem;top:4px;left:4px;padding:3px 5px}.photo-grid.two{gap:7px}.hero h1{font-size:3rem}.block-head{padding:15px}.block-number{width:48px;height:48px;font-size:1.2rem}.q{border-radius:16px}.qhead{gap:10px}.qnum{font-size:1.3rem;padding:10px;min-width:42px}.map-tools .small{padding:7px 8px;font-size:.8rem}.coord{grid-template-columns:1fr 1fr}.coord button{grid-column:1/-1}.saveflag{display:none}}
 @media print{.hero{background:white;color:#133f43;padding:12px 0}.hero:after,.sticky,.entry,.actions,button,.hero-credit,.nav,.footer{display:none!important}.hero h1,.hero h1 em{color:#133f43;font-size:2.1rem}.hero p,.stat,.stat strong{color:#133f43}.wrap{width:100%}.q,.block,.resource{break-inside:avoid;box-shadow:none}.block-head{color:black;background:white!important;border:1px solid #aaa}.block-head p{color:black}.map-scroll{overflow:visible}.map-scroll.zoom .contour{width:100%}.photo img{max-height:160px}body{background:white;font-size:11pt}.atlas{display:none}}
+
+/* Bright expedition atlas — presentation only. Assessment and report styles are unchanged. */
+@media screen{
+  :root{
+    --ink:#173d40;--muted:#49666a;--surface:#f4f8ef;
+    --teal:#087f74;--orange:#b94e23;--line:#d5dfd5;
+    --shadow:0 18px 42px #254c4220;
+  }
+  body{
+    background:
+      radial-gradient(ellipse at 0 16%,#ffdea08f 0,transparent 27%),
+      radial-gradient(ellipse at 100% 45%,#96e5d96e 0,transparent 32%),
+      linear-gradient(158deg,#fff7da 0,#f7faf2 31%,#e9f5f0 73%,#fdf2d8 100%);
+    font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  }
+  .hero{
+    padding:clamp(42px,7vw,88px) 0 clamp(35px,5vw,62px);
+    background:linear-gradient(110deg,#075e59 0%,#0c6865 35%,#ae4d2a 72%,#de7136 100%);
+    border-bottom:7px solid #f4bc57;
+  }
+  .hero:after{
+    inset:0 0 0 25%;
+    background:linear-gradient(90deg,#075e59 0%,#075e59bd 22%,#133c252c 60%,#3c1e091c 100%),url('../assets/december-real-media/26-photo.webp') 75% 55%/cover no-repeat;
+    opacity:1;
+  }
+  .kicker{
+    display:inline-block;max-width:100%;border:1px solid #ffdf9acd;
+    background:#0e4d4de8;border-radius:100px;padding:7px 14px;
+    color:#fff0bc;font-size:.79rem;letter-spacing:.09em;line-height:1.4;
+  }
+  .hero h1{font-size:clamp(3.1rem,8.2vw,7.3rem);letter-spacing:-.075em;line-height:.91;
+    margin:21px 0 25px;text-shadow:0 5px 20px #08271e66}
+  .hero h1 em{color:#ffe078;text-shadow:0 3px 0 #6b4c18}
+  .hero p{color:#fff9e5;max-width:560px;font-weight:600;text-shadow:0 1px 4px #104e42}
+  .herostats{gap:12px;margin-top:32px}
+  .stat{align-items:center;border-radius:16px;border:1px solid #ffe1aadb;
+    background:#073c3bea;padding:12px 15px;box-shadow:0 5px 0 #183d3540}
+  .stat strong{color:#ffe078;font-size:1.65rem;font-weight:900}
+  .hero-credit,.hero-credit a{color:#fff0ca}
+  .intro{margin-top:34px;margin-bottom:35px}
+  .startcard{
+    border-radius:30px;border:1px solid #e6d2a1;
+    border-top:6px solid #e4ac45;box-shadow:var(--shadow);
+    background:linear-gradient(155deg,#fff 50%,#fff9e7 100%);
+    gap:clamp(18px,3.2vw,40px)
+  }
+  .startcard h2{font-size:clamp(1.8rem,3.7vw,2.65rem);font-weight:900;letter-spacing:-.035em}
+  .groupdefs{gap:8px;margin:20px 0}
+  .groupdefs li{padding:11px 13px;border:1px solid #d8e3d9;
+    background:#eff8ed;border-radius:12px}
+  .groupdefs li:nth-child(2){background:#eaf5ff;border-color:#c1d9ec}
+  .groupdefs li:nth-child(3){background:#fff2d8;border-color:#edcf9a}
+  .groupdefs li:nth-child(2) b{color:#215b86}
+  .groupdefs li:nth-child(3) b{color:#8f4a18}
+  .entry{background:linear-gradient(150deg,#d9f5ed,#f0f9ef);
+    border:1px solid #86c9b5;border-radius:22px;box-shadow:0 8px 24px #225f4920}
+  .entry h3{font-size:1.36rem;color:#135b50}
+  .entry .primary{background:linear-gradient(135deg,#b4401e,#b95525);border-radius:13px;
+    box-shadow:0 4px 0 #71351c;min-height:48px}
+  .notice,.note{background:#fff7dc;border-left:5px solid #d58b24;border-top:1px solid #f3dca4;
+    border-right:1px solid #f3dca4;border-bottom:1px solid #f3dca4}
+  .sticky{background:linear-gradient(112deg,#083f42,#07564e);border-bottom:2px solid #2c8b73}
+  .time{font-size:1.38rem;color:#ffe294}
+  .timer-label,.saveflag{color:#dff4e9}
+  .prog{height:11px;background:#326c65;border:1px solid #629088}
+  .prog>span{background:linear-gradient(90deg,#ffd657,#f9b048);transition:width .2s}
+  .nav a{border:1px solid #ffffff26;font-size:.82rem;padding:8px 11px}
+  .nav a.active{background:#ffdc7e;border-color:#ffdc7e;color:#153e36;font-weight:800}
+  .nav a.done:not(.active){background:#245e55;border-color:#87d5ab;color:#e0fce8}
+  #block1{--journey:#a44d22;--journey-deep:#8b371c;--journey-bright:#f0a541;--journey-light:#fff4d5;--journey-line:#edcc91}
+  #block2{--journey:#006f69;--journey-deep:#005852;--journey-bright:#47c8aa;--journey-light:#e2f8ef;--journey-line:#a7d9ca}
+  #block3{--journey:#2866a3;--journey-deep:#214e83;--journey-bright:#6ebdf2;--journey-light:#e9f5fd;--journey-line:#b7d4e9}
+  #block4{--journey:#8e415e;--journey-deep:#77334b;--journey-bright:#e7809f;--journey-light:#fff0f5;--journey-line:#eac4d2}
+  #block5{--journey:#307452;--journey-deep:#245c40;--journey-bright:#95d394;--journey-light:#eaf9e9;--journey-line:#b9d8b4}
+  .block{margin-top:37px;margin-bottom:50px}
+  .block .block-head,.block:nth-of-type(even) .block-head{
+    position:relative;isolation:isolate;overflow:hidden;
+    border:1px solid var(--journey-deep);border-bottom:5px solid var(--journey-bright);
+    border-radius:21px 21px 17px 17px;
+    padding:clamp(18px,3vw,29px);
+    background:linear-gradient(115deg,var(--journey-deep),var(--journey));
+    box-shadow:0 9px 25px #203d3820
+  }
+  .block .block-head:after{
+    content:"";position:absolute;right:0;top:0;bottom:0;z-index:-1;width:42%;
+    opacity:.28;background:repeating-radial-gradient(ellipse at 94% 30%,transparent 0 14px,#fff6 15px 16px,transparent 17px 27px);
+    pointer-events:none
+  }
+  .block-number{width:clamp(49px,6.2vw,70px);height:clamp(49px,6.2vw,70px);
+    color:var(--journey-deep);background:var(--journey-light);border:0;
+    box-shadow:0 4px 0 #0002;font-size:clamp(1.25rem,2.3vw,1.8rem);border-radius:17px}
+  .block-head h2{font-weight:860;letter-spacing:-.035em}
+  .block-head p{font-weight:650;color:#fff3df}
+  .q{
+    border:1px solid var(--journey-line,#d6e0d5);
+    border-left:5px solid var(--journey-bright,#89bea0);
+    border-radius:21px;background:#fff;
+    box-shadow:0 10px 29px #293e3920;
+    padding:clamp(17px,3vw,29px);margin:18px 0
+  }
+  .qhead{padding-bottom:15px;border-bottom:1px dashed var(--journey-line,#d5dfd5)}
+  .qnum{
+    color:var(--journey-deep,#135e55);background:var(--journey-light,#e4f5e6);
+    border:1px solid var(--journey-line,#c8dfc5);font-weight:900;
+    box-shadow:0 3px 0 var(--journey-line,#c8dfc5)
+  }
+  .qhead h3{color:#193d40;font-weight:820;letter-spacing:-.022em}
+  .q.is-complete .qnum{background:#dcf6df;color:#175b36;border-color:#b4d9b9;box-shadow:0 3px 0 #b4d9b9}
+  .meta>span{border:1px solid #dbe3de}
+  .prompt{font-size:1.06rem;line-height:1.6}
+  .photo-grid{gap:clamp(10px,1.6vw,19px)}
+  .photo,.atlasphoto{
+    border:1px solid var(--journey-line,#ccdcd3);border-radius:15px;
+    background:#fffdfa;box-shadow:0 4px 14px #263f3620
+  }
+  .imagewrap{background:var(--journey-light,#e0efe5)}
+  .imagewrap b{
+    background:#113c3de8;border:1px solid #ffffff7f;
+    padding:6px 10px;border-radius:7px;font-weight:850;color:#fff
+  }
+  .photo figcaption,.atlasphoto figcaption{
+    background:var(--journey-light,#f4f9f3);padding:12px;
+    color:#324e53;line-height:1.45;font-size:.81rem
+  }
+  .photo figcaption a,.atlasphoto figcaption a{color:#006d69}
+  .map-panel{
+    border:1px solid #a3c8c2;border-top:4px solid #2c9b88;padding:14px;
+    background:linear-gradient(150deg,#e5f7f0,#fffdf7);border-radius:16px;
+    box-shadow:0 5px 16px #2e69591a
+  }
+  .map-panel h4{font-weight:850;letter-spacing:-.015em;color:#125e58;margin:2px 0 9px}
+  .map-scroll{border-color:#aed6d0;background:#eaf6f1}
+  .atlas,.resource{border-color:var(--journey-line,#bfdbcf);background:#fff;
+    box-shadow:0 6px 21px #25463716}
+  .atlas{border-top:4px solid var(--journey-bright,#83c9b4)}
+  .resource{border-left:5px solid var(--journey-bright,#83c9b4);border-radius:18px}
+  .resource h3{font-size:1.45rem;color:var(--journey-deep,#115c55);font-weight:860}
+  .rubric{background:var(--journey-light,#edf8ef);border:1px solid var(--journey-line,#d3e6d3);
+    color:#435b60;line-height:1.45;font-size:.88rem}
+  input,select,textarea{border-color:#b4c9c3;min-height:44px;background:#fff;box-shadow:0 2px 4px #2546350d}
+  input:focus,textarea:focus,select:focus{border-color:#087f74}
+  .fieldgrid{gap:clamp(12px,1.5vw,20px)}
+  .fieldgrid .field span{line-height:1.5}
+  .choice{min-height:44px;background:#fbfdf9;border-color:#d2dfd4}
+  .choice:has(input:checked){background:#dff5e9;border:1.5px solid #1e8670}
+  .choice input{min-height:18px}
+  .table-scroll{box-shadow:0 3px 11px #24413913;border-color:#bdd6d0}
+  .table-scroll thead th{background:#195957;color:#fff}
+  .finish{border-radius:26px;border-color:#41a67b;border-top:7px solid #7fc890;
+    box-shadow:var(--shadow);background:linear-gradient(145deg,#fff,#f0faed);padding:clamp(20px,3vw,36px)}
+  .finish h2{color:#225a47;font-weight:900;letter-spacing:-.04em}
+  .scorecard{background:#e2f8e8;border-color:#a8d8b1}
+  .footer{background:linear-gradient(110deg,#0b4e49,#173a41);color:#ebf4ed}
+  .footer a{color:#fff1bf}
+  button:focus-visible,summary:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,svg:focus-visible{
+    outline:3px solid #c16d1d;outline-offset:3px
+  }
+}
+@media screen and (max-width:900px){
+  .hero:after{inset:0 0 0 0;background:linear-gradient(90deg,#075e59f8 0%,#075e59cd 38%,#075e595e 78%,#3c1e0933 100%),url('../assets/december-real-media/26-photo.webp') 70% 50%/cover no-repeat}
+}
+@media screen and (max-width:620px){
+  .hero{padding:35px 0 30px}.hero h1{font-size:clamp(3rem,12vw,4.5rem);letter-spacing:-.065em}
+  .hero p{font-size:1.02rem}.herostats{margin-top:23px;gap:8px}
+  .stat{padding:8px 10px;border-radius:11px;gap:6px;font-size:.82rem}.stat strong{font-size:1.23rem}
+  .startcard,.q,.finish{border-radius:18px}.startcard{gap:18px}
+  .block .block-head,.block:nth-of-type(even) .block-head{padding:15px 12px}
+  .block-head h2{font-size:clamp(1.3rem,5vw,1.65rem)}
+  .qnum{min-width:43px;font-size:1.4rem;padding:9px 10px}
+  .block-number{width:48px;height:48px;font-size:1.15rem}
+  .photo-grid{gap:9px}.photo figcaption,.atlasphoto figcaption{font-size:.78rem;padding:9px}
+  .imagewrap b{font-size:.74rem;padding:4px 7px;top:6px;left:6px}
+  .photo-grid.three{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media screen and (max-width:400px){
+  .photo-grid.three,.photo-grid.two{grid-template-columns:1fr}
+  .imagewrap{aspect-ratio:16/10}
+  .hero h1{font-size:clamp(2.65rem,12vw,3.1rem)}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}.prog>span{transition:none}
+}
+
 </style></head><body>
 <header class="hero"><div class="wrap"><div class="kicker">Географія · 7 клас · Діагностувальна робота №3</div><h1>Африка <em>×</em><br>Австралія</h1><p>Два материки. Один польовий протокол. Досліджуйте фотографії, аналізуйте карти й дані, обґрунтовуйте висновки.</p><div class="herostats"><div class="stat"><strong>38</strong> хв</div><div class="stat"><strong>12</strong> завдань</div><div class="stat"><strong>3</strong> ГР × 12 балів</div><div class="stat"><strong>2</strong> контурні карти</div></div><div class="hero-credit">Фото Улуру: Leon petrosyan · <a href="https://commons.wikimedia.org/wiki/File:Uluru%2C_Australia.jpg" target="_blank" rel="noopener">оригінал та ліцензія</a>.</div></div></header>
 <main><div class="intro wrap" id="intro"><div class="startcard"><div><h2>Перед стартом</h2><p>Заповніть усі поля. Працюйте самостійно; карти, таблиці й калькулятор дозволені. У кожному блоці є короткі інструкції. Не намагайтеся написати багато: важливі точні докази.</p><ul class="groupdefs"><li><b>ГР1</b> — проводить дослідження природи</li><li><b>ГР2</b> — здійснює пошук та опрацьовує інформацію</li><li><b>ГР3</b> — усвідомлює закономірності природи</li></ul><p class="notice">Відповіді зберігаються в цьому браузері. Після завершення завантажте файл-звіт і прикріпіть його до завдання в Google Classroom. Автоматичні бали — попередні; відкриті відповіді перевірить учитель.</p></div><form class="entry" id="entry"><h3 style="margin:0 0 12px">Дані учня / учениці</h3><label class="field"><span>Прізвище</span><input id="surname" required minlength="2" maxlength="80" autocomplete="family-name" placeholder="Ваше прізвище"></label><label class="field"><span>Ім’я</span><input id="name" required minlength="2" maxlength="80" autocomplete="given-name" placeholder="Ваше ім’я"></label><label class="field"><span>Клас</span><select id="grade" required><option value="">Оберіть клас</option><option>7-А</option><option>7-Б</option><option>Інший (7 клас)</option></select></label><button type="submit" class="primary">Розпочати роботу</button><p id="entry-status" class="muted" role="status"></p></form></div></div>
