@@ -13,9 +13,154 @@
 .video-lesson textarea{width:100%;min-height:74px;margin-top:12px}
 .video-lesson details{margin-top:12px}
 @media(max-width:760px){.video-lesson{grid-template-columns:1fr;gap:13px}.video-lesson .video-box{min-height:120px}}
+
+/* МЕТЕОЛАБ: кольорова навігація за станціями та чітка ієрархія навчальних дій. */
+:root{--ink:#152b46;--green:#d7ff52;--blue:#b8e8ff;--orange:#ffbf65;--line:#c9dced;--muted:#455e74}
+html{scroll-padding-top:112px}
+body{background:radial-gradient(700px 380px at -8% 11%,#d5f6fc 0,transparent 94%),radial-gradient(630px 440px at 108% 38%,#f0ddff 0,transparent 92%),linear-gradient(180deg,#f4faff 0,#fcfbff 60%,#eaf8fb 100%);font-size:17px}
+.top{background:#12243b;padding:14px 0;border-bottom:4px solid #28d7c0}
+.top .wrap>span{background:#274c68;padding:4px 12px;border-radius:99px;letter-spacing:.03em}
+.hero{min-height:680px;background:#102a51}
+.hero:before{background-position:center 55%;filter:saturate(1.23)}
+.hero:after{background:linear-gradient(90deg,#06142efb 0%,#0f294bdb 43%,#0e335a44 70%,#0b2d5b20 100%),linear-gradient(0deg,#1a3652e0,transparent 45%)}
+.hero-content{padding:84px 0 96px;position:relative}
+.hero h1{font-size:clamp(2.6rem,6.9vw,6.2rem);line-height:1.05;letter-spacing:-.05em;color:white;text-shadow:0 6px 22px #081a33a0}
+.hero h1 em{font-style:normal;color:#d7ff52}
+.hero .eyebrow{display:inline-flex;align-items:center;gap:9px;background:#38dccb;color:#072e42;border-radius:8px;padding:9px 13px;font-size:12px;letter-spacing:.12em}
+.hero .eyebrow::before{content:'';display:inline-block;width:9px;height:9px;background:#09334b;border-radius:50%;box-shadow:0 0 0 3px #e9ffed80}
+.hero p{line-height:1.6;color:#f0fbff;max-width:640px;font-size:clamp(1rem,2.2vw,1.18rem)}
+.hero .btn{background:#d7ff52;color:#13243a;box-shadow:0 6px 0 #83b322,0 14px 25px #07152e83;border-radius:14px;font-size:16px;padding:17px 24px}
+.hero-credit{padding:4px 8px;background:#0e2a476c;border-radius:5px}
+.hero-chips{display:flex;flex-wrap:wrap;gap:9px;margin:22px 0}
+.hero-chips span{display:inline-flex;align-items:center;min-height:32px;padding:7px 12px;border-radius:99px;border:1px solid #a0deff80;background:#0f3358ba;color:#e4f9ff;font-size:13px;font-weight:800}
+.route{background:#fffffffa;border-bottom:1px solid #a9cadf;box-shadow:0 7px 22px #153c6215;padding:10px 0 8px}
+.nav{gap:7px;scrollbar-width:thin;scrollbar-color:#0ca984 #eaf3fa}
+.nav a{background:#e9f6ff;border-color:#d4e7f4;white-space:nowrap;color:#153b5e;font-size:13px;padding:8px 14px}
+.nav a:nth-child(2){background:#fff0e1;border-color:#f2ceb8}
+.nav a:nth-child(3){background:#f0e5ff;border-color:#e3d3fb}
+.nav a:nth-child(4){background:#e6f6ef;border-color:#cae7da}
+.nav a:nth-child(5){background:#fff7d7;border-color:#f6df7e}
+.nav a:nth-child(6){background:#e0f9f7;border-color:#bdeae8}
+.nav a:nth-child(7){background:#fce5ef;border-color:#f4cbdf}
+.nav a:hover{background:#d7ff52;border-color:#789322;color:#142d46}
+.progressText{color:#245575;white-space:nowrap;margin-left:auto}
+.progress{height:7px;border-radius:999px;overflow:hidden;background:#e2edf3}
+.progress span{border-radius:999px;background:linear-gradient(90deg,#08abac,#64cc41,#c1e626);transition:width .18s ease}
+main>p.rule:first-child{margin:34px 0 20px;padding:22px 26px;background:#fff8d6;border:1px solid #efdd8f;border-left:6px solid #d69b00;color:#3f320b;border-radius:16px;box-shadow:0 10px 30px #325a7c0b}
+.featurestrip{margin:24px 0 26px;grid-template-columns:1.25fr 1fr 1fr;gap:16px}
+.featurestrip a{min-height:260px;position:relative;border:3px solid #fff;border-radius:23px;box-shadow:0 12px 30px #13477020;font-size:clamp(1rem,2vw,1.35rem);line-height:1.3;padding:20px}
+.featurestrip a::after{background:linear-gradient(180deg,#0b183330 5%,transparent 34%,#0a203ddf 76%,#0a203d 100%)}
+.featurestrip a:nth-child(2)::after{background:linear-gradient(0deg,#31165bee,transparent 95%)}
+.featurestrip a:nth-child(3)::after{background:linear-gradient(0deg,#532d15f5,transparent 95%)}
+.featurestrip a span{display:inline-block;width:max-content;max-width:100%;background:#d7ff52;color:#21330c;padding:5px 8px;border-radius:6px;margin-bottom:9px}
+.featurestrip a:nth-child(2) span{background:#e0c7ff;color:#342359}
+.featurestrip a:nth-child(3) span{background:#ffca6a;color:#43240a}
+.featurestrip a:hover{outline:3px solid #0cb7b5;outline-offset:3px}
+.intro{margin:20px 0 40px;gap:14px}
+.intro>div{padding:20px 22px;border-radius:19px;box-shadow:0 9px 28px #19385d10;border:1px solid #d2e2ed;background:#e6f7f2;color:#15443c;border-left:5px solid #078d78}
+.intro>div:nth-child(2){background:#e6ecff;color:#273a6a;border-left-color:#6a58dc}
+.intro>div:nth-child(3){background:#fff0d7;color:#603607;border-left-color:#e58b1c}
+.intro strong{font-size:1.5rem;font-weight:800;line-height:1.2;margin-bottom:9px}
+.stage{--stage:#007ea7;--shade:#dff6ff;--light:#f2fbff;--deep:#003451;--band:#08a9c6;position:relative;margin:40px 0;padding:clamp(18px,3.2vw,40px);border:1px solid #d0e2ee;border-radius:28px;background:linear-gradient(133deg,var(--light),#fff 40%);box-shadow:0 14px 40px #25496b0e;scroll-margin-top:20px;overflow:hidden}
+.stage::before{content:'';position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,var(--band),var(--stage),var(--band))}
+#experiment{--stage:#ad4b16;--shade:#ffe9cf;--light:#fff9ee;--deep:#53260a;--band:#ff9a3c}
+#barometer{--stage:#6545ad;--shade:#eae1ff;--light:#f9f6ff;--deep:#3b265f;--band:#a28af0}
+#altitude{--stage:#117354;--shade:#d7f7df;--light:#f2fbf4;--deep:#17412b;--band:#39c08e}
+#map{--stage:#957000;--shade:#fff1ac;--light:#fffcf0;--deep:#504109;--band:#fbc947}
+#proof{--stage:#047b7d;--shade:#d4f5f1;--light:#f1fbfa;--deep:#17494e;--band:#27c4c1}
+#test{--stage:#a32662;--shade:#fce0ed;--light:#fff5fa;--deep:#61213d;--band:#f180ba}
+#home{--stage:#3243a8;--shade:#e2e9ff;--light:#f3f6ff;--deep:#24345e;--band:#7da4ff}
+.stagehead{position:relative;align-items:center;padding:18px 20px;border-radius:22px;background:linear-gradient(115deg,var(--shade),#fff 100%);border:1px solid color-mix(in srgb,var(--stage) 16%,#e5edf5);margin-bottom:26px}
+.stage .num,.stage:nth-of-type(2n) .num,.stage:nth-of-type(3n) .num{width:80px;height:80px;border-radius:25px;transform:rotate(-4deg);color:#fff;background:var(--stage);box-shadow:0 5px 0 var(--deep);font-size:2.55rem}
+.stagehead .eyebrow,.stage>.eyebrow{display:block;color:var(--stage);font-weight:800;font-size:11px;letter-spacing:.1em;margin-bottom:5px}
+.stage h2{color:var(--deep);font-size:clamp(1.55rem,3.8vw,2.65rem);margin:4px 0 9px;line-height:1.15;letter-spacing:-.04em}
+.stagehead .time{display:inline-flex;padding:3px 10px;border-radius:99px;background:#fff;color:var(--deep);font-weight:800;line-height:1.6;border:1px solid var(--shade)}
+.stage h3{color:var(--deep)}
+.stage .rule,.stage .fact,.stage .formula{border:0;border-radius:18px;padding:18px 22px;line-height:1.58}
+.stage .rule{background:var(--shade);color:var(--deep);border-left:5px solid var(--stage)}
+.stage .fact{background:#fff0d5;color:#51290a;border-left:5px solid #e58622}
+.stage .formula{background:#163a63;color:white;font-size:clamp(1.16rem,3vw,1.45rem);box-shadow:inset 0 -4px 0 #0d2647;text-align:center}
+.panel,.model,.figure,.task,.labnote,.wx,.quizq,.video-lesson{border-color:#dce6f1;box-shadow:0 10px 26px #2242660f;border-radius:20px}
+.panel{border-top:4px solid var(--shade)}
+figure.figure{border:1px solid #dce6ef;overflow:hidden}
+.figure img{background:#f1f7fa}
+.figure.instrument img{padding:10px;background:#f5f4fc}
+.figure figcaption{padding:17px 20px;background:linear-gradient(160deg,#fff,var(--light))}
+.figure figcaption b{color:var(--deep);line-height:1.3;font-size:1.18rem}
+.credit,.muted,.time,small{color:#4a6375}
+.credit a{color:#315b82;text-underline-offset:3px}
+.model{border-color:#cfe2f1;background:#fff}
+.modeltop{background:linear-gradient(100deg,var(--stage),var(--deep));color:white;align-items:center;padding:15px 20px;line-height:1.3;font-size:14px;letter-spacing:.03em}
+.modeltop>span:nth-child(2){padding:5px 8px;background:#ffffff27;border-radius:6px;text-align:right}
+.modelbody{background:linear-gradient(170deg,#fff,var(--light));padding:20px}
+.big{font-size:clamp(1.7rem,3.6vw,2.3rem);color:var(--stage);font-variant-numeric:tabular-nums;line-height:1.2}
+input[type=range]{accent-color:var(--stage);margin:14px 0;height:28px}
+input[type=text],input[type=number],textarea{border:1px solid #a4c3d9;background:#fff}
+input[type=text]:focus,input[type=number]:focus,textarea:focus{outline:3px solid var(--band);outline-offset:2px}
+button,.btn{transition:background .14s ease,box-shadow .14s ease;border:1px solid transparent;border-radius:12px}
+.stage button:not(.choice):not(.secondary){background:var(--stage);color:white;box-shadow:0 3px 0 var(--deep);font-weight:800}
+.stage button:not(.choice):not(.secondary):hover{background:var(--deep)}
+.stage .secondary{background:var(--shade);color:var(--deep);border-color:var(--shade)}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #095eae;outline-offset:3px}
+.task{border:1px solid #d3e2ed;border-left:5px solid var(--band);background:linear-gradient(105deg,var(--light),#fff);padding:20px 23px;position:relative}
+.task h3:before{display:inline-block;color:var(--deep);background:var(--shade);padding:4px 9px;border-radius:7px;font-size:10px;letter-spacing:.1em;font-weight:800}
+.task h3{font-size:1.12rem}
+.choice{display:flex;align-items:center;gap:12px;background:white;border:1px solid #c9dce8;color:#183b58;min-height:46px;box-shadow:0 3px 0 #e1ebf3;padding:11px 14px}
+.choice::before{content:'';width:15px;height:15px;border:2px solid #8aa9be;border-radius:50%;flex:none}
+.choice:hover{background:var(--shade);border-color:var(--stage)}
+.choice.correct{background:#effacf;border:2px solid #669b21;color:#254a17;box-shadow:none}
+.choice.correct::before{background:#72a52d;border-color:#487719;box-shadow:inset 0 0 0 3px #fff}
+.choice.wrong{background:#ffedeb;border-color:#bd4e47;color:#711e1b;box-shadow:none}
+.choice.wrong::before{border-color:#bd4e47;background:#f6b7ae}
+.out{padding:4px 0}
+.out.ok{color:#315b16}
+.out.no{color:#8e2521}
+.labnote{border-left:5px solid var(--stage);color:var(--deep);background:var(--shade)}
+.labnote textarea{background:#fff}
+.mission{background:linear-gradient(125deg,#0c2c4e,var(--deep));color:#f3fbff;padding:clamp(17px,3.3vw,30px);border-radius:22px;box-shadow:0 12px 27px #1d3c6535;border:1px solid #ffffff32}
+.mission h3{color:#d9ff64}
+.mission a{color:#c3efff;text-decoration-thickness:2px;text-underline-offset:4px}
+.mission button,.stage .mission button{background:#d7ff52;color:#142f42;box-shadow:0 3px 0 #7da82c}
+.stage .mission button:hover{color:#142f42;background:#ecffad}
+.mission iframe{display:block;max-width:100%;border:3px solid #b2d4ed;background:#fff}
+.meters{height:15px;background:#dcebe5}
+.meters span{background:linear-gradient(90deg,#159976,#8cd550)}
+.height-scene{background-position:center 45%;border-bottom:3px solid #c0ead9}
+.height-indicator{height:4px;background:#d7ff52}
+.height-indicator strong{background:#d7ff52;color:#193f29;border-radius:6px}
+.height-axis{font-weight:800;text-shadow:1px 1px 4px #0b213c}
+.wx{border-top:6px solid #1a92c7;background:#edf9ff}
+.wx strong{color:#11608c}
+.wx.low{border-top-color:#7761bd;background:#f4effd}
+.wx.low strong{color:#5936a0}
+.wx canvas{margin:12px 0;border-radius:12px;background:white}
+.map img{height:auto;max-height:720px;object-fit:contain;background:#edf4fa;display:block}
+.map figcaption{border-top:3px solid #ffe16b}
+.tbl{border-radius:12px;overflow:hidden;border-spacing:0;font-variant-numeric:tabular-nums}
+.tbl th{background:var(--shade);color:var(--deep);font-weight:800}
+.tbl tr:nth-child(2n){background:var(--light)}
+.tbl td{vertical-align:middle}
+.video-lesson{border:1px solid #d9d6ef;background:linear-gradient(135deg,var(--shade),white 70%);border-left:5px solid var(--stage)}
+.video-lesson .video-box{background:radial-gradient(circle,#2b5a85 0%,#112c4f 90%);border:2px solid #5b93bb;border-radius:16px}
+.video-lesson .video-box button,.stage .video-lesson .video-box button{background:#d7ff52;color:#173244;box-shadow:0 3px 0 #80b722}
+.video-lesson .video-time{display:inline-block;background:#ffffffef;color:var(--deep);border:1px solid var(--shade);padding:5px 8px;border-radius:6px;font-weight:800;line-height:1.5;letter-spacing:.02em}
+.video-lesson h3{margin-top:13px;font-size:1.25rem}
+details{background:#fff;border:1px solid #cddfeb}
+details summary{color:var(--deep)}
+.final-score{background:#d7ff52;border-radius:16px;color:#26401d}
+.quizq{background:var(--light)}
+.quizq label{border:1px solid var(--shade);background:#fff;min-height:44px;color:var(--deep);cursor:pointer}
+.quizq input{accent-color:var(--stage)}
+#unlock{margin-top:15px}
+#home>p{font-size:1.05rem}
+.footer{background:#142e52;border-top:6px solid #20b4b8}
+@media(max-width:760px){html{scroll-padding-top:118px}.hero{min-height:510px}.hero-content{padding:55px 0 75px}.hero:before{background-position:64% center}.hero:after{background:linear-gradient(90deg,#06152ff0,#102e54ac 70%,#0b2d5b5f)}.hero h1{letter-spacing:-.035em;line-height:1.1}.hero-credit{right:8px;font-size:10px;bottom:8px}.hero-chips{gap:6px}.hero-chips span{font-size:12px;padding:5px 9px;min-height:29px}.stage{margin:24px 0;padding:14px;border-radius:21px;overflow:visible}.stage::before{border-radius:21px 21px 0 0}.stagehead{padding:12px;gap:12px;border-radius:15px;align-items:flex-start}.stage .num,.stage:nth-of-type(2n) .num,.stage:nth-of-type(3n) .num{width:53px;height:53px;border-radius:15px;font-size:1.75rem}.stage h2{font-size:clamp(1.35rem,7vw,2.05rem);line-height:1.18}.stagehead .eyebrow{letter-spacing:.04em;font-size:10px}.stagehead .time{font-size:11px;padding:2px 7px}.stage .rule,.stage .fact,.stage .formula{padding:15px}.featurestrip{grid-template-columns:1fr 1fr;gap:8px}.featurestrip a{padding:12px;min-height:145px;border:2px solid white;border-radius:15px;font-size:.94rem}.featurestrip a:first-child{min-height:210px}.featurestrip span{font-size:9px}.intro{gap:9px;margin:16px 0 25px}.intro>div{padding:15px}.intro strong{font-size:1.2rem}.panel,.task,.labnote,.modelbody,.wx{padding:15px}.modeltop{padding:12px;gap:6px;font-size:12px}.figure figcaption{padding:14px}.figure.instrument img{height:240px}.mission iframe{height:360px}.stage .mission{padding:14px}.video-lesson textarea{min-height:100px}.stage .task h3{font-size:1.05rem}.nav a{padding:8px 10px}.tbl td,.tbl th{padding:8px;font-size:13px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.progress span,.btn,button{transition:none}}
+@media print{body{background:#fff}.stage{box-shadow:none;border:1px solid #bcd0df;break-inside:auto}.stagehead,.hero,.footer,.mission{print-color-adjust:exact}.featurestrip a{min-height:120px}.hero-chips{display:none}.hero{min-height:auto}.hero-content{padding:16px 0}}
+
 </style></head><body>
 <div class="top"><div class="wrap"><a href="../">← Географія · 6 клас</a><span>Урок 32 · §27 · ГР1</span></div></div>
-<header class="hero"><div class="wrap hero-content"><span class="eyebrow">FIELD NOTES / 06 — АТМОСФЕРА</span><h1>Повітря.<br>Воно тисне!</h1><p>Атмосферний тиск. З’ясуй, чому повітря здатне утримати картку зі склянкою води, як працює барометр і що тиск розповідає про гори та погоду.</p><a class="btn" href="#theory">Почати місію →</a></div><div class="hero-credit">Фото атмосфери з МКС · <a href="https://www.asc-csa.gc.ca/eng/multimedia/search/image/12670" target="_blank" rel="noopener">CSA / David Saint-Jacques</a></div></header>
+<header class="hero"><div class="wrap hero-content"><span class="eyebrow">МЕТЕОЛАБ • МІСІЯ 06</span><h1>Повітря.<br><em>Воно тисне!</em></h1><p>Атмосферний тиск. З’ясуй, чому повітря здатне утримати картку зі склянкою води, як працює барометр і що тиск розповідає про гори та погоду.</p><div class="hero-chips" aria-label="Основні параметри уроку"><span>35 хвилин</span><span>6 станцій дослідника</span><span>2 відеолаби</span><span>§ 27</span></div><a class="btn" href="#theory">Почати місію →</a></div><div class="hero-credit">Фото атмосфери з МКС · <a href="https://www.asc-csa.gc.ca/eng/multimedia/search/image/12670" target="_blank" rel="noopener">CSA / David Saint-Jacques</a></div></header>
 <nav class="route"><div class="wrap"><div class="nav"><a href="#theory">Повітря</a><a href="#experiment">Дослід</a><a href="#barometer">Прилади</a><a href="#altitude">Гори</a><a href="#map">Погода</a><a href="#proof">Звіт</a><a href="#test">Тест</a><span class="progressText" id="progressText">0/0 вправ</span></div><div class="progress"><span id="progress"></span></div></div></nav>
 <main class="wrap"><p class="rule"><b>Маршрут на 35 хвилин.</b> Два відеофрагменти разом — 5 хв 20 с; переглядай лише позначені частини. Основний маршрут: симулятор молекул, обидва відео, модель склянки, шкала барометра, таблиця висот і звіт. Додаткові симулятори, фотографії, вправи й карта — за часом або для повторення. Тест та домашнє відео — після уроку.</p><div class="featurestrip"><a href="#altitude"><img src="https://upload.wikimedia.org/wikipedia/commons/1/13/Everest%2C_South_Col%2C_Himalayas.jpg" alt="Еверест"><div><span>01 / ЕКСПЕДИЦІЯ</span>Чому в горах важче дихати?</div></a><a href="#barometer"><img src="https://coimages.sciencemuseumgroup.org.uk/361/962/large_smg00178313.jpg" alt="Барометр-анероїд"><div><span>02 / ПРИЛАДИ</span>Прочитай тиск</div></a><a href="#experiment"><img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Magdeburg.jpg" alt="Гравюра Магдебурзького досліду"><div><span>03 / ЕКСПЕРИМЕНТ</span>Сила невидимого</div></a></div><div class="intro"><div><strong>Зрозумієш</strong>Чому атмосфера тисне на все навколо.</div><div><strong>Навчишся</strong>Читати шкалу, порівнювати числа й розв’язувати задачі.</div><div><strong>Дослідиш</strong>Зміну тиску з висотою та його зв’язок із погодою.</div></div>
 <section class="stage" id="theory"><div class="stagehead"><span class="num">1</span><div><span class="eyebrow">Що таке атмосферний тиск?</span><h2>Повітря має масу</h2><span class="time">5 хв · пояснення і модель</span></div></div>
@@ -56,8 +201,8 @@
 <div class="weather-row" style="margin-top:16px"><div class="wx"><strong>Високий тиск · H</strong><canvas id="highModel" width="440" height="170" aria-label="Модель повітря, що опускається, і ясного неба"></canvas><p>Повітря переважно опускається. Хмарність часто менша, погода стабільніша.</p></div><div class="wx low"><strong>Низький тиск · L</strong><canvas id="lowModel" width="440" height="170" aria-label="Модель підняття вологого повітря і формування хмар"></canvas><p>Повітря переважно підіймається, охолоджується. За наявності вологи частіше формуються хмари й опади.</p></div></div>
 <div class="rule"><b>Важливо:</b> один показ барометра не гарантує певної погоди. Спостерігай, чи зростає тиск, чи падає, і зіставляй з іншими даними.</div>
 <figure class="figure"><img loading="lazy" src="https://www.noaa.gov/sites/default/files/styles/landscape_width_1275/public/legacy/image/2019/Jun/PHOTO-Major%20Hurricane%20Joaquin%20as%20seen%20by%20GOES%20East%20at%201900Z%20on%20October%201%2C%202015-81916-NOAA-1120x630-Landscape.jpg" alt="Супутникове зображення урагану Joaquin зі спіральними хмарами" style="height:260px"><figcaption><b>Супутник бачить хмари навколо області низького тиску</b> Тропічний циклон Joaquin — особливо потужний приклад. Не кожна область низького тиску є ураганом.<span class="credit"><a href="https://www.noaa.gov/stories/peak-of-hurricane-season-why-now">NOAA / GOES East, 2015</a></span></figcaption></figure>
-<div class="grid2" style="margin-top:18px"><div class="panel"><h3>Журнал метеоспостережень</h3><p class="muted">Навчальні дані: одна станція, тиск приведений до рівня моря.</p><table class="tbl"><thead><tr><th>Час</th><th>Тиск, гПа</th></tr></thead><tbody><tr><td>08:00</td><td>1020</td></tr><tr><td>12:00</td><td>1014</td></tr><tr><td>16:00</td><td>1006</td></tr></tbody></table><canvas id="trend" width="450" height="220" aria-label="Графік падіння тиску з 1020 до 1006 гектопаскалів" style="width:100%;height:auto"></canvas></div><div><div class="task" data-num="n3"></div><div class="mission"><h3>05 / Карта атмосфери наживо</h3><p>Знайди Україну. Знайди область високого і низького тиску. Запиши значення та назви територій. Карта показує модельний прогноз тиску, приведеного до рівня моря.</p><iframe loading="lazy" title="Windy — карта тиску" src="https://embed.windy.com/embed2.html?lat=48.5&lon=31.2&zoom=4&level=surface&overlay=pressure&product=ecmwf&menu=&message=true&marker=&calendar=now&pressure=true&type=map&location=coordinates&metricWind=default&metricTemp=default"></iframe><p><a href="https://www.windy.com/-Pressure-pressure?pressure,48.5,31.2,4" target="_blank">Відкрити карту окремо</a></p></div><div class="labnote"><b>Метеорологічний звіт.</b><textarea aria-label="Звіт за картою" placeholder="Високий тиск: де і скільки? Низький тиск: де і скільки?"></textarea></div><div class="task" data-task="q9"></div></div></div>
-<h3 style="margin-top:22px">Читаємо справжню карту тиску</h3><p>Ізобари — лінії, що сполучають точки однакового атмосферного тиску. На карті NOAA центри високого тиску позначено HIGH, низького — LOW, числа на лініях наведено в мілібарах (1 мбар = 1 гПа).</p>
+<div class="grid2" style="margin-top:18px"><div class="panel"><h3>Журнал метеоспостережень</h3><p class="muted">Навчальні дані: одна станція, тиск приведений до рівня моря.</p><table class="tbl"><thead><tr><th>Час</th><th>Тиск, гПа</th></tr></thead><tbody><tr><td>08:00</td><td>1020</td></tr><tr><td>12:00</td><td>1014</td></tr><tr><td>16:00</td><td>1006</td></tr></tbody></table><canvas id="trend" width="450" height="220" aria-label="Графік падіння тиску з 1020 до 1006 гектопаскалів" style="width:100%;height:auto"></canvas></div><div><div class="task" data-num="n3"></div><div class="labnote"><b>Метеорологічний звіт.</b><textarea aria-label="Звіт за картою" placeholder="Високий тиск: де і скільки? Низький тиск: де і скільки?"></textarea></div><div class="task" data-task="q9"></div></div></div>
+<div class="mission"><h3>05 / Карта атмосфери наживо</h3><p>Знайди Україну. Знайди область високого і низького тиску. Запиши значення та назви територій. Карта показує модельний прогноз тиску, приведеного до рівня моря.</p><iframe loading="lazy" title="Windy — карта тиску" src="https://embed.windy.com/embed2.html?lat=48.5&lon=31.2&zoom=4&level=surface&overlay=pressure&product=ecmwf&menu=&message=true&marker=&calendar=now&pressure=true&type=map&location=coordinates&metricWind=default&metricTemp=default"></iframe><p><a href="https://www.windy.com/-Pressure-pressure?pressure,48.5,31.2,4" target="_blank">Відкрити карту окремо</a></p></div><h3 style="margin-top:22px">Читаємо справжню карту тиску</h3><p>Ізобари — лінії, що сполучають точки однакового атмосферного тиску. На карті NOAA центри високого тиску позначено HIGH, низького — LOW, числа на лініях наведено в мілібарах (1 мбар = 1 гПа).</p>
 <figure class="figure map" style="margin-top:12px"><a href="https://www.weather.gov/images/gsp/NW_Flow_Snow/Fig1_SFC_map.jpg" target="_blank" rel="noopener"><img loading="lazy" src="https://www.weather.gov/images/gsp/NW_Flow_Snow/Fig1_SFC_map.jpg" alt="Архівна синоптична карта США з підписами HIGH 1036 і LOW та ізобарами"></a><figcaption><b>Синоптична карта США, 19.12.2003</b> Натисни на фото, щоб збільшити. Це архівна, а не сьогоднішня карта.<span class="credit"><a href="https://www.weather.gov/gsp/nwflow">NOAA / National Weather Service</a></span></figcaption></figure>
 <div class="task" data-task="q10"></div>
 <details><summary>Додаткове дослідження: тиск над Україною сьогодні</summary><div class="figure map"><iframe title="Актуальна модель тиску Windy" src="https://embed.windy.com/embed2.html?lat=49.0&lon=32.0&zoom=4&level=surface&overlay=pressure&product=ecmwf&pressure=true&type=map&location=coordinates" loading="lazy"></iframe></div><p>Відкрий <a href="https://www.windy.com/?pressure,49.0,32.0,5" target="_blank" rel="noopener">Windy</a>, якщо вбудована карта недоступна. Знайди Україну, найвищий і найнижчий тиск у видимій області та запиши числа. Для порівняння станцій різної висоти на синоптичних картах тиск часто приводять до рівня моря.</p></details>
