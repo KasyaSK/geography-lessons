@@ -60,4 +60,5 @@ tick('ticks');let submerged=false,records=[];
 function r(){let w=num('water'),s=num('stone'),v=w+(submerged?s:0);fluid('liquid',v);$('rock').setAttribute('visibility',submerged?'visible':'hidden');$('rock').setAttribute('r',18*Math.cbrt(s/15));set('measureResult','Рівень: '+v+' мл.'+(submerged?' Різниця показів: '+(v-w)+' мл.':' Тіло ще не занурене.'))}
 $('water').addEventListener('input',r);$('stone').addEventListener('input',r);$('drop').addEventListener('click',()=>{submerged=true;r()});$('lift').addEventListener('click',()=>{submerged=false;r()});
 $('recordMeasure').addEventListener('click',()=>{let w=num('water'),s=num('stone');if(!submerged){set('measureLog','Спочатку повністю занур тіло.');return}let t='Вимірювання '+(records.length+1)+': '+w+' → '+(w+s)+' мл, різниця '+s+' мл = '+s+' см³';records.push(t);note(t);set('measureLog',records.join(' • '))});r();
-</script></body></html>
+</script><script src="https://kasyask.github.io/geography-lessons/assets/textbook-access.js?v=20260911-ebook" data-textbook-access="global"></script>
+</body></html>

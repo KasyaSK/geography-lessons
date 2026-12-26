@@ -97,4 +97,5 @@ function download(text,filename){const blob=new Blob([text],{type:'text/plain;ch
 $('#quizdownload').addEventListener('click',()=>{if(!$('#quiz-result').hidden)download($('#quiz-result').dataset.report,'lesson-'+document.body.dataset.lesson+'-test.txt')});
 $('#sheetdownload').addEventListener('click',()=>{const out=all('[data-note]').map(a=>a.dataset.note+': '+a.value.trim()).filter(t=>!t.endsWith(': '));download('Пізнаємо природу • Урок '+document.body.dataset.lesson+'\n'+out.join('\n\n'),'lesson-'+document.body.dataset.lesson+'-notes.txt')});
 })();
-</script></body></html>
+</script><script src="https://kasyask.github.io/geography-lessons/assets/textbook-access.js?v=20260911-ebook" data-textbook-access="global"></script>
+</body></html>

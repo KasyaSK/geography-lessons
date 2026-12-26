@@ -55,4 +55,5 @@ $('export').addEventListener('click',exportWork);$('print').addEventListener('cl
 
 function r(){let a=num('nA')/num('areaA'),b=num('nB')/num('areaB');setBar('densA',a,4.8,'шт./м²');setBar('densB',b,4.8,'шт./м²');set('density','A: '+format(a)+' шт./м² • Б: '+format(b)+' шт./м². '+(a===b?'За цим показником однакові.':(a>b?'Більша щільність у А.':'Більша щільність у Б.')));return 'А '+num('nA')+'/'+num('areaA')+'='+format(a)+'; Б '+num('nB')+'/'+num('areaB')+'='+format(b)+' шт./м²'}
 for(let id of ['nA','areaA','nB','areaB'])$(id).addEventListener('input',r);$('sample').addEventListener('click',()=>{let t=r();note(t);set('sampleLog','Записано: '+t)});r();
-</script></body></html>
+</script><script src="https://kasyask.github.io/geography-lessons/assets/textbook-access.js?v=20260911-ebook" data-textbook-access="global"></script>
+</body></html>

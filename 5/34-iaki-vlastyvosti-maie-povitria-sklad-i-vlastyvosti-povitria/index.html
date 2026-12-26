@@ -19,4 +19,5 @@ form.addEventListener('submit',ev=>{ev.preventDefault();let score=0,ans=[];let f
 }
 setupQuiz();
 bind(['volume34'],()=>{let v=Number($('volume34').value),w=220*v/100;$('volumeText').textContent=v;$('press34').textContent=(10000/v).toFixed(1).replace('.0','')+' кПа';$('gasBox').setAttribute('width',w);$('piston34').setAttribute('x',40+w);$('rod34').setAttribute('x',55+w);$('rod34').setAttribute('width',Math.max(0,496-(55+w)));let nodes=[];for(let i=0;i<36;i++){let x=40+((i*71+31)%997)/997*w,y=55+((i*47+61)%113);nodes.push('<circle cx="'+Math.max(44,Math.min(40+w-4,x))+'" cy="'+y+'" r="4" fill="'+(i<28?'#567dc7':'#f2a641')+'"/>')}$('particles34').innerHTML=nodes.join('')});bind(['sample34'],()=>{let v=Number($('sample34').value);$('sampleText').textContent=v;$('nit34').textContent=(.78*v).toFixed(0)+' мл';$('oxy34').textContent=(.21*v).toFixed(0)+' мл';$('other34').textContent=(.01*v).toFixed(0)+' мл'});
-})();</script></body></html>
+})();</script><script src="https://kasyask.github.io/geography-lessons/assets/textbook-access.js?v=20260911-ebook" data-textbook-access="global"></script>
+</body></html>

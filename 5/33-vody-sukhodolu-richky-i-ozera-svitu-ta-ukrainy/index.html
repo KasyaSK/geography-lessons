@@ -19,4 +19,5 @@ form.addEventListener('submit',ev=>{ev.preventDefault();let score=0,ans=[];let f
 }
 setupQuiz();
 bind(['rain','landCover'],()=>{let mm=Number($('rain').value),f=Number($('landCover').value),v=100*mm,r=v*f;$('rainVal').textContent=mm;$('rainTotal').textContent=v.toFixed(0)+' л';$('runoff').textContent=r.toFixed(0)+' л';$('heldWater').textContent=(v-r).toFixed(0)+' л';$('percentRunoff').textContent=Math.round(f*100)+'%';$('flowBar').style.width=(v?100*f:0)+'%';$('holdBar').style.width=(v?100-100*f:0)+'%';$('waterway').style.strokeWidth=String(2+13*f)});
-})();</script></body></html>
+})();</script><script src="https://kasyask.github.io/geography-lessons/assets/textbook-access.js?v=20260911-ebook" data-textbook-access="global"></script>
+</body></html>

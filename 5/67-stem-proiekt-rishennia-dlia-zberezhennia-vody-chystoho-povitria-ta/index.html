@@ -55,4 +55,5 @@ $('export').addEventListener('click',exportWork);$('print').addEventListener('cl
 
 function r(){let v=num('roof')*num('rain')*num('runoff')/100,s=Math.min(v,num('tank')),o=v-s;setBar('collected',s,Math.max(v,1),'л');setBar('overflow',o,Math.max(v,1),'л');let h=num('tank')>0?56*s/num('tank'):0;$('tankFill').setAttribute('height',h);$('tankFill').setAttribute('y',141-h);let t='Стокло '+format(v)+' л; бак прийняв '+format(s)+' л; перелив '+format(o)+' л.';set('runResult',t);return t}
 for(let id of ['roof','rain','runoff','tank'])$(id).addEventListener('input',r);$('proto').addEventListener('click',()=>{let t='Прототип: дах '+num('roof')+' м², опади '+num('rain')+' мм, стік '+num('runoff')+'%, місткість '+num('tank')+' л. '+r();note(t);set('protoLog','Записано: '+t)});r();
-</script></body></html>
+</script><script src="https://kasyask.github.io/geography-lessons/assets/textbook-access.js?v=20260911-ebook" data-textbook-access="global"></script>
+</body></html>

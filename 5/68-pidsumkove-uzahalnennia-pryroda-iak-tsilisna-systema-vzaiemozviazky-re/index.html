@@ -54,4 +54,5 @@ $('export').addEventListener('click',exportWork);$('print').addEventListener('cl
 
 function r(){let p=num('precip'),e=Math.min(p,num('evap'));if(num('evap')>p){$('evap').value=p;set('evapO',p+' мм')};let i=(p-e)*num('infil')/100,f=p-e-i;for(const [id,v] of [['ev',e],['inf',i],['flow',f]])setBar(id,v,Math.max(p,1),'мм');let t=format(p)+' = '+format(e)+' + '+format(i)+' + '+format(f)+' мм. Сума дорівнює опадам.';set('wbResult',t);return t}
 for(let id of ['precip','evap','infil'])$(id).addEventListener('input',r);$('balanceRecord').addEventListener('click',()=>{let t='Сценарій: проникнення '+num('infil')+'% від залишку. '+r();note(t);set('wbLog','Записано: '+t)});r();
-</script></body></html>
+</script><script src="https://kasyask.github.io/geography-lessons/assets/textbook-access.js?v=20260911-ebook" data-textbook-access="global"></script>
+</body></html>

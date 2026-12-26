@@ -19,4 +19,5 @@ form.addEventListener('submit',ev=>{ev.preventDefault();let score=0,ans=[];let f
 }
 setupQuiz();
 bind(['delay36'],()=>{let s=+$('delay36').value;$('delayText').textContent=s;$('distance36').textContent=s*343+' м';$('kilom36').textContent=(s*.343).toFixed(2)+' км';$('soundBar').style.width=(100*s/30)+'%'});bind(['dust36','airVol36'],()=>{let m=+$('dust36').value,v=+$('airVol36').value,c=1000*m/v;$('dustText').textContent=m;$('airVolText').textContent=v;$('conc36').textContent=c.toFixed(1)+' мкг/м³';$('dustBar').style.width=Math.min(100,c/4)+'%'});
-})();</script></body></html>
+})();</script><script src="https://kasyask.github.io/geography-lessons/assets/textbook-access.js?v=20260911-ebook" data-textbook-access="global"></script>
+</body></html>

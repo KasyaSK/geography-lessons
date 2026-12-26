@@ -55,4 +55,5 @@ $('export').addEventListener('click',exportWork);$('print').addEventListener('cl
 
 function r(){let a=num('a'),b=num('b'),c=num('c'),same=$('units').value==='cm';setBar('day1',a,16,'см');setBar('day5',b,16,'см');if(same)setBar('day5b',c,16,'см');else{$('day5b').style.width='0%';set('day5bVal',format(c)+' мм (не на шкалі)')}let d=(b+c)/2-a,t=same?'Середнє двох повторів дня 5 = '+format((b+c)/2)+' см; зміна проти дня 1 = '+format(d)+' см. Розбіжність повторів '+format(Math.abs(b-c))+' см.':'Одиниці різні. Не обчислюй зміну без переведення  міліметрів у сантиметри.';set('evidenceRes',t);return t}
 for(let id of ['a','b','c'])$(id).addEventListener('input',r);$('units').addEventListener('input',r);$('units').addEventListener('change',r);$('saveEvidence').addEventListener('click',()=>{let t='Доказ: '+r();note(t);set('evidenceLog','Записано: '+t)});r();
-</script></body></html>
+</script><script src="https://kasyask.github.io/geography-lessons/assets/textbook-access.js?v=20260911-ebook" data-textbook-access="global"></script>
+</body></html>
