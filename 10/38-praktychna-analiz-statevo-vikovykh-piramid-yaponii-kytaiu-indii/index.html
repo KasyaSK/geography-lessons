@@ -29,4 +29,5 @@ const PYRA={"JPN": {"name": "Японія", "series": [["0–4", 1.7066381407259
 $('#countryB').value='IND';
 function ageCompare(){let i=N('#cohort');let a=PYRA[$('#countryA').value],b=PYRA[$('#countryB').value];let sa=a.series[i],sb=b.series[i];let s=(p,v)=>p.name+': чоловіки '+fmt(v[1])+'%, жінки '+fmt(v[2])+'%, разом '+fmt(v[1]+v[2])+'%, ≈ '+fmt(p.population*(v[1]+v[2])/100/1000000)+' млн';$('#cohortOut').textContent=sa[0]+' років · '+s(a,sa)+' | '+s(b,sb)}
 ['#countryA','#countryB','#cohort'].forEach(x=>$(x).addEventListener('change',ageCompare));ageCompare();
-</script></body></html>
+</script><script src="https://kasyask.github.io/geography-lessons/assets/textbook-access.js?v=20260911-ebook" data-textbook-access="global"></script>
+</body></html>
