@@ -1,0 +1,99 @@
+{
+  "soil-map": {
+    "url": "https://commons.wikimedia.org/wiki/File:Global_soils_map_USDA.jpg",
+    "author": "Natural Resources Conservation Service / USDA",
+    "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Global_soils_map_USDA.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "license_text": "Public domain"
+  },
+  "chernozem": {
+    "url": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%BE%D1%80%D0%BD%D0%BE%D0%B7%D0%B5%D0%BC.JPG",
+    "author": "The original uploader was Michaila vnuk at Ukrainian Wikipedia.",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/d/dd/%D0%A7%D0%BE%D1%80%D0%BD%D0%BE%D0%B7%D0%B5%D0%BC.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "license_text": "CC BY-SA 3.0"
+  },
+  "soil-south": {
+    "url": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%BE%D1%84%D1%96%D0%BB%D1%8C_%D1%87%D0%BE%D1%80%D0%BD%D0%BE%D0%B7%D0%B5%D0%BC%D1%83_%D0%BF%D1%96%D0%B2%D0%B4%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE.JPG",
+    "author": "The original uploader was Michaila vnuk at Ukrainian Wikipedia.",
+    "license": "https://www.gnu.org/licenses/fdl.html",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/f/f4/%D0%9F%D1%80%D0%BE%D1%84%D1%96%D0%BB%D1%8C_%D1%87%D0%BE%D1%80%D0%BD%D0%BE%D0%B7%D0%B5%D0%BC%D1%83_%D0%BF%D1%96%D0%B2%D0%B4%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "license_text": "GFDL"
+  },
+  "rainforest": {
+    "url": "https://commons.wikimedia.org/wiki/File:Chiapas_Rainforest.jpg",
+    "author": "Bild von bere von awstburg auf Pixabay",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/2/24/Chiapas_Rainforest.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "license_text": "CC0"
+  },
+  "tundra": {
+    "url": "https://commons.wikimedia.org/wiki/File:Tundra_looking_south_toward_Brooks_Range%2C_Alaska.jpg",
+    "author": "U.S. Fish & Wildlife Service Original uploader was Mattisse at en.wikipedia",
+    "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/67/Tundra_looking_south_toward_Brooks_Range%2C_Alaska.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "license_text": "Public domain"
+  },
+  "taiga": {
+    "url": "https://commons.wikimedia.org/wiki/File:Taiga_Landscape_in_Canada.jpg",
+    "author": "peupleloup",
+    "license": "https://creativecommons.org/licenses/by-sa/2.0",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/93/Taiga_Landscape_in_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "license_text": "CC BY-SA 2.0"
+  },
+  "savanna": {
+    "url": "https://commons.wikimedia.org/wiki/File:Upland_South_Africa_Savanna.jpg",
+    "author": "Gossipguy",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Upland_South_Africa_Savanna.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "license_text": "CC BY-SA 3.0"
+  },
+  "blue-marble": {
+    "url": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble_%28remastered%29.jpg",
+    "author": "NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans",
+    "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/cb/The_Blue_Marble_%28remastered%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "license_text": "Public domain"
+  },
+  "limb": {
+    "url": "https://commons.wikimedia.org/wiki/File:ISS015-E-27659_-_View_of_atmospheric_limb.jpg",
+    "author": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+    "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/f/f4/ISS015-E-27659_-_View_of_atmospheric_limb.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "license_text": "Public domain"
+  },
+  "field": {
+    "url": "https://commons.wikimedia.org/wiki/File:02020_Chernozem_field_in_Ukraine.jpg",
+    "author": "Zbigniew Dylewski",
+    "license": "https://creativecommons.org/licenses/by/3.0",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/d/d0/02020_Chernozem_field_in_Ukraine.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "license_text": "CC BY 3.0"
+  },
+  "rapeseed": {
+    "url": "https://commons.wikimedia.org/wiki/File:Ripak_palmyrivka.JPG",
+    "author": "Artem Nagornyi",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/7/74/Ripak_palmyrivka.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "license_text": "CC BY-SA 4.0"
+  },
+  "quadrat": {
+    "url": "https://commons.wikimedia.org/wiki/File:Botanist_and_students_examining_the_species_distribution_using_quadrat.jpg",
+    "author": "Jaisuvyas",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Botanist_and_students_examining_the_species_distribution_using_quadrat.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "license_text": "CC BY-SA 4.0"
+  },
+  "herbarium": {
+    "url": "https://commons.wikimedia.org/wiki/File:Herbarium_specimens_-_Kyoto_University_Museum_-_DSC06472.JPG",
+    "author": "Daderot",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Herbarium_specimens_-_Kyoto_University_Museum_-_DSC06472.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "license_text": "CC0"
+  },
+  "phytoplankton": {
+    "author": "NASA Earth Observatory, MODIS/Terra",
+    "license_text": "NASA imagery; public domain",
+    "license": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "url": "https://science.nasa.gov/earth/earth-observatory/phytoplankton-bloom-off-newfoundland-45172/"
+  }
+}
