@@ -24,4 +24,5 @@ $('#a').addEventListener('input',update);$('#b').addEventListener('input',update
 $('#saveTrial').addEventListener('click',()=>{trials.push({a:N('#a'),b:N('#b'),result:fmt(value())+' °C'});$('#trials').textContent=trials.map((t,i)=>(i+1)+'. '+fmt(t.a)+'; '+fmt(t.b)+' → '+t.result).join(' | ')});
 $('#resetModel').addEventListener('click',()=>{$('#a').value=1500;$('#b').value=0.6;trials=[];$('#trials').textContent='Досліди очищено.';update()});update();
 if($('#quizsubmit'))$('#quizsubmit').addEventListener('click',()=>{let o=$('#quizout');if(!identity(o))return;let z=score('q',QKEYS);if(!z.complete){o.textContent='Дайте відповідь на всі 10 запитань.';return}assessmentResult='Тест '+z.correct+'/10 ('+(z.correct*10)+'%)';o.textContent=$('#student').value+' • '+$('#class').value+' • '+assessmentResult+' • '+new Date().toLocaleString('uk-UA') });
-</script></body></html>
+</script><script src="https://kasyask.github.io/geography-lessons/assets/textbook-access.js?v=20260911-ebook" data-textbook-access="global"></script>
+</body></html>
