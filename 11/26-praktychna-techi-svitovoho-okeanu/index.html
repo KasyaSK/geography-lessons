@@ -31,4 +31,5 @@ function drawArrows(){let X=x=>(x+180)/360*880,Y=y=>(90-y)/180*400;$('#arrowGrou
 $('#addArrow').addEventListener('click',()=>addArrow(N('#al1'),N('#at1'),N('#al2'),N('#at2')));
 $('#clearArrows').addEventListener('click',()=>{currArrows=[];firstArrow=null;drawArrows()});
 $('#arrowPlot').addEventListener('click',ev=>{let r=ev.currentTarget.getBoundingClientRect(),x=(ev.clientX-r.left)/r.width*360-180,y=90-(ev.clientY-r.top)/r.height*460*180/400;if(y < -90||y>90)return;if(!firstArrow){firstArrow=[x,y];$('#al1').value=x.toFixed(2);$('#at1').value=y.toFixed(2);$('#arrowStatus').textContent='Початок вибрано; натисніть кінець течії.'}else{$('#al2').value=x.toFixed(2);$('#at2').value=y.toFixed(2);addArrow(firstArrow[0],firstArrow[1],x,y);firstArrow=null}});
-</script></body></html>
+</script><script src="https://kasyask.github.io/geography-lessons/assets/textbook-access.js?v=20260911-ebook" data-textbook-access="global"></script>
+</body></html>
