@@ -1,0 +1,38 @@
+{
+ "khort-sat": {
+  "filename": "Khortytsia Island from space.jpg",
+  "credit": "NASA",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Khortytsia_Island_from_space.jpg"
+ },
+ "kyiv-sat": {
+  "credit": "NASA Earth Observatory, Jesse Allen, University of Maryland GLCF, Landsat 7 (14.09.2001)",
+  "license": "NASA public use",
+  "source": "https://science.nasa.gov/earth/earth-observatory/kiev-ukraine-6378/"
+ },
+ "oleshky": {
+  "credit": "NASA Earth Observatory, Lauren Dauphin, Landsat/USGS 2019",
+  "license": "NASA public use",
+  "source": "https://science.nasa.gov/earth/earth-observatory/oleshky-sands-145801/"
+ },
+ "carpath-sat": {
+  "credit": "NASA EO, Lauren Dauphin, MODIS (05–14.10.2018)",
+  "license": "NASA public use",
+  "source": "https://science.nasa.gov/earth/earth-observatory/mountains-of-fall-color-92915/"
+ },
+ "floods": {
+  "credit": "NASA MODIS Rapid Response Team (29.07.2008)",
+  "license": "NASA public use",
+  "source": "https://science.nasa.gov/earth/earth-observatory/floods-in-eastern-europe-20307/"
+ },
+ "balkans": {
+  "credit": "NASA MODIS/Jacques Descloitres (03.05.2002)",
+  "license": "NASA public use",
+  "source": "https://science.nasa.gov/earth/earth-observatory/the-balkans-2437/"
+ },
+ "romania": {
+  "credit": "NASA EO/Joshua Stevens, Landsat USGS 2020",
+  "license": "NASA public use",
+  "source": "https://science.nasa.gov/earth/earth-observatory/romanias-patchwork-of-farm-fields-147400/"
+ }
+}

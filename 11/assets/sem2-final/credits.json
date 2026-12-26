@@ -1,0 +1,172 @@
+{
+  "wdi": {
+    "ag": {
+      "code": "NV.AGR.TOTL.ZS",
+      "url": "https://api.worldbank.org/v2/country/UKR;POL;DEU;BRA;IND;ZAF;JPN;CAN/indicator/NV.AGR.TOTL.ZS?date=2000:2023&format=json&per_page=1000",
+      "lastupdated": "2026-12-16"
+    },
+    "ind": {
+      "code": "NV.IND.TOTL.ZS",
+      "url": "https://api.worldbank.org/v2/country/UKR;POL;DEU;BRA;IND;ZAF;JPN;CAN/indicator/NV.IND.TOTL.ZS?date=2000:2023&format=json&per_page=1000",
+      "lastupdated": "2026-12-16"
+    },
+    "srv": {
+      "code": "NV.SRV.TOTL.ZS",
+      "url": "https://api.worldbank.org/v2/country/UKR;POL;DEU;BRA;IND;ZAF;JPN;CAN/indicator/NV.SRV.TOTL.ZS?date=2000:2023&format=json&per_page=1000",
+      "lastupdated": "2026-12-16"
+    },
+    "man": {
+      "code": "NV.IND.MANF.ZS",
+      "url": "https://api.worldbank.org/v2/country/UKR;POL;DEU;BRA;IND;ZAF;JPN;CAN/indicator/NV.IND.MANF.ZS?date=2000:2023&format=json&per_page=1000",
+      "lastupdated": "2026-12-16"
+    },
+    "empag": {
+      "code": "SL.AGR.EMPL.ZS",
+      "url": "https://api.worldbank.org/v2/country/UKR;POL;DEU;BRA;IND;ZAF;JPN;CAN/indicator/SL.AGR.EMPL.ZS?date=2000:2023&format=json&per_page=1000",
+      "lastupdated": "2026-12-16"
+    },
+    "empind": {
+      "code": "SL.IND.EMPL.ZS",
+      "url": "https://api.worldbank.org/v2/country/UKR;POL;DEU;BRA;IND;ZAF;JPN;CAN/indicator/SL.IND.EMPL.ZS?date=2000:2023&format=json&per_page=1000",
+      "lastupdated": "2026-12-16"
+    },
+    "empsrv": {
+      "code": "SL.SRV.EMPL.ZS",
+      "url": "https://api.worldbank.org/v2/country/UKR;POL;DEU;BRA;IND;ZAF;JPN;CAN/indicator/SL.SRV.EMPL.ZS?date=2000:2023&format=json&per_page=1000",
+      "lastupdated": "2026-12-16"
+    },
+    "elec": {
+      "code": "EG.ELC.ACCS.ZS",
+      "url": "https://api.worldbank.org/v2/country/UKR;POL;DEU;BRA;IND;ZAF;JPN;CAN/indicator/EG.ELC.ACCS.ZS?date=2000:2023&format=json&per_page=1000",
+      "lastupdated": "2026-12-16"
+    },
+    "gdp": {
+      "code": "NY.GDP.PCAP.CD",
+      "url": "https://api.worldbank.org/v2/country/UKR;POL;DEU;BRA;IND;ZAF;JPN;CAN/indicator/NY.GDP.PCAP.CD?date=2000:2023&format=json&per_page=1000",
+      "lastupdated": "2026-12-16"
+    },
+    "co2": {
+      "code": "EN.GHG.CO2.PC.CE.AR5",
+      "url": "https://api.worldbank.org/v2/country/UKR;POL;DEU;BRA;IND;ZAF;JPN;CAN/indicator/EN.GHG.CO2.PC.CE.AR5?date=2000:2023&format=json&per_page=1000",
+      "lastupdated": "2026-12-16"
+    },
+    "ren": {
+      "code": "EG.FEC.RNEW.ZS",
+      "url": "https://api.worldbank.org/v2/country/UKR;POL;DEU;BRA;IND;ZAF;JPN;CAN/indicator/EG.FEC.RNEW.ZS?date=2000:2023&format=json&per_page=1000",
+      "lastupdated": "2026-12-16"
+    },
+    "urb": {
+      "code": "SP.URB.TOTL.IN.ZS",
+      "url": "https://api.worldbank.org/v2/country/UKR;POL;DEU;BRA;IND;ZAF;JPN;CAN/indicator/SP.URB.TOTL.IN.ZS?date=2000:2023&format=json&per_page=1000",
+      "lastupdated": "2026-12-16"
+    },
+    "life": {
+      "code": "SP.DYN.LE00.IN",
+      "url": "https://api.worldbank.org/v2/country/UKR;POL;DEU;BRA;IND;ZAF;JPN;CAN/indicator/SP.DYN.LE00.IN?date=2000:2023&format=json&per_page=1000",
+      "lastupdated": "2026-12-16"
+    },
+    "internet": {
+      "code": "IT.NET.USER.ZS",
+      "url": "https://api.worldbank.org/v2/country/UKR;POL;DEU;BRA;IND;ZAF;JPN;CAN/indicator/IT.NET.USER.ZS?date=2000:2023&format=json&per_page=1000",
+      "lastupdated": "2026-12-16"
+    },
+    "pop": {
+      "code": "SP.POP.TOTL",
+      "url": "https://api.worldbank.org/v2/country/UKR;POL;DEU;BRA;IND;ZAF;JPN;CAN/indicator/SP.POP.TOTL?date=2000:2023&format=json&per_page=1000",
+      "lastupdated": "2026-12-16"
+    }
+  },
+  "photos": {
+    "topo": {
+      "file": "topo.webp",
+      "title": "Фізична карта України, 2006, історичні англомовні підписи; Крим і Севастополь — Україна",
+      "author": "Captain Blood / Wikimedia Commons; relief data GMT (SRTM/ETOPO)",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ukraine_topo_en.jpg",
+      "description": "",
+      "legend": "Історичні назви: Dnipropetrovsk — сучасний Дніпро; Kyiv — сучасна міжнародна транслітерація Києва. Шкала висот наведена у метрах."
+    },
+    "fields": {
+      "file": "fields.webp",
+      "title": "Поля, лісові насадження і водойми центральної України, 26 серпня 2016",
+      "author": "ISS Crew Earth Observations Facility, NASA JSC",
+      "source": "https://science.nasa.gov/earth/earth-observatory/agriculture-marks-the-landscape-in-central-ukraine-91646/",
+      "license": "Джерело: NASA/DOE media; умови використання та авторство на сторінці",
+      "description": ""
+    },
+    "forest": {
+      "file": "forest.webp",
+      "title": "File:Букові праліси Карпат.jpg",
+      "author": "Khoroshkov",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%BA%D0%BE%D0%B2%D1%96_%D0%BF%D1%80%D0%B0%D0%BB%D1%96%D1%81%D0%B8_%D0%9A%D0%B0%D1%80%D0%BF%D0%B0%D1%82.jpg",
+      "description": "Росішний, Воловецький р-н, ДП «Воловецьке ЛГ», Нижньоволовецьке л-во, кв. 19, 24, 25"
+    },
+    "wind": {
+      "file": "wind.webp",
+      "title": "Вітрові турбіни біля Копенгагена, Данія",
+      "author": "Leonard G.",
+      "license": "CC SA 1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:DanishWindTurbines.jpg",
+      "description": ""
+    },
+    "landsolar": {
+      "file": "landsolar.webp",
+      "title": "Фотоелектричні панелі, США (приклад конструкції, не Україна)",
+      "author": "NREL",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:NREL_Array.jpg",
+      "description": ""
+    },
+    "blackbloom": {
+      "file": "blackbloom.webp",
+      "title": "Чорне море — цвітіння фітопланктону, 7 травня 2016",
+      "author": "NASA Aqua/MODIS, Norman Kuring",
+      "source": "https://science.nasa.gov/earth/earth-observatory/bloom-in-the-black-sea-88017/",
+      "license": "Джерело: NASA/DOE media; умови використання та авторство на сторінці",
+      "description": ""
+    },
+    "meanders": {
+      "file": "meanders.webp",
+      "title": "Меандри річки у північній Україні, ASTER 2001",
+      "author": "NASA/JPL-Caltech",
+      "source": "https://science.nasa.gov/photojournal/dneiper-river-ukraine/",
+      "license": "Джерело: NASA/DOE media; умови використання та авторство на сторінці",
+      "description": ""
+    },
+    "flood": {
+      "file": "flood.webp",
+      "title": "Повінь на Дністрі та Пруті після опадів у Карпатах, 29 липня 2008",
+      "author": "NASA MODIS Rapid Response Team",
+      "source": "https://science.nasa.gov/earth/earth-observatory/floods-in-eastern-europe-20307/",
+      "license": "Джерело: NASA/DOE media; умови використання та авторство на сторінці",
+      "description": ""
+    },
+    "karadag": {
+      "file": "karadag.webp",
+      "title": "File:Rock formations by the sea, Karadag, Crimea, Карадаг, Крым.jpg",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Rock_formations_by_the_sea%2C_Karadag%2C_Crimea%2C_%D0%9A%D0%B0%D1%80%D0%B0%D0%B4%D0%B0%D0%B3%2C_%D0%9A%D1%80%D1%8B%D0%BC.jpg",
+      "description": "Kara Dag, Karadag, Crimea, a volcanic rock formation rich in picturesque cliffs. Karadag (Kara Dag) is an ancient volcano, the product of Jurassic volcanism in Crimea."
+    },
+    "geology": {
+      "file": "geology.webp",
+      "title": "Тектонічні регіони України, 2009",
+      "author": "Alex Tora",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ukraine_geology.png",
+      "description": "",
+      "legend": "1 Український щит; 2 Ковельський виступ; 3 Волинсько-Подільська плита; 4 Карпатська складчаста область; 5 Західноєвропейська платформа; 6 Дніпровсько-Донецька западина; 7 Воронезький масив; 8 Донецька складчаста область; 9 Причорноморська западина; 10 Скіфська плита; 11 Кримська складчаста область."
+    }
+  },
+  "cartography": "Natural Earth revised recognized borders, public domain / UNGA 68/262; thematic maps by WDI; Ukrainian maps from verified repository grade 8, climate NASA POWER 1991–2020; admin map Natural Earth base plus administrative boundaries.",
+  "climate": {
+    "Ужгород": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN&community=RE&longitude=22.3&latitude=48.62&format=JSON&start=1991&end=2020",
+    "Львів": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN&community=RE&longitude=24.03&latitude=49.84&format=JSON&start=1991&end=2020",
+    "Київ": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN&community=RE&longitude=30.52&latitude=50.45&format=JSON&start=1991&end=2020",
+    "Одеса": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN&community=RE&longitude=30.72&latitude=46.48&format=JSON&start=1991&end=2020",
+    "Харків": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN&community=RE&longitude=36.23&latitude=49.99&format=JSON&start=1991&end=2020"
+  },
+  "sdg": "https://ukraine.un.org/uk/sdgs"
+}

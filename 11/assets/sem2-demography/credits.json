@@ -1,0 +1,32 @@
+{
+  "aral1964": {
+    "credit": "NASA/USGS, Argon 1964",
+    "license": "NASA public use",
+    "source": "https://science.nasa.gov/earth/earth-observatory/the-aral-sea-before-the-streams-ran-dry-77193/"
+  },
+  "aral2011": {
+    "credit": "NASA Earth Observatory, MODIS 2011",
+    "license": "NASA public use",
+    "source": "https://science.nasa.gov/earth/earth-observatory/aral-sea-2011-52002/"
+  },
+  "dust": {
+    "credit": "NASA/JSC ISS002-E-9147, 2001",
+    "license": "NASA public use",
+    "source": "https://science.nasa.gov/earth/earth-observatory/dust-storm-aral-sea-2057/"
+  },
+  "dhaka": {
+    "credit": "NASA EO Lauren Dauphin, Landsat historical data, article 2022",
+    "license": "NASA public use",
+    "source": "https://science.nasa.gov/earth/earth-observatory/rising-flood-risks-in-bangladesh-150274/"
+  },
+  "abuja": {
+    "credit": "NASA EO Lauren Dauphin Landsat historical data, article 2022",
+    "license": "NASA public use",
+    "source": "https://science.nasa.gov/earth/earth-observatory/building-abuja-149937/"
+  },
+  "night": {
+    "credit": "NASA EO, VIIRS Suomi NPP composite 2016",
+    "license": "NASA public use",
+    "source": "https://science.nasa.gov/earth/earth-observatory/night-light-maps-open-up-new-applications-90008/"
+  }
+}

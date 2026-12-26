@@ -1,0 +1,254 @@
+{
+  "nile": {
+    "file": "nile.webp",
+    "title": "Дельта Нілу, MODIS 19.06.2020",
+    "author": "MODIS Land Rapid Response Team, NASA GSFC",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Nile_River_Delta_(MODIS_2020-06-19).jpg"
+  },
+  "grand": {
+    "file": "grand.webp",
+    "title": "Гранд-Каньйон: ерозія річкою",
+    "author": "Luca Galuzzi (Lucag)",
+    "license": "CC BY-SA 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:USA_09847_Grand_Canyon_Luca_Galuzzi_2007.jpg"
+  },
+  "baikal": {
+    "file": "baikal.webp",
+    "title": "Озеро Байкал",
+    "author": "Jacques Descloitres, MODIS Land Rapid Response Team, NASA/GSFC",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Baikal.A2001296.0420.250m-NASA.jpg"
+  },
+  "svityaz": {
+    "file": "svityaz.webp",
+    "title": "Озеро Світязь, Україна",
+    "author": "Володимир Тертишник",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_clear_waters_of_Lake_Svityaz_under_the_clear_sky_of_Ukraine.jpg"
+  },
+  "karst": {
+    "file": "karst.webp",
+    "title": "Карстові форми: взаємодія підземної води й порід",
+    "author": "Chaojoker",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D5%84%D5%A1%D6%80%D5%A1%D5%B4%D5%A5%D6%84_%D5%A1%D5%B2%D5%A2%D5%B5%D5%B8%D6%82%D6%80.JPG"
+  },
+  "well": {
+    "file": "well.webp",
+    "title": "Криниця — приклад використання підземних вод",
+    "author": "Fred Bauder",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BacaFlowingWell.JPG"
+  },
+  "jakob": {
+    "file": "jakob.webp",
+    "title": "Льодовик Ілуліссат/Якобсгавн, Гренландія",
+    "author": "NASA/USGS",
+    "license": "NASA media usage guidelines",
+    "source": "https://photojournal.jpl.nasa.gov/catalog/PIA26117"
+  },
+  "glacier": {
+    "file": "glacier.webp",
+    "title": "Льодовик Періто-Морено, Аргентина",
+    "author": "Luca Galuzzi (Lucag)",
+    "license": "CC BY-SA 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Perito_Moreno_Glacier_Patagonia_Argentina_Luca_Galuzzi_2005.JPG"
+  },
+  "algae": {
+    "file": "algae.webp",
+    "title": "Цвітіння води: взаємодія живих організмів і гідросфери",
+    "author": "NASA Earth Observatory / Jesse Allen / ASTER",
+    "license": "NASA media usage guidelines",
+    "source": "https://science.nasa.gov/earth/earth-observatory/harmful-bloom-in-lake-atitlan-guatemala-41385/"
+  },
+  "caspian": {
+    "file": "caspian.webp",
+    "title": "Каспійське море — безстічна водойма",
+    "author": "Jeff Schmaltz, MODIS Rapid Response Team, NASA/GSFC",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Caspian_Sea_from_orbit.jpg"
+  },
+  "soil-map": {
+    "file": "soil-map.webp",
+    "title": "Карта ґрунтів світу, USDA NRCS",
+    "author": "Natural Resources Conservation Service / USDA",
+    "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Global_soils_map_USDA.jpg"
+  },
+  "chernozem": {
+    "file": "chernozem.webp",
+    "title": "Ґрунтовий профіль чорнозему",
+    "author": "The original uploader was Michaila vnuk at Ukrainian Wikipedia.",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%BE%D1%80%D0%BD%D0%BE%D0%B7%D0%B5%D0%BC.JPG"
+  },
+  "soil-south": {
+    "file": "soil-south.webp",
+    "title": "Ґрунтовий профіль південної України",
+    "author": "The original uploader was Michaila vnuk at Ukrainian Wikipedia.",
+    "license": "https://www.gnu.org/licenses/fdl.html",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%BE%D1%84%D1%96%D0%BB%D1%8C_%D1%87%D0%BE%D1%80%D0%BD%D0%BE%D0%B7%D0%B5%D0%BC%D1%83_%D0%BF%D1%96%D0%B2%D0%B4%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE.JPG"
+  },
+  "rainforest": {
+    "file": "rainforest.webp",
+    "title": "Вологий тропічний ліс",
+    "author": "Bild von bere von awstburg auf Pixabay",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Chiapas_Rainforest.jpg"
+  },
+  "tundra": {
+    "file": "tundra.webp",
+    "title": "Тундровий ландшафт",
+    "author": "U.S. Fish & Wildlife Service Original uploader was Mattisse at en.wikipedia",
+    "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Tundra_looking_south_toward_Brooks_Range%2C_Alaska.jpg"
+  },
+  "taiga": {
+    "file": "taiga.webp",
+    "title": "Тайга",
+    "author": "peupleloup",
+    "license": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Taiga_Landscape_in_Canada.jpg"
+  },
+  "savanna": {
+    "file": "savanna.webp",
+    "title": "Савана",
+    "author": "Gossipguy",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Upland_South_Africa_Savanna.jpg"
+  },
+  "blue-marble": {
+    "file": "blue-marble.webp",
+    "title": "Блакитна куля, знімок Землі NASA",
+    "author": "NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans",
+    "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble_%28remastered%29.jpg"
+  },
+  "limb": {
+    "file": "limb.webp",
+    "title": "Атмосфера Землі, знімок з космосу",
+    "author": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+    "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:ISS015-E-27659_-_View_of_atmospheric_limb.jpg"
+  },
+  "field": {
+    "file": "field.webp",
+    "title": "Поле: приклад землекористування",
+    "author": "Zbigniew Dylewski",
+    "license": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:02020_Chernozem_field_in_Ukraine.jpg"
+  },
+  "rapeseed": {
+    "file": "rapeseed.webp",
+    "title": "Сільськогосподарський ландшафт",
+    "author": "Artem Nagornyi",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ripak_palmyrivka.JPG"
+  },
+  "quadrat": {
+    "file": "quadrat.webp",
+    "title": "Дослідження рослинності методом пробної площі",
+    "author": "Jaisuvyas",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Botanist_and_students_examining_the_species_distribution_using_quadrat.jpg"
+  },
+  "phytoplankton": {
+    "file": "phytoplankton.webp",
+    "title": "Фітопланктон — мікроскопічні організми",
+    "author": "NASA Earth Observatory, MODIS/Terra",
+    "license": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "source": "https://science.nasa.gov/earth/earth-observatory/phytoplankton-bloom-off-newfoundland-45172/"
+  },
+  "topo": {
+    "file": "topo.webp",
+    "title": "Топографічна карта України",
+    "author": "Captain Blood / Wikimedia Commons; relief data GMT (SRTM/ETOPO)",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ukraine_topo_en.jpg"
+  },
+  "geology": {
+    "file": "geology.webp",
+    "title": "Геологічна карта України",
+    "author": "Alex Tora",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ukraine_geology.png"
+  },
+  "meanders": {
+    "file": "meanders.webp",
+    "title": "Меандри річки: документальне фото",
+    "author": "NASA/JPL-Caltech",
+    "license": "Джерело: NASA/DOE media; умови використання та авторство на сторінці",
+    "source": "https://science.nasa.gov/photojournal/dneiper-river-ukraine/"
+  },
+  "fields": {
+    "file": "fields.webp",
+    "title": "Супутникове зображення полів України",
+    "author": "ISS Crew Earth Observations Facility, NASA JSC",
+    "license": "Джерело: NASA/DOE media; умови використання та авторство на сторінці",
+    "source": "https://science.nasa.gov/earth/earth-observatory/agriculture-marks-the-landscape-in-central-ukraine-91646/"
+  },
+  "flood": {
+    "file": "flood.webp",
+    "title": "Затоплена територія: супутникове спостереження",
+    "author": "NASA MODIS Rapid Response Team",
+    "license": "Джерело: NASA/DOE media; умови використання та авторство на сторінці",
+    "source": "https://science.nasa.gov/earth/earth-observatory/floods-in-eastern-europe-20307/"
+  },
+  "forest": {
+    "file": "forest.webp",
+    "title": "Лісовий ландшафт",
+    "author": "Khoroshkov",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%BA%D0%BE%D0%B2%D1%96_%D0%BF%D1%80%D0%B0%D0%BB%D1%96%D1%81%D0%B8_%D0%9A%D0%B0%D1%80%D0%BF%D0%B0%D1%82.jpg"
+  },
+  "blackbloom": {
+    "file": "blackbloom.webp",
+    "title": "Чорне море: цвітіння фітопланктону зі супутника",
+    "author": "NASA Aqua/MODIS, Norman Kuring",
+    "license": "Джерело: NASA/DOE media; умови використання та авторство на сторінці",
+    "source": "https://science.nasa.gov/earth/earth-observatory/bloom-in-the-black-sea-88017/"
+  },
+  "blacksea": {
+    "file": "blacksea.webp",
+    "title": "Чорне море зі супутника",
+    "author": "NASA Earth Observatory",
+    "license": "Джерело: NASA/DOE media; умови використання та авторство на сторінці",
+    "source": "https://science.nasa.gov/earth/earth-observatory/black-sea-becomes-turquoise-9577/"
+  },
+  "karadag": {
+    "file": "karadag.webp",
+    "title": "Карадаг, Крим, Україна",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rock_formations_by_the_sea%2C_Karadag%2C_Crimea%2C_%D0%9A%D0%B0%D1%80%D0%B0%D0%B4%D0%B0%D0%B3%2C_%D0%9A%D1%80%D1%8B%D0%BC.jpg"
+  },
+  "carpathian": {
+    "file": "carpathian.webp",
+    "title": "Карпатський гірський ландшафт",
+    "author": "Z. Alina A.",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D0%BF%D0%B0%D1%82%D0%B8.jpg"
+  },
+  "ctd": {
+    "file": "ctd.webp",
+    "title": "CTD-зонд вимірює температуру, солоність через електропровідність і глибину",
+    "author": "NOAA",
+    "license": "US government; умови на сторінці джерела",
+    "source": "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex1907-background-data-media-ctd/"
+  },
+  "reef": {
+    "file": "reef.webp",
+    "title": "Кораловий риф із рибами",
+    "author": "NOAA Fisheries / Tom Moore",
+    "license": "US government; умови на сторінці джерела",
+    "source": "https://www.fisheries.noaa.gov/feature-story/how-are-fisheries-and-coral-reefs-connected"
+  },
+  "gulf": {
+    "file": "gulf.webp",
+    "title": "Мексиканська затока, супутникові дані NASA SVS",
+    "author": "NASA SVS",
+    "license": "US government; умови на сторінці джерела",
+    "source": "https://svs.gsfc.nasa.gov/30002"
+  }
+}

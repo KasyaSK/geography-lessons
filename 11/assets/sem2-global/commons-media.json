@@ -1,0 +1,37 @@
+{
+  "bauxite-mine": {
+    "source": "https://commons.wikimedia.org/wiki/File:Bauxite-mining.jpg",
+    "credit": "www.cape-york-australia.com, 2010 · CC BY-SA 3.0",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Bauxite-mining.jpg"
+  },
+  "bauxite-ore": {
+    "source": "https://commons.wikimedia.org/wiki/File:Bauxite_%28GeoDIL_number_-_156%29.jpg",
+    "credit": "University of North Dakota Mineralogy Collection #530 · CC0 1.0",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Bauxite_%28GeoDIL_number_-_156%29.jpg"
+  },
+  "al-ingots": {
+    "source": "https://commons.wikimedia.org/wiki/File:Ingots.JPG",
+    "credit": "MetalShaper, 2012 · CC BY-SA 3.0",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/5/56/Ingots.JPG"
+  },
+  "al-recycle": {
+    "source": "https://commons.wikimedia.org/wiki/File:Cans_recycling.jpg",
+    "credit": "Radulf del Maresme, 2010 · CC BY-SA 4.0",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/05/Cans_recycling.jpg"
+  },
+  "garment": {
+    "source": "https://commons.wikimedia.org/wiki/File:Garment_factory_in_Bangladesh_Women_working.jpg",
+    "credit": "Tareq Salahuddin, 2011 · CC BY 2.0",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Garment_factory_in_Bangladesh_Women_working.jpg"
+  },
+  "port": {
+    "source": "https://commons.wikimedia.org/wiki/File:Pasir_Panjang_Terminal_1.jpg",
+    "credit": "Rifleman 82, 2007 · Public domain",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/83/Pasir_Panjang_Terminal_1.jpg"
+  },
+  "un-hall": {
+    "source": "https://commons.wikimedia.org/wiki/File:United_Nations_General_Assembly_2024.jpg",
+    "credit": "Mojnsen, 2024 · CC BY-SA 4.0",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/b/bf/United_Nations_General_Assembly_2024.jpg"
+  }
+}
