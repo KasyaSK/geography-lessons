@@ -1,0 +1,90 @@
+{
+  "ramp": {
+    "caption": "Пандус у громадському просторі (приклад іншої країни)",
+    "author": "jsg1224",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Access_Ramp_1.JPG",
+    "local": "ramp.webp"
+  },
+  "market": {
+    "caption": "Ринок «Привоз», Одеса, 2006",
+    "author": "Dmytro Petishkin",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Pryvoz_Market%2C_Odesa.jpg",
+    "local": "market.webp"
+  },
+  "harvest": {
+    "caption": "Збирання пшениці в Україні, 21.07.2012",
+    "author": "VOA/J. Brooke",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Ukrainian_wheat_harvest.jpg",
+    "local": "harvest.webp"
+  },
+  "cowork": {
+    "caption": "Коворкінг бібліотеки Київського університету імені Бориса Грінченка, 2020",
+    "author": "Amgrew",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Co-working.jpg",
+    "local": "cowork.webp"
+  },
+  "employment": {
+    "caption": "Люботинський міський центр зайнятості, 2015 (архівне фото)",
+    "author": "Alex Kovrizhnyi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Lyubotyn_City_Employment_Center_%2801%29.jpg",
+    "local": "employment.webp"
+  },
+  "baker": {
+    "caption": "Працівниці пекарні «Добре, що є Галя», 2026 (фото роботи команди, без оцінки умов праці)",
+    "author": "U480124",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Dobre_shcho_ye_Galia_bakery_team.png",
+    "local": "baker.webp"
+  },
+  "croissants": {
+    "caption": "Пекарня у Києві, 2024",
+    "author": "Real archimedes of syracuse",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Lviv_Croissants_in_Kyiv.jpg",
+    "local": "croissants.webp"
+  },
+  "bus": {
+    "caption": "Доступний транспорт: автобус із пандусом (приклад іншої країни)",
+    "author": "Theofficialtsc",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:DisabledAccessBus.jpg",
+    "local": "bus.webp"
+  },
+  "library": {
+    "caption": "Бібліотекарки на події дарування книжок, 14.02.2023",
+    "author": "Perohanych",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%96%D0%B1%D0%BB%D1%96%D0%BE%D1%82%D0%B5%D0%BA%D0%B0%D1%80%D0%BA%D0%B8_%D0%B2_%D0%B4%D0%B5%D0%BD%D1%8C_%D0%B4%D0%B0%D1%80%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BE%D0%BA.jpg",
+    "local": "library.webp"
+  },
+  "training": {
+    "caption": "Навчання тренерів у Харкові, 19.01.2019",
+    "author": "Kharkivian (Сергій Петров)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Wikimedia_Ukraine_training_for_trainers_2019_in_Kharkiv_2019-01-19_by_Kharkivian_16.jpg",
+    "local": "training.webp"
+  },
+  "computer": {
+    "caption": "Комп’ютерна зала бібліотеки ім. В. Г. Короленка, Харків, 2025",
+    "author": "Venzz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Computer_room_of_the_Department_of_Information_and_Bibliographic_Work.jpg",
+    "local": "computer.webp"
+  }
+}

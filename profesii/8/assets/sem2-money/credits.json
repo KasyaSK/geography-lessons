@@ -1,0 +1,100 @@
+{
+  "designer": {
+    "file": "designer.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Graphic_Designer.jpg",
+    "author": "Amuzujoe",
+    "license": "CC BY-SA 4.0",
+    "caption": "Графічний дизайнер за роботою"
+  },
+  "cook": {
+    "file": "cook.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Chefs_at_Work_%28Unsplash%29.jpg",
+    "author": "Michael Browning",
+    "license": "CC0 1.0",
+    "caption": "Кухарі ресторану на робочому місці"
+  },
+  "barista": {
+    "file": "barista.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Barista_italian_coffee_style.jpg",
+    "author": "Markus Spiske",
+    "license": "CC BY 2.0",
+    "caption": "Бариста готує каву"
+  },
+  "engineer": {
+    "file": "engineer.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Engineer_working_on_a_3d-model.jpg",
+    "author": "Digitalboyare",
+    "license": "CC BY 4.0",
+    "caption": "Інженерна робота з 3D-моделлю"
+  },
+  "camera": {
+    "file": "camera.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Photographer-camera.jpg",
+    "author": "CCØ BAY",
+    "license": "CC0 1.0",
+    "caption": "Робота з камерою"
+  },
+  "lab": {
+    "file": "lab.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Technician_performing_laboratory_test.jpg",
+    "author": "Linda Bartlett, National Cancer Institute",
+    "license": "Public domain",
+    "caption": "Лабораторна працівниця виконує дослідження"
+  },
+  "store": {
+    "file": "store.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Velyka_Kishenya_store_in_Kyiv.jpg",
+    "author": "Maksym Kozlenko",
+    "license": "CC BY-SA 3.0",
+    "caption": "Продуктовий магазин у Києві, 2006 р."
+  },
+  "esc": {
+    "file": "esc.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Scientist_in_a_laboratory_Esculab.jpg",
+    "author": "Esculab / Wikimedia Commons",
+    "license": "CC0 1.0",
+    "caption": "Жінка працює в лабораторії"
+  },
+  "female_eng": {
+    "file": "female_eng.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Female_Civil_Engineer.jpg",
+    "author": "OLUWATOBILOBA",
+    "license": "CC BY-SA 4.0",
+    "caption": "Інженерка в Нігерії"
+  },
+  "female_struct": {
+    "file": "female_struct.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Female_Structural_Engineer.jpg",
+    "author": "OLUWATOBILOBA",
+    "license": "CC BY-SA 4.0",
+    "caption": "Інженерка оглядає будівельні роботи"
+  },
+  "nurse": {
+    "file": "nurse.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Christian_James_1_%2810686339395%29.jpg",
+    "author": "Christian James/AusAID",
+    "license": "CC BY 2.0",
+    "caption": "Медбрат і наставник Christian James, Папуа-Нова Гвінея"
+  },
+  "latte": {
+    "file": "latte.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:One_sided_feather_latte_art.jpg",
+    "author": "GeorgeMichaelFarewell",
+    "license": "CC BY-SA 4.0",
+    "caption": "Лате-арт: точність рухів"
+  },
+  "florist": {
+    "file": "florist.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Florist_working_on_a_bouquet_of_flowers.jpg",
+    "author": "direct2Florist",
+    "license": "CC BY 2.0",
+    "caption": "Флорист формує букет"
+  },
+  "welder": {
+    "file": "welder.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Welder_at_work.jpg",
+    "author": "Yemi Kacoutie",
+    "license": "CC BY-SA 4.0",
+    "caption": "Зварювальник працює в Руанді"
+  }
+}

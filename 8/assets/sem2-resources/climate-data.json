@@ -1,0 +1,542 @@
+{
+  "Ужгород": {
+    "coords": [
+      22.3,
+      48.62
+    ],
+    "data": {
+      "ALLSKY_SFC_SW_DWN": {
+        "JAN": 0.9663,
+        "FEB": 1.7336,
+        "MAR": 2.8165,
+        "APR": 4.1363,
+        "MAY": 5.1558,
+        "JUN": 5.5604,
+        "JUL": 5.5154,
+        "AUG": 5.003,
+        "SEP": 3.4525,
+        "OCT": 2.1422,
+        "NOV": 1.1663,
+        "DEC": 0.74,
+        "ANN": 3.2058
+      },
+      "PRECTOTCORR": {
+        "JAN": 1.58,
+        "FEB": 1.72,
+        "MAR": 1.45,
+        "APR": 1.65,
+        "MAY": 2.44,
+        "JUN": 2.54,
+        "JUL": 2.67,
+        "AUG": 1.95,
+        "SEP": 2.13,
+        "OCT": 1.93,
+        "NOV": 1.89,
+        "DEC": 1.98,
+        "ANN": 1.99
+      },
+      "T2M": {
+        "JAN": -4.13,
+        "FEB": -2.17,
+        "MAR": 2.94,
+        "APR": 9.48,
+        "MAY": 14.82,
+        "JUN": 18.68,
+        "JUL": 20.58,
+        "AUG": 20.53,
+        "SEP": 15.05,
+        "OCT": 9.12,
+        "NOV": 3.38,
+        "DEC": -2.5,
+        "ANN": 8.87
+      }
+    },
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN&community=RE&longitude=22.3&latitude=48.62&format=JSON&start=1991&end=2020"
+  },
+  "Львів": {
+    "coords": [
+      24.03,
+      49.84
+    ],
+    "data": {
+      "ALLSKY_SFC_SW_DWN": {
+        "JAN": 0.9329,
+        "FEB": 1.7249,
+        "MAR": 2.8224,
+        "APR": 4.1182,
+        "MAY": 5.2157,
+        "JUN": 5.6311,
+        "JUL": 5.4976,
+        "AUG": 4.8401,
+        "SEP": 3.38,
+        "OCT": 2.0816,
+        "NOV": 1.0393,
+        "DEC": 0.6824,
+        "ANN": 3.1705
+      },
+      "PRECTOTCORR": {
+        "JAN": 1.33,
+        "FEB": 1.53,
+        "MAR": 1.47,
+        "APR": 1.68,
+        "MAY": 2.79,
+        "JUN": 2.76,
+        "JUL": 2.88,
+        "AUG": 2.07,
+        "SEP": 2.26,
+        "OCT": 1.75,
+        "NOV": 1.54,
+        "DEC": 1.47,
+        "ANN": 1.96
+      },
+      "T2M": {
+        "JAN": -4.31,
+        "FEB": -2.62,
+        "MAR": 2.07,
+        "APR": 8.63,
+        "MAY": 14.13,
+        "JUN": 17.8,
+        "JUL": 19.69,
+        "AUG": 19.32,
+        "SEP": 14.1,
+        "OCT": 8.29,
+        "NOV": 2.67,
+        "DEC": -2.61,
+        "ANN": 8.15
+      }
+    },
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN&community=RE&longitude=24.03&latitude=49.84&format=JSON&start=1991&end=2020"
+  },
+  "Яремче": {
+    "coords": [
+      24.55,
+      48.45
+    ],
+    "data": {
+      "ALLSKY_SFC_SW_DWN": {
+        "JAN": 1.1056,
+        "FEB": 1.8707,
+        "MAR": 2.8891,
+        "APR": 4.0559,
+        "MAY": 5.0603,
+        "JUN": 5.4074,
+        "JUL": 5.4145,
+        "AUG": 4.7851,
+        "SEP": 3.4328,
+        "OCT": 2.2057,
+        "NOV": 1.2108,
+        "DEC": 0.841,
+        "ANN": 3.1961
+      },
+      "PRECTOTCORR": {
+        "JAN": 1.28,
+        "FEB": 1.55,
+        "MAR": 1.69,
+        "APR": 2.11,
+        "MAY": 3.26,
+        "JUN": 3.81,
+        "JUL": 3.5,
+        "AUG": 2.46,
+        "SEP": 2.53,
+        "OCT": 1.94,
+        "NOV": 1.55,
+        "DEC": 1.54,
+        "ANN": 2.27
+      },
+      "T2M": {
+        "JAN": -6.01,
+        "FEB": -4.64,
+        "MAR": -0.42,
+        "APR": 5.98,
+        "MAY": 11.48,
+        "JUN": 15.33,
+        "JUL": 17.29,
+        "AUG": 17.29,
+        "SEP": 12.04,
+        "OCT": 6.5,
+        "NOV": 1.17,
+        "DEC": -4.28,
+        "ANN": 6.03
+      }
+    },
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN&community=RE&longitude=24.55&latitude=48.45&format=JSON&start=1991&end=2020"
+  },
+  "Київ": {
+    "coords": [
+      30.52,
+      50.45
+    ],
+    "data": {
+      "ALLSKY_SFC_SW_DWN": {
+        "JAN": 0.8392,
+        "FEB": 1.6332,
+        "MAR": 2.9066,
+        "APR": 4.2059,
+        "MAY": 5.5882,
+        "JUN": 6.1009,
+        "JUL": 5.8852,
+        "AUG": 5.0336,
+        "SEP": 3.4698,
+        "OCT": 1.9978,
+        "NOV": 0.877,
+        "DEC": 0.5975,
+        "ANN": 3.2691
+      },
+      "PRECTOTCORR": {
+        "JAN": 1.26,
+        "FEB": 1.38,
+        "MAR": 1.34,
+        "APR": 1.43,
+        "MAY": 2.06,
+        "JUN": 2.37,
+        "JUL": 2.19,
+        "AUG": 1.66,
+        "SEP": 1.74,
+        "OCT": 1.51,
+        "NOV": 1.55,
+        "DEC": 1.51,
+        "ANN": 1.67
+      },
+      "T2M": {
+        "JAN": -6.07,
+        "FEB": -4.57,
+        "MAR": 0.97,
+        "APR": 8.73,
+        "MAY": 15.09,
+        "JUN": 19.14,
+        "JUL": 21.34,
+        "AUG": 20.57,
+        "SEP": 14.68,
+        "OCT": 7.76,
+        "NOV": 1.12,
+        "DEC": -4.22,
+        "ANN": 7.94
+      }
+    },
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN&community=RE&longitude=30.52&latitude=50.45&format=JSON&start=1991&end=2020"
+  },
+  "Одеса": {
+    "coords": [
+      30.72,
+      46.48
+    ],
+    "data": {
+      "ALLSKY_SFC_SW_DWN": {
+        "JAN": 1.1171,
+        "FEB": 1.971,
+        "MAR": 3.1678,
+        "APR": 4.7917,
+        "MAY": 6.1005,
+        "JUN": 6.5515,
+        "JUL": 6.5717,
+        "AUG": 5.7454,
+        "SEP": 4.18,
+        "OCT": 2.5624,
+        "NOV": 1.2869,
+        "DEC": 0.8903,
+        "ANN": 3.7531
+      },
+      "PRECTOTCORR": {
+        "JAN": 1.27,
+        "FEB": 1.22,
+        "MAR": 1.06,
+        "APR": 0.98,
+        "MAY": 1.37,
+        "JUN": 1.64,
+        "JUL": 1.29,
+        "AUG": 1.09,
+        "SEP": 1.33,
+        "OCT": 1.18,
+        "NOV": 1.35,
+        "DEC": 1.18,
+        "ANN": 1.25
+      },
+      "T2M": {
+        "JAN": -1.04,
+        "FEB": 0.24,
+        "MAR": 4.25,
+        "APR": 10.21,
+        "MAY": 16.79,
+        "JUN": 21.68,
+        "JUL": 24.41,
+        "AUG": 24.1,
+        "SEP": 18.34,
+        "OCT": 12.07,
+        "NOV": 6.07,
+        "DEC": 0.97,
+        "ANN": 11.56
+      }
+    },
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN&community=RE&longitude=30.72&latitude=46.48&format=JSON&start=1991&end=2020"
+  },
+  "Запоріжжя": {
+    "coords": [
+      35.14,
+      47.84
+    ],
+    "data": {
+      "ALLSKY_SFC_SW_DWN": {
+        "JAN": 1.0796,
+        "FEB": 1.822,
+        "MAR": 2.9845,
+        "APR": 4.5493,
+        "MAY": 5.9237,
+        "JUN": 6.4075,
+        "JUL": 6.3903,
+        "AUG": 5.5893,
+        "SEP": 4.0242,
+        "OCT": 2.4342,
+        "NOV": 1.2457,
+        "DEC": 0.8153,
+        "ANN": 3.614
+      },
+      "PRECTOTCORR": {
+        "JAN": 1.39,
+        "FEB": 1.28,
+        "MAR": 1.36,
+        "APR": 1.31,
+        "MAY": 1.64,
+        "JUN": 1.95,
+        "JUL": 1.38,
+        "AUG": 1.27,
+        "SEP": 1.35,
+        "OCT": 1.12,
+        "NOV": 1.38,
+        "DEC": 1.41,
+        "ANN": 1.41
+      },
+      "T2M": {
+        "JAN": -4.7,
+        "FEB": -3.18,
+        "MAR": 2.39,
+        "APR": 9.75,
+        "MAY": 16.36,
+        "JUN": 21.1,
+        "JUL": 23.95,
+        "AUG": 23.21,
+        "SEP": 16.82,
+        "OCT": 9.46,
+        "NOV": 2.27,
+        "DEC": -2.56,
+        "ANN": 9.64
+      }
+    },
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN&community=RE&longitude=35.14&latitude=47.84&format=JSON&start=1991&end=2020"
+  },
+  "Сімферополь": {
+    "coords": [
+      34.1,
+      44.95
+    ],
+    "data": {
+      "ALLSKY_SFC_SW_DWN": {
+        "JAN": 1.2348,
+        "FEB": 1.9962,
+        "MAR": 3.2063,
+        "APR": 4.8522,
+        "MAY": 6.0968,
+        "JUN": 6.7687,
+        "JUL": 6.8663,
+        "AUG": 5.9432,
+        "SEP": 4.4077,
+        "OCT": 2.7519,
+        "NOV": 1.5578,
+        "DEC": 1.0661,
+        "ANN": 3.9044
+      },
+      "PRECTOTCORR": {
+        "JAN": 1.34,
+        "FEB": 1.21,
+        "MAR": 1.16,
+        "APR": 1.08,
+        "MAY": 1.26,
+        "JUN": 1.74,
+        "JUL": 1.15,
+        "AUG": 1.32,
+        "SEP": 1.26,
+        "OCT": 1.39,
+        "NOV": 1.46,
+        "DEC": 1.42,
+        "ANN": 1.32
+      },
+      "T2M": {
+        "JAN": -0.4,
+        "FEB": 0.25,
+        "MAR": 3.63,
+        "APR": 9.05,
+        "MAY": 15.15,
+        "JUN": 19.96,
+        "JUL": 22.93,
+        "AUG": 22.58,
+        "SEP": 16.89,
+        "OCT": 10.85,
+        "NOV": 5.29,
+        "DEC": 1.32,
+        "ANN": 10.68
+      }
+    },
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN&community=RE&longitude=34.1&latitude=44.95&format=JSON&start=1991&end=2020"
+  },
+  "Чернігів": {
+    "coords": [
+      31.3,
+      51.5
+    ],
+    "data": {
+      "ALLSKY_SFC_SW_DWN": {
+        "JAN": 0.7962,
+        "FEB": 1.6233,
+        "MAR": 2.958,
+        "APR": 4.1567,
+        "MAY": 5.5124,
+        "JUN": 6.035,
+        "JUL": 5.7638,
+        "AUG": 4.9146,
+        "SEP": 3.3582,
+        "OCT": 1.873,
+        "NOV": 0.8114,
+        "DEC": 0.548,
+        "ANN": 3.2034
+      },
+      "PRECTOTCORR": {
+        "JAN": 1.32,
+        "FEB": 1.41,
+        "MAR": 1.34,
+        "APR": 1.38,
+        "MAY": 2.19,
+        "JUN": 2.13,
+        "JUL": 2.39,
+        "AUG": 1.64,
+        "SEP": 1.72,
+        "OCT": 1.71,
+        "NOV": 1.63,
+        "DEC": 1.57,
+        "ANN": 1.7
+      },
+      "T2M": {
+        "JAN": -6.95,
+        "FEB": -5.62,
+        "MAR": -0.08,
+        "APR": 8.06,
+        "MAY": 14.49,
+        "JUN": 18.47,
+        "JUL": 20.63,
+        "AUG": 19.84,
+        "SEP": 14.0,
+        "OCT": 7.07,
+        "NOV": 0.44,
+        "DEC": -5.0,
+        "ANN": 7.18
+      }
+    },
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN&community=RE&longitude=31.3&latitude=51.5&format=JSON&start=1991&end=2020"
+  },
+  "Харків": {
+    "coords": [
+      36.23,
+      49.99
+    ],
+    "data": {
+      "ALLSKY_SFC_SW_DWN": {
+        "JAN": 0.9357,
+        "FEB": 1.8643,
+        "MAR": 3.0527,
+        "APR": 4.2143,
+        "MAY": 5.6503,
+        "JUN": 6.2258,
+        "JUL": 6.0615,
+        "AUG": 5.2639,
+        "SEP": 3.6949,
+        "OCT": 2.0997,
+        "NOV": 1.0232,
+        "DEC": 0.6454,
+        "ANN": 3.4015
+      },
+      "PRECTOTCORR": {
+        "JAN": 1.39,
+        "FEB": 1.3,
+        "MAR": 1.39,
+        "APR": 1.31,
+        "MAY": 1.92,
+        "JUN": 2.07,
+        "JUL": 1.98,
+        "AUG": 1.3,
+        "SEP": 1.58,
+        "OCT": 1.51,
+        "NOV": 1.42,
+        "DEC": 1.5,
+        "ANN": 1.56
+      },
+      "T2M": {
+        "JAN": -7.45,
+        "FEB": -6.18,
+        "MAR": -0.16,
+        "APR": 8.14,
+        "MAY": 14.86,
+        "JUN": 19.37,
+        "JUL": 22.21,
+        "AUG": 21.5,
+        "SEP": 15.04,
+        "OCT": 7.49,
+        "NOV": 0.18,
+        "DEC": -5.07,
+        "ANN": 7.56
+      }
+    },
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN&community=RE&longitude=36.23&latitude=49.99&format=JSON&start=1991&end=2020"
+  },
+  "Ялта": {
+    "coords": [
+      34.17,
+      44.5
+    ],
+    "data": {
+      "ALLSKY_SFC_SW_DWN": {
+        "JAN": 1.2348,
+        "FEB": 1.9962,
+        "MAR": 3.2063,
+        "APR": 4.8522,
+        "MAY": 6.0968,
+        "JUN": 6.7687,
+        "JUL": 6.8663,
+        "AUG": 5.9432,
+        "SEP": 4.4077,
+        "OCT": 2.7519,
+        "NOV": 1.5578,
+        "DEC": 1.0661,
+        "ANN": 3.9044
+      },
+      "PRECTOTCORR": {
+        "JAN": 1.63,
+        "FEB": 1.49,
+        "MAR": 1.29,
+        "APR": 1.15,
+        "MAY": 1.3,
+        "JUN": 1.65,
+        "JUL": 1.09,
+        "AUG": 1.31,
+        "SEP": 1.31,
+        "OCT": 1.55,
+        "NOV": 1.72,
+        "DEC": 1.71,
+        "ANN": 1.43
+      },
+      "T2M": {
+        "JAN": 3.57,
+        "FEB": 3.46,
+        "MAR": 5.58,
+        "APR": 9.59,
+        "MAY": 15.26,
+        "JUN": 20.44,
+        "JUL": 23.46,
+        "AUG": 23.84,
+        "SEP": 19.27,
+        "OCT": 14.07,
+        "NOV": 9.11,
+        "DEC": 5.42,
+        "ANN": 12.8
+      }
+    },
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN&community=RE&longitude=34.17&latitude=44.5&format=JSON&start=1991&end=2020"
+  }
+}

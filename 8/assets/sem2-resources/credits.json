@@ -1,0 +1,156 @@
+{
+  "hoverla": {
+    "file": "hoverla.webp",
+    "title": "File:Hoverla.jpg",
+    "author": "Dezidor",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hoverla.jpg",
+    "description": "Hoverla"
+  },
+  "carpathian": {
+    "file": "carpathian.webp",
+    "title": "File:Карпати.jpg",
+    "author": "Z. Alina A.",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D0%BF%D0%B0%D1%82%D0%B8.jpg",
+    "description": "\n\n\n\n\nThis is a photo of a natural heritage site in Ukraine, id: 21-212-5018\n\n"
+  },
+  "crimea": {
+    "file": "crimea.webp",
+    "title": "File:Ai-Petri.jpg",
+    "author": "Батяшев Александр",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ai-Petri.jpg",
+    "description": "The Mount Ay-Petri (Crimea, Ukraine) by clear weather"
+  },
+  "karadag": {
+    "file": "karadag.webp",
+    "title": "File:Rock formations by the sea, Karadag, Crimea, Карадаг, Крым.jpg",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rock_formations_by_the_sea%2C_Karadag%2C_Crimea%2C_%D0%9A%D0%B0%D1%80%D0%B0%D0%B4%D0%B0%D0%B3%2C_%D0%9A%D1%80%D1%8B%D0%BC.jpg",
+    "description": "Kara Dag, Karadag, Crimea, a volcanic rock formation rich in picturesque cliffs. Karadag (Kara Dag) is an ancient volcano, the product of Jurassic volcanism in Crimea."
+  },
+  "forest": {
+    "file": "forest.webp",
+    "title": "File:Букові праліси Карпат.jpg",
+    "author": "Khoroshkov",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%BA%D0%BE%D0%B2%D1%96_%D0%BF%D1%80%D0%B0%D0%BB%D1%96%D1%81%D0%B8_%D0%9A%D0%B0%D1%80%D0%BF%D0%B0%D1%82.jpg",
+    "description": "Росішний, Воловецький р-н, ДП «Воловецьке ЛГ», Нижньоволовецьке л-во, кв. 19, 24, 25"
+  },
+  "coal": {
+    "file": "coal.webp",
+    "title": "File:Coal anthracite.jpg",
+    "author": "Автор у джерелі",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Coal_anthracite.jpg",
+    "description": "Anthracite coal"
+  },
+  "granite": {
+    "file": "granite.webp",
+    "title": "File:Granite.jpg",
+    "author": "Автор у джерелі",
+    "license": "CC BY-SA 2.0 br",
+    "source": "https://commons.wikimedia.org/wiki/File:Granite.jpg",
+    "description": ""
+  },
+  "landsolar": {
+    "file": "landsolar.webp",
+    "title": "Фотоелектричні панелі, США (приклад конструкції, не Україна)",
+    "author": "NREL",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:NREL_Array.jpg",
+    "description": ""
+  },
+  "wind": {
+    "file": "wind.webp",
+    "title": "Вітрові турбіни біля Копенгагена, Данія",
+    "author": "Leonard G.",
+    "license": "CC SA 1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:DanishWindTurbines.jpg",
+    "description": ""
+  },
+  "iron": {
+    "file": "iron.webp",
+    "title": "Гематит, залізна руда, музейний/мінеральний зразок",
+    "author": "DanielCD",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hematite.jpg",
+    "description": ""
+  },
+  "topo": {
+    "file": "topo.webp",
+    "title": "Фізична карта України, 2006, історичні англомовні підписи; Крим і Севастополь — Україна",
+    "author": "Captain Blood / Wikimedia Commons; relief data GMT (SRTM/ETOPO)",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ukraine_topo_en.jpg",
+    "description": "",
+    "legend": "Історичні назви: Dnipropetrovsk — сучасний Дніпро; Kyiv — сучасна міжнародна транслітерація Києва. Шкала висот наведена у метрах."
+  },
+  "geology": {
+    "file": "geology.webp",
+    "title": "Тектонічні регіони України, 2009",
+    "author": "Alex Tora",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ukraine_geology.png",
+    "description": "",
+    "legend": "1 Український щит; 2 Ковельський виступ; 3 Волинсько-Подільська плита; 4 Карпатська складчаста область; 5 Західноєвропейська платформа; 6 Дніпровсько-Донецька западина; 7 Воронезький масив; 8 Донецька складчаста область; 9 Причорноморська западина; 10 Скіфська плита; 11 Кримська складчаста область."
+  },
+  "blacksea": {
+    "file": "blacksea.webp",
+    "title": "Чорне й Азовське моря, 2002; супутник MODIS",
+    "author": "NASA Earth Observatory",
+    "source": "https://science.nasa.gov/earth/earth-observatory/black-sea-becomes-turquoise-9577/",
+    "license": "Джерело: NASA/DOE media; умови використання та авторство на сторінці",
+    "description": ""
+  },
+  "blackbloom": {
+    "file": "blackbloom.webp",
+    "title": "Чорне море — цвітіння фітопланктону, 7 травня 2016",
+    "author": "NASA Aqua/MODIS, Norman Kuring",
+    "source": "https://science.nasa.gov/earth/earth-observatory/bloom-in-the-black-sea-88017/",
+    "license": "Джерело: NASA/DOE media; умови використання та авторство на сторінці",
+    "description": ""
+  },
+  "fields": {
+    "file": "fields.webp",
+    "title": "Поля, лісові насадження і водойми центральної України, 26 серпня 2016",
+    "author": "ISS Crew Earth Observations Facility, NASA JSC",
+    "source": "https://science.nasa.gov/earth/earth-observatory/agriculture-marks-the-landscape-in-central-ukraine-91646/",
+    "license": "Джерело: NASA/DOE media; умови використання та авторство на сторінці",
+    "description": ""
+  },
+  "canola": {
+    "file": "canola.webp",
+    "title": "Супутникове дослідження агроландшафтів України, 2022",
+    "author": "NASA Harvest / ESA / Planet, credits in linked source",
+    "source": "https://science.nasa.gov/earth/earth-observatory/measuring-wars-effect-on-a-global-breadbasket-150025/",
+    "license": "Джерело: NASA/DOE media; умови використання та авторство на сторінці",
+    "description": ""
+  },
+  "meanders": {
+    "file": "meanders.webp",
+    "title": "Меандри річки у північній Україні, ASTER 2001",
+    "author": "NASA/JPL-Caltech",
+    "source": "https://science.nasa.gov/photojournal/dneiper-river-ukraine/",
+    "license": "Джерело: NASA/DOE media; умови використання та авторство на сторінці",
+    "description": ""
+  },
+  "flood": {
+    "file": "flood.webp",
+    "title": "Повінь на Дністрі та Пруті після опадів у Карпатах, 29 липня 2008",
+    "author": "NASA MODIS Rapid Response Team",
+    "source": "https://science.nasa.gov/earth/earth-observatory/floods-in-eastern-europe-20307/",
+    "license": "Джерело: NASA/DOE media; умови використання та авторство на сторінці",
+    "description": ""
+  },
+  "balkan": {
+    "file": "balkan.webp",
+    "title": "Карпатська дуга і Трансильванська улоговина 3 травня 2002",
+    "author": "NASA MODIS",
+    "source": "https://science.nasa.gov/earth/earth-observatory/the-balkans-2437/",
+    "license": "Джерело: NASA/DOE media; умови використання та авторство на сторінці",
+    "description": ""
+  }
+}
