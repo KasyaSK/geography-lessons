@@ -24,4 +24,5 @@ const out=$('exportWork');if(out)out.addEventListener('click',()=>{const n=$('eN
 bind(['lat38','season38'],()=>{let l=+$('lat38').value,d=+$('season38').value,alt=90-Math.abs(l-d),p=Math.max(0,Math.sin(alt*Math.PI/180))*100;$('lat38V').textContent=l;$('alt38').textContent=alt.toFixed(1);$('solar38').textContent=p.toFixed(1);$('solbar38').style.width=p+'%';let a=Math.max(0,alt)*Math.PI/180,x=250-110*Math.cos(a),y=130-110*Math.sin(a);$('ray38').setAttribute('x1',x);$('ray38').setAttribute('y1',y);$('sun38').setAttribute('cx',x);$('sun38').setAttribute('cy',y)});
 bind(['month38'],()=>{let m=+$('month38').value,k=m-1;$('month38V').textContent=m;$('marine38').textContent=[5.55,5.82,7.94,10.52,13.73,16.80,19.04,18.73,15.92,12.30,8.37,5.94][k];$('land38').textContent=[-7.6,-5.9,-2.2,4.5,9.9,13.7,16.9,16.2,11.5,4.9,-1.7,-6.3][k]});
 
-})();</script></body></html>
+})();</script><script src="https://kasyask.github.io/geography-lessons/assets/textbook-access.js?v=20260911-ebook" data-textbook-access="global"></script>
+</body></html>

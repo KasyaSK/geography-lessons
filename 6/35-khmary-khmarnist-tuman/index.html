@@ -24,4 +24,5 @@ const out=$('exportWork');if(out)out.addEventListener('click',()=>{const n=$('eN
 bind(['temp35','dew35'],()=>{let t=+$('temp35').value,td=Math.min(t,+$('dew35').value);$('dew35').value=td;$('temp35V').textContent=t;$('dew35V').textContent=td;let h=125*(t-td);$('lcl').textContent=h;$('deltas').textContent=t-td;let y=242-Math.min(5000,h)/5000*218;$('cloudSym').setAttribute('transform','translate(0 '+(y-60)+')');$('cloudHeight').setAttribute('y2',y)});
 const c35=[95, 97, 99, 93, 87, 52, 16, 4, 2, 0, 8, 33, 82, 82, 59, 63, 71, 93, 95, 99, 100, 99, 100, 100];bind(['h35'],()=>{let h=+$('h35').value,c=c35[h];$('h35V').textContent=String(h).padStart(2,'0')+':00';$('cl35').textContent=c;$('ok35').textContent=Math.round(c/100*8);$('sky35').style.width=c+'%';$('clear35').style.width=100-c+'%'});
 
-})();</script></body></html>
+})();</script><script src="https://kasyask.github.io/geography-lessons/assets/textbook-access.js?v=20260911-ebook" data-textbook-access="global"></script>
+</body></html>

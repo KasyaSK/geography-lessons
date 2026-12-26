@@ -24,4 +24,5 @@ const out=$('exportWork');if(out)out.addEventListener('click',()=>{const n=$('eN
 bind(['r421','r422','r423'],()=>{let arr=[1,2,3].map(i=>+$('r42'+i).value);[1,2,3].forEach(i=>$('r42'+i+'V').textContent=arr[i-1]);let g=arr.indexOf(Math.min(...arr))+1;$('route42').textContent='Група '+g;$('routeWhy42').textContent=['','Спершу станція 2: розрахунки і прилади.','Спершу станція 3: таблиця, карта й висновок.','Спершу станція 4: закономірності й безпека.'][g]});
 bind(['cap42','real42','rain42','area42'],()=>{let cap=+$('cap42').value,re=+$('real42').value,r=+$('rain42').value,a=+$('area42').value;['cap42','real42','rain42','area42'].forEach(k=>$(k+'V').textContent=$(k).value);$('rh42').textContent=(100*Math.min(cap,re)/cap).toFixed(1);$('cond42').textContent=Math.max(0,re-cap);$('vol42').textContent=r*a});
 
-})();</script></body></html>
+})();</script><script src="https://kasyask.github.io/geography-lessons/assets/textbook-access.js?v=20260911-ebook" data-textbook-access="global"></script>
+</body></html>

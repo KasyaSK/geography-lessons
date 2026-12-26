@@ -24,4 +24,5 @@ const out=$('exportWork');if(out)out.addEventListener('click',()=>{const n=$('eN
 bind(['t34','v34'],()=>{let t=+$('t34').value,v=+$('v34').value,es=6.112*Math.exp(17.67*t/(t+243.5)),cap=216.7*es/(t+273.15),vap=Math.min(v,cap),rh=100*vap/cap;['t34','v34'].forEach(k=>$(k+'V').textContent=$(k).value);$('cap34').textContent=cap.toFixed(2);$('rh34').textContent=rh.toFixed(1);$('vap34').textContent=vap.toFixed(2);$('cond34').textContent=Math.max(0,v-cap).toFixed(2);$('humidBar').style.width=rh+'%'});
 bind(['area34','rhEv','windEv'],()=>{let i=+$('area34').value*(1-(+$('rhEv').value)/100)*(1+(+$('windEv').value)/4);['area34','rhEv','windEv'].forEach(k=>$(k+'V').textContent=$(k).value);$('evap34').textContent=i.toFixed(1);$('evapBar').style.width=i/30*100+'%'});
 
-})();</script></body></html>
+})();</script><script src="https://kasyask.github.io/geography-lessons/assets/textbook-access.js?v=20260911-ebook" data-textbook-access="global"></script>
+</body></html>
