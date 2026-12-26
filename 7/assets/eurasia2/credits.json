@@ -1,0 +1,87 @@
+{
+  "gobi": {
+    "source": "https://commons.wikimedia.org/wiki/File:Khongoryn_Els_sand_dunes.jpg",
+    "author": "Zoharby",
+    "license": "CC BY-SA 3.0"
+  },
+  "maquis": {
+    "source": "https://commons.wikimedia.org/wiki/File:Macchia01.jpg",
+    "author": "Markus Schweiss",
+    "license": "CC BY-SA 3.0"
+  },
+  "monsoon": {
+    "source": "https://commons.wikimedia.org/wiki/File:Seasonal_Tropical_Forest_South_Western_Ghats_moist_deciduous_forests_IMG20241212174738_02.jpg",
+    "author": "Rohitjahnavi",
+    "license": "CC0"
+  },
+  "borneo": {
+    "source": "https://commons.wikimedia.org/wiki/File:Borndipt.JPG",
+    "author": "T. R. Shankar Raman",
+    "license": "CC BY 3.0"
+  },
+  "prairie": {
+    "source": "https://commons.wikimedia.org/wiki/File:James_Woodworth_Prairie.jpg",
+    "author": "Peterwchen",
+    "license": "CC BY-SA 4.0"
+  },
+  "siberia": {
+    "source": "https://commons.wikimedia.org/wiki/File:Ergaki,_Siberian_pine_forest,_Spruce_forest,_Taiga,_Sayan_Mountains,_Siberia,_Russia.jpg",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0"
+  },
+  "degraded": {
+    "source": "https://commons.wikimedia.org/wiki/File:Degraded_rainforest_P1010417.jpg",
+    "author": "T. R. Shankar Raman",
+    "license": "CC BY 4.0"
+  },
+  "gobi_sat": {
+    "source": "https://commons.wikimedia.org/wiki/File:Gobi_Desert_(MODIS_2017-08-22).jpg",
+    "author": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC",
+    "license": "NASA public domain"
+  },
+  "india": {
+    "source": "https://commons.wikimedia.org/wiki/File:Mystic_Layers_of_Agumbe.jpg",
+    "author": "Pradyumnakp",
+    "license": "CC0"
+  },
+  "aral": {
+    "source": "https://commons.wikimedia.org/wiki/File:AralSea1989_2014.jpg",
+    "author": "NASA. Collage by Producercunningham.",
+    "license": "NASA public domain (collage by Producercunningham)"
+  },
+  "night": {
+    "source": "https://commons.wikimedia.org/wiki/File:Night_lights_2012-the_black_marbel.jpg",
+    "author": "NASA Earth Observatory image and animation by Robert Simmon, using Suomi NPP VIIRS data provided courtesy of Chris Elvidge (NOAA National Geophysical Data Center). Suomi NPP is the result of a partnership between NASA, NOAA, and the Department of Defense. Caption by Mike Carlowicz.",
+    "license": "NASA public domain"
+  },
+  "himalaya": {
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Everest,_Nepal,_Himalayas.jpg",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0"
+  },
+  "biomes_legend": {
+    "source": "https://commons.wikimedia.org/wiki/File:Vegetation.png",
+    "author": "Ville Koistinen (user Vzb83)",
+    "license": "CC BY-SA 3.0 / GFDL"
+  },
+  "eur_tundra": {
+    "source": "https://commons.wikimedia.org/wiki/File:Tundra_at_Adventfjord,_Svalbard.jpg",
+    "author": "AWeith",
+    "license": "CC BY-SA 4.0"
+  },
+  "forest_himalaya": {
+    "source": "https://commons.wikimedia.org/wiki/File:Forest_Gateway_to_the_Himalayas.jpg",
+    "author": "Megaurab09",
+    "license": "CC BY-SA 4.0"
+  },
+  "india_savanna": {
+    "source": "https://commons.wikimedia.org/wiki/File:Tropical_dry_thorn_savanna_IMG_20220322_110541.jpg",
+    "author": "T. R. Shankar Raman",
+    "license": "CC BY-SA 4.0"
+  },
+  "relief": {
+    "source": "https://commons.wikimedia.org/wiki/File:Asia_-_mapa_f%C3%ADsico_mudo_con_relieve_(Atlas_Abierto).png",
+    "author": "Atlas Abierto (https://atlasabierto.org)",
+    "license": "CC BY 4.0"
+  }
+}
