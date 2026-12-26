@@ -88,20 +88,34 @@
   `;
   if (!document.getElementById(style.id)) document.head.appendChild(style);
 
-  const isTextbookContext = (el) => {
-    const own = (el.textContent || '').toLowerCase();
-    const box = el.closest('article,section,.homecard,.card,.resource,.material,.homework,.task,.panel');
-    const ctx = ((box && box.textContent) || '').toLowerCase();
-    return own.includes('підруч') || ctx.includes('підручник');
+  // Only rewrite an unmistakable generic textbook link. A neighbouring
+  // reference (e.g. a scientific PDF citation) must never inherit this role.
+  // Deep links to a specific page/chapter remain the teacher's chosen reading.
+  const isGenericLegacyTextbook = (a) => {
+    const own = (a.textContent || '').toLowerCase().trim();
+    const raw = a.getAttribute('href') || '';
+    let url;
+    try { url = new URL(raw, location.href); } catch (_) { return false; }
+    if (!['http:', 'https:'].includes(url.protocol)) return false;
+    if (url.hash || [...url.searchParams.keys()].some(k => /^(page|p|chapter|section|paragraph)$/i.test(k))) return false;
+    if (/(§|параграф|сторінк|розділ)\s*\d/i.test(own)) return false;
+    const host = url.hostname.toLowerCase();
+    let path;
+    try { path = decodeURIComponent(url.pathname).toLowerCase(); } catch (_) { return false; }
+    const legacyTextbookSource =
+      (host === 'lib.imzo.gov.ua' || host === 'www.lib.imzo.gov.ua') && /pidruch|підруч|books2/.test(path) ||
+      (host === 'geneza.ua' || host === 'www.geneza.ua') && path.includes('/sites/default/files/ebooks/') ||
+      host === 'drive.google.com' ||
+      path.endsWith('.pdf') && /pidruch|підруч|textbook/.test(path);
+    const marked = a.dataset.textbookLegacy === 'true';
+    const genericLabel = /підруч/.test(own);
+    return (marked || genericLabel) && (marked || legacyTextbookSource);
   };
 
   const rewriteLegacyTextbookLinks = (root = document) => {
     if (!root.querySelectorAll) return;
     root.querySelectorAll('a[href]').forEach(a => {
-      if (!isTextbookContext(a)) return;
-      const href = (a.getAttribute('href') || '').toLowerCase();
-      const isLegacyFile = href.includes('.pdf') || href.includes('drive.google.com') || href.includes('lib.imzo.gov.ua') || href.includes('/sites/default/files/ebooks/');
-      if (!isLegacyFile) return;
+      if (!isGenericLegacyTextbook(a)) return;
       a.href = book.url;
       a.target = '_blank';
       a.rel = 'noopener noreferrer';
