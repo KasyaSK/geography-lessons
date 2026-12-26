@@ -1,0 +1,56 @@
+{
+  "nairobi": {
+    "source": "https://science.nasa.gov/earth/earth-observatory/nairobi-swells-with-urban-growth-88822/",
+    "original": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/88000/88822/nairobi_tm5_1986005.jpg?w=720&h=480&fit=clip",
+    "credit": "NASA Earth Observatory / Jesse Allen, Landsat USGS; 2016",
+    "size": [
+      720,
+      480
+    ]
+  },
+  "kenya": {
+    "source": "https://science.nasa.gov/earth/earth-observatory/lake-naivasha-kenya-4341/",
+    "original": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/4000/4341/naivasha_etm_2000027.jpg?w=540&h=711&fit=clip",
+    "credit": "NASA / Jesse Allen, University of Maryland Global Land Cover Facility; 1986/2000",
+    "size": [
+      532,
+      700
+    ]
+  },
+  "poland": {
+    "source": "https://science.nasa.gov/earth/earth-observatory/farming-on-the-straight-curved-and-narrow-154057/",
+    "original": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/154000/154057/suloszowaag_oli2_20240813.jpg?w=720&h=600&fit=clip",
+    "credit": "NASA Earth Observatory / Lauren Dauphin, Landsat 9 OLI-2, 2024",
+    "size": [
+      720,
+      600
+    ]
+  },
+  "newzealand": {
+    "source": "https://science.nasa.gov/earth/earth-observatory/new-zealand-where-river-and-winds-weave-89616/",
+    "original": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/89000/89616/eyrewell_oli_2015290.jpg?w=720&h=480&fit=clip",
+    "credit": "NASA Earth Observatory / Joshua Stevens, Landsat 8, 17.10.2015",
+    "size": [
+      720,
+      480
+    ]
+  },
+  "fiji": {
+    "source": "https://science.nasa.gov/earth/earth-observatory/mangroves-and-coral-reefs-viti-levu-fiji-42060/",
+    "original": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/42000/42060/fiji_ali_2009352.jpg?w=720&h=480&fit=clip",
+    "credit": "NASA Earth Observatory / Jesse Allen, EO-1 ALI, 18.12.2009",
+    "size": [
+      720,
+      480
+    ]
+  },
+  "kiribati": {
+    "source": "https://science.nasa.gov/earth/earth-observatory/kiritimati-kiribati-christmas-island-2301/",
+    "original": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/2000/2301/Kirimati_540.jpg?w=540&h=429&fit=clip",
+    "credit": "NASA/JSC, ISS astronaut mosaic, 16.01.2002",
+    "size": [
+      540,
+      429
+    ]
+  }
+}

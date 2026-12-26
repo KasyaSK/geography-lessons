@@ -1,0 +1,100 @@
+{
+  "engineer": {
+    "file": "engineer.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Engineer_working_on_a_3d-model.jpg",
+    "author": "Digitalboyare",
+    "license": "CC BY 4.0",
+    "caption": "Інженерна робота з 3D-моделлю"
+  },
+  "cook": {
+    "file": "cook.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Chefs_at_Work_%28Unsplash%29.jpg",
+    "author": "Michael Browning",
+    "license": "CC0 1.0",
+    "caption": "Кухарі ресторану на робочому місці"
+  },
+  "lab": {
+    "file": "lab.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Technician_performing_laboratory_test.jpg",
+    "author": "Linda Bartlett, National Cancer Institute",
+    "license": "Public domain",
+    "caption": "Лабораторна працівниця виконує дослідження"
+  },
+  "florist": {
+    "file": "florist.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Florist_working_on_a_bouquet_of_flowers.jpg",
+    "author": "direct2Florist",
+    "license": "CC BY 2.0",
+    "caption": "Флорист формує букет"
+  },
+  "designer": {
+    "file": "designer.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Graphic_Designer.jpg",
+    "author": "Amuzujoe",
+    "license": "CC BY-SA 4.0",
+    "caption": "Графічний дизайнер за роботою"
+  },
+  "camera": {
+    "file": "camera.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Photographer-camera.jpg",
+    "author": "CCØ BAY",
+    "license": "CC0 1.0",
+    "caption": "Робота з камерою"
+  },
+  "female_eng": {
+    "file": "female_eng.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Female_Civil_Engineer.jpg",
+    "author": "OLUWATOBILOBA",
+    "license": "CC BY-SA 4.0",
+    "caption": "Інженерка в Нігерії"
+  },
+  "nurse": {
+    "file": "nurse.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Christian_James_1_%2810686339395%29.jpg",
+    "author": "Christian James/AusAID",
+    "license": "CC BY 2.0",
+    "caption": "Медбрат і наставник Christian James, Папуа-Нова Гвінея"
+  },
+  "barista": {
+    "file": "barista.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Barista_italian_coffee_style.jpg",
+    "author": "Markus Spiske",
+    "license": "CC BY 2.0",
+    "caption": "Бариста готує каву"
+  },
+  "interview": {
+    "file": "interview.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Job_interview.jpg",
+    "author": "Alan Cleaver",
+    "license": "CC BY 2.0",
+    "caption": "Розмова кандидата й інтерв’юера за столом"
+  },
+  "meeting": {
+    "file": "meeting.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Team_Meeting.jpg",
+    "author": "woodleywonderworks",
+    "license": "CC BY 2.0",
+    "caption": "Команда за робочою зустріччю"
+  },
+  "workshop": {
+    "file": "workshop.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Photography_Workshop_%2835432415335%29.jpg",
+    "author": "Heidi Floyd/CDC Global Health",
+    "license": "CC BY 2.0",
+    "caption": "Учасники майстерні тренують фотографію на смартфонах"
+  },
+  "womaninterview": {
+    "file": "womaninterview.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Woman_Conducting_an_Interview.jpg",
+    "author": "amtec_photos / Amtec Staffing",
+    "license": "CC BY-SA 2.0",
+    "caption": "Навчальне фото: співбесіда кандидата з інтерв’юеркою"
+  },
+  "workshop2": {
+    "file": "workshop2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Photography_Workshop_%2835265817852%29.jpg",
+    "author": "Heidi Floyd/CDC Global Health",
+    "license": "CC BY 2.0",
+    "caption": "Учасники тренінгу перевіряють навички фотографування"
+  }
+}

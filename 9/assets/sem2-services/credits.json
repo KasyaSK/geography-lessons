@@ -1,0 +1,32 @@
+{
+  "suez": {
+    "credit": "NASA EO, Lauren Dauphin and Joshua Stevens, Landsat/USGS, архів 2021",
+    "license": "NASA public use",
+    "source": "https://science.nasa.gov/earth/earth-observatory/traffic-jam-on-the-suez-canal-148114/"
+  },
+  "paris": {
+    "credit": "NASA/JSC, ISS016-E-21564, 07.01.2008",
+    "license": "NASA public use",
+    "source": "https://science.nasa.gov/earth/earth-observatory/paris-france-8479/"
+  },
+  "rome": {
+    "credit": "NASA / Japan ASTER Science Team, Terra ASTER 05.05.2003",
+    "license": "NASA public use",
+    "source": "https://science.nasa.gov/earth/earth-observatory/rome-italy-3545/"
+  },
+  "london": {
+    "credit": "NASA/JSC, ISS045-E-32242, 27.09.2015",
+    "license": "NASA public use",
+    "source": "https://science.nasa.gov/earth/earth-observatory/london-at-night-87551/"
+  },
+  "silicon": {
+    "credit": "NASA EO/Jesse Allen, Landsat/USGS порівняння історичних даних",
+    "license": "NASA public use",
+    "source": "https://science.nasa.gov/earth/earth-observatory/a-clearer-view-of-silicon-valley-89554/"
+  },
+  "nyc": {
+    "credit": "NASA/JSC, ISS039-E-18538, 05.05.2014",
+    "license": "NASA public use",
+    "source": "https://science.nasa.gov/earth/earth-observatory/new-york-city-83828/"
+  }
+}

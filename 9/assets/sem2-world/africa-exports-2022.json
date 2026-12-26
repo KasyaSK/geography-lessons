@@ -1,0 +1,92 @@
+{
+  "food": {
+    "indicator": "TX.VAL.FOOD.ZS.UN",
+    "source": "https://api.worldbank.org/v2/country/NGA;AGO;DZA;ZMB;GHA;CIV;ZAF;EGY;KEN;MAR;ETH;BWA/indicator/TX.VAL.FOOD.ZS.UN?date=2022&format=json&per_page=100",
+    "values": {
+      "AGO": 0.226328132794036,
+      "BWA": 1.83198920206704,
+      "CIV": 44.6368951723843,
+      "EGY": 13.6883878066692,
+      "ETH": 81.5182604201948,
+      "GHA": 20.9793799804482,
+      "KEN": 48.7182042771137,
+      "MAR": 18.9937417004941,
+      "NGA": 2.753877323408,
+      "ZAF": 10.3922243694966,
+      "ZMB": 9.46751165720756
+    },
+    "year": 2022
+  },
+  "fuel": {
+    "indicator": "TX.VAL.FUEL.ZS.UN",
+    "source": "https://api.worldbank.org/v2/country/NGA;AGO;DZA;ZMB;GHA;CIV;ZAF;EGY;KEN;MAR;ETH;BWA/indicator/TX.VAL.FUEL.ZS.UN?date=2022&format=json&per_page=100",
+    "values": {
+      "AGO": 94.7828537809567,
+      "BWA": 0.69397347454585,
+      "CIV": 18.5182878304062,
+      "EGY": 35.9532117277136,
+      "ETH": 0.0081728528551792,
+      "GHA": 31.0014653616144,
+      "KEN": 1.37369379382007,
+      "MAR": 1.00965161630831,
+      "NGA": 90.7270761068365,
+      "ZAF": 14.3272920099043,
+      "ZMB": 2.81611636018103
+    },
+    "year": 2022
+  },
+  "ore": {
+    "indicator": "TX.VAL.MMTL.ZS.UN",
+    "source": "https://api.worldbank.org/v2/country/NGA;AGO;DZA;ZMB;GHA;CIV;ZAF;EGY;KEN;MAR;ETH;BWA/indicator/TX.VAL.MMTL.ZS.UN?date=2022&format=json&per_page=100",
+    "values": {
+      "AGO": 4.29273067276259,
+      "BWA": 4.93737697816672,
+      "CIV": 1.10726007801245,
+      "EGY": 2.91694131479414,
+      "ETH": 0.670250624917404,
+      "GHA": 1.8752282216153,
+      "KEN": 6.78261238103048,
+      "MAR": 5.85006591806819,
+      "NGA": 1.01390050979922,
+      "ZAF": 31.5450035556722,
+      "ZMB": 75.6024881567735
+    },
+    "year": 2022
+  },
+  "rawag": {
+    "indicator": "TX.VAL.AGRI.ZS.UN",
+    "source": "https://api.worldbank.org/v2/country/NGA;AGO;DZA;ZMB;GHA;CIV;ZAF;EGY;KEN;MAR;ETH;BWA/indicator/TX.VAL.AGRI.ZS.UN?date=2022&format=json&per_page=100",
+    "values": {
+      "AGO": 0.00141837962618319,
+      "BWA": 0.0295401616506101,
+      "CIV": 14.0750380434458,
+      "EGY": 1.0274185998013,
+      "ETH": 8.69813331229797,
+      "GHA": 1.3448227583434,
+      "KEN": 11.8660371916893,
+      "MAR": 0.562332991850747,
+      "NGA": 0.19930228049617,
+      "ZAF": 1.93400964084344,
+      "ZMB": 0.432861316707101
+    },
+    "year": 2022
+  },
+  "manufacture": {
+    "indicator": "TX.VAL.MANF.ZS.UN",
+    "source": "https://api.worldbank.org/v2/country/NGA;AGO;DZA;ZMB;GHA;CIV;ZAF;EGY;KEN;MAR;ETH;BWA/indicator/TX.VAL.MANF.ZS.UN?date=2022&format=json&per_page=100",
+    "values": {
+      "AGO": 0.685472770164225,
+      "BWA": 92.1692173726573,
+      "CIV": 9.992792746869,
+      "EGY": 43.2341450427666,
+      "ETH": 9.1051819793924,
+      "GHA": 6.29388233675744,
+      "KEN": 30.7644416223676,
+      "MAR": 73.3847770257556,
+      "NGA": 5.0692556645447,
+      "ZAF": 37.2933613317767,
+      "ZMB": 11.1418796411847
+    },
+    "year": 2022
+  }
+}

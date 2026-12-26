@@ -1,0 +1,156 @@
+{
+  "steelcoil": {
+    "file": "steelcoil.webp",
+    "title": "Рулони сталі у Фінляндії (2008)",
+    "author": "Methem (Mikko J. Putkonen)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Rolled_coils_in_Tornio_Sep2008.jpg",
+    "description": ""
+  },
+  "rolling": {
+    "file": "rolling.webp",
+    "title": "Історичний прокатний цех, Шотландія",
+    "author": "Dave Wilson, http://photography.webartz.com",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ravenscraig_Steel_Mill.jpg",
+    "description": ""
+  },
+  "iron": {
+    "file": "iron.webp",
+    "title": "Гематит — мінерал залізної руди",
+    "author": "DanielCD~commonswiki",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hematite.jpg",
+    "description": ""
+  },
+  "polymers": {
+    "file": "polymers.webp",
+    "title": "Полімерні гранули, напівфабрикат",
+    "author": "Teemeah",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Plastic_pellets_for_injection_molding.jpg",
+    "description": ""
+  },
+  "fertilizer": {
+    "file": "fertilizer.webp",
+    "title": "Гранульовані мінеральні добрива — готовий товар",
+    "author": "Labratcreative",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Polysulphate_Granular.jpg",
+    "description": ""
+  },
+  "pharma": {
+    "file": "pharma.webp",
+    "title": "Історичне фасування ліків у Великій Британії, 1945",
+    "author": "\nMinistry of Information Photo Division Photographer",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Substitute_For_Quinine-_the_Production_of_Mepacrine_at_a_Factory_Near_London%2C_England%2C_UK%2C_1945_D23833.jpg",
+    "description": ""
+  },
+  "car": {
+    "file": "car.webp",
+    "title": "Лінія складання цивільних легкових автомобілів у Південній Кореї, 2006",
+    "author": "User: Anonyme ",
+    "license": "CC BY 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Hyundai_car_assembly_line.jpg",
+    "description": ""
+  },
+  "oldcar": {
+    "file": "oldcar.webp",
+    "title": "Історична автомобільна складальна лінія Ford, 1913",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:AssemblyLine.jpg",
+    "description": ""
+  },
+  "poland": {
+    "file": "poland.webp",
+    "title": "Цивільне автомобільне складання, Польща, 2015",
+    "author": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:002_Production_line_-_car_assembly_line_in_General_Motors_Manufacturing_Poland_-_Gliwice%2C_Poland.jpg",
+    "description": ""
+  },
+  "tractor": {
+    "file": "tractor.webp",
+    "title": "Комбайн — приклад цивільного сільськогосподарського машинобудування",
+    "author": "Игоревич",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Combine_harvester.jpg",
+    "description": ""
+  },
+  "textile": {
+    "file": "textile.webp",
+    "title": "Прядильне виробництво в Італії, 1920",
+    "author": "Bernocchi",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Fashion_textile_spinning_production_in_the_Italian_factory_Mylius-Bernocchi_1920.jpg",
+    "description": ""
+  },
+  "sewing": {
+    "file": "sewing.webp",
+    "title": "Швейне виробництво у Бангладеш, 2011",
+    "author": "Tareq Salahuddin from Dhaka, Bangladesh",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Garment_factory_in_Bangladesh_Women_working.jpg",
+    "description": ""
+  },
+  "cutting": {
+    "file": "cutting.webp",
+    "title": "Розкрій матеріалу на швейному виробництві, Бангладеш",
+    "author": "Fahad Faisal",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Automatic_Cutting_Machine.JPG",
+    "description": ""
+  },
+  "bread": {
+    "file": "bread.webp",
+    "title": "Пакування хліба на автоматизованому виробництві в Німеччині",
+    "author": "KUKA Roboter GmbH, Bachmann",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Factory_Automation_Robotics_Palettizing_Bread.jpg",
+    "description": ""
+  },
+  "cheese": {
+    "file": "cheese.webp",
+    "title": "Виробництво сиру — харчова переробка молока",
+    "author": "No machine-readable author provided. MatthiasKabel assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Production_of_cheese_1.jpg",
+    "description": ""
+  },
+  "fields": {
+    "file": "fields.webp",
+    "title": "Поля, лісові насадження і водойми центральної України, 26 серпня 2016",
+    "author": "ISS Crew Earth Observations Facility, NASA JSC",
+    "source": "https://science.nasa.gov/earth/earth-observatory/agriculture-marks-the-landscape-in-central-ukraine-91646/",
+    "license": "Джерело: NASA/DOE media; умови використання та авторство на сторінці",
+    "description": ""
+  },
+  "canola": {
+    "file": "canola.webp",
+    "title": "Супутникове дослідження агроландшафтів України, 2022",
+    "author": "NASA Harvest / ESA / Planet, credits in linked source",
+    "source": "https://science.nasa.gov/earth/earth-observatory/measuring-wars-effect-on-a-global-breadbasket-150025/",
+    "license": "Джерело: NASA/DOE media; умови використання та авторство на сторінці",
+    "description": ""
+  },
+  "topo": {
+    "file": "topo.webp",
+    "title": "Фізична карта України, 2006, історичні англомовні підписи; Крим і Севастополь — Україна",
+    "author": "Captain Blood / Wikimedia Commons; relief data GMT (SRTM/ETOPO)",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ukraine_topo_en.jpg",
+    "description": "",
+    "legend": "Історичні назви: Dnipropetrovsk — сучасний Дніпро; Kyiv — сучасна міжнародна транслітерація Києва. Шкала висот наведена у метрах."
+  },
+  "geology": {
+    "file": "geology.webp",
+    "title": "Тектонічні регіони України, 2009",
+    "author": "Alex Tora",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ukraine_geology.png",
+    "description": "",
+    "legend": "1 Український щит; 2 Ковельський виступ; 3 Волинсько-Подільська плита; 4 Карпатська складчаста область; 5 Західноєвропейська платформа; 6 Дніпровсько-Донецька западина; 7 Воронезький масив; 8 Донецька складчаста область; 9 Причорноморська западина; 10 Скіфська плита; 11 Кримська складчаста область."
+  }
+}

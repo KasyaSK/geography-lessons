@@ -1,0 +1,22 @@
+{
+  "berlin": {
+    "source": "https://commons.wikimedia.org/wiki/File:Berlin_skyline.jpg",
+    "credit": "Angr · CC BY-SA 2.5",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/2/21/Berlin_skyline.jpg"
+  },
+  "warsaw": {
+    "source": "https://commons.wikimedia.org/wiki/File:Skyline_Warsaw_2023.jpg",
+    "credit": "MOs810 · CC BY 4.0",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/94/Skyline_Warsaw_2023.jpg"
+  },
+  "cocoa": {
+    "source": "https://commons.wikimedia.org/wiki/File:Cocoa_farming_in_Ghana.jpg",
+    "credit": "Rberchie · CC BY-SA 4.0",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Cocoa_farming_in_Ghana.jpg"
+  },
+  "sydney": {
+    "source": "https://commons.wikimedia.org/wiki/File:Sydney_Harbour_aerial.jpg",
+    "credit": "Tim Starling · CC BY 2.0, crop/colour Martin Kraft",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Sydney_Harbour_aerial.jpg"
+  }
+}

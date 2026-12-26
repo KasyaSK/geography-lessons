@@ -1,0 +1,803 @@
+{
+  "aviation": {
+    "indicator": "IS.AIR.PSGR",
+    "url": "https://api.worldbank.org/v2/country/USA;CHN;IND;GBR;DEU;ARE;JPN;TUR;FRA/indicator/IS.AIR.PSGR?format=json&date=2023&per_page=100",
+    "label": "Air transport, passengers carried",
+    "values": [
+      {
+        "iso": "ARE",
+        "country": "United Arab Emirates",
+        "year": "2023",
+        "value": 91062293
+      },
+      {
+        "iso": "CHN",
+        "country": "China",
+        "year": "2023",
+        "value": 619215886
+      },
+      {
+        "iso": "DEU",
+        "country": "Germany",
+        "year": "2023",
+        "value": 80199572
+      },
+      {
+        "iso": "FRA",
+        "country": "France",
+        "year": "2023",
+        "value": 64644716
+      },
+      {
+        "iso": "GBR",
+        "country": "United Kingdom",
+        "year": "2023",
+        "value": 118945920
+      },
+      {
+        "iso": "IND",
+        "country": "India",
+        "year": "2023",
+        "value": 180415784.228
+      },
+      {
+        "iso": "JPN",
+        "country": "Japan",
+        "year": "2023",
+        "value": 120305972
+      },
+      {
+        "iso": "TUR",
+        "country": "Turkiye",
+        "year": "2023",
+        "value": 125940241
+      },
+      {
+        "iso": "USA",
+        "country": "United States",
+        "year": "2023",
+        "value": 941557000
+      }
+    ]
+  },
+  "containers": {
+    "indicator": "IS.SHP.GOOD.TU",
+    "url": "https://api.worldbank.org/v2/country/CHN;USA;SGP;KOR;JPN;NLD;DEU;ARE;MYS/indicator/IS.SHP.GOOD.TU?format=json&date=2022&per_page=100",
+    "label": "Container port traffic (TEU: 20 foot equivalent units)",
+    "values": [
+      {
+        "iso": "ARE",
+        "country": "United Arab Emirates",
+        "year": "2022",
+        "value": 20391675
+      },
+      {
+        "iso": "CHN",
+        "country": "China",
+        "year": "2022",
+        "value": 268790000
+      },
+      {
+        "iso": "DEU",
+        "country": "Germany",
+        "year": "2022",
+        "value": 13733867
+      },
+      {
+        "iso": "JPN",
+        "country": "Japan",
+        "year": "2022",
+        "value": 22462583
+      },
+      {
+        "iso": "KOR",
+        "country": "Korea, Rep.",
+        "year": "2022",
+        "value": 28502044
+      },
+      {
+        "iso": "MYS",
+        "country": "Malaysia",
+        "year": "2022",
+        "value": 27293935
+      },
+      {
+        "iso": "NLD",
+        "country": "Netherlands",
+        "year": "2022",
+        "value": 14929333
+      },
+      {
+        "iso": "SGP",
+        "country": "Singapore",
+        "year": "2022",
+        "value": 37289600
+      },
+      {
+        "iso": "USA",
+        "country": "United States",
+        "year": "2022",
+        "value": 61191458
+      }
+    ]
+  },
+  "export": {
+    "indicator": "NE.EXP.GNFS.CD",
+    "url": "https://api.worldbank.org/v2/country/UKR;POL;DEU;CHN;USA/indicator/NE.EXP.GNFS.CD?format=json&date=2019:2023&per_page=100",
+    "label": "Exports of goods and services (current US$)",
+    "values": [
+      {
+        "iso": "CHN",
+        "country": "China",
+        "year": "2023",
+        "value": 3544871083629.99
+      },
+      {
+        "iso": "CHN",
+        "country": "China",
+        "year": "2022",
+        "value": 3705070541732.94
+      },
+      {
+        "iso": "CHN",
+        "country": "China",
+        "year": "2021",
+        "value": 3537510275664.18
+      },
+      {
+        "iso": "CHN",
+        "country": "China",
+        "year": "2020",
+        "value": 2739785089630.05
+      },
+      {
+        "iso": "CHN",
+        "country": "China",
+        "year": "2019",
+        "value": 2641188436779.61
+      },
+      {
+        "iso": "DEU",
+        "country": "Germany",
+        "year": "2023",
+        "value": 1975080956766.7
+      },
+      {
+        "iso": "DEU",
+        "country": "Germany",
+        "year": "2022",
+        "value": 1919661333175.1
+      },
+      {
+        "iso": "DEU",
+        "country": "Germany",
+        "year": "2021",
+        "value": 1853751466635.63
+      },
+      {
+        "iso": "DEU",
+        "country": "Germany",
+        "year": "2020",
+        "value": 1543572959203.12
+      },
+      {
+        "iso": "DEU",
+        "country": "Germany",
+        "year": "2019",
+        "value": 1678094529145.1
+      },
+      {
+        "iso": "POL",
+        "country": "Poland",
+        "year": "2023",
+        "value": 470257077151.136
+      },
+      {
+        "iso": "POL",
+        "country": "Poland",
+        "year": "2022",
+        "value": 433728761282.735
+      },
+      {
+        "iso": "POL",
+        "country": "Poland",
+        "year": "2021",
+        "value": 393088751264.328
+      },
+      {
+        "iso": "POL",
+        "country": "Poland",
+        "year": "2020",
+        "value": 317704377851.373
+      },
+      {
+        "iso": "POL",
+        "country": "Poland",
+        "year": "2019",
+        "value": 317089370014.651
+      },
+      {
+        "iso": "UKR",
+        "country": "Ukraine",
+        "year": "2023",
+        "value": 51286538169.6103
+      },
+      {
+        "iso": "UKR",
+        "country": "Ukraine",
+        "year": "2022",
+        "value": 57417372455.43
+      },
+      {
+        "iso": "UKR",
+        "country": "Ukraine",
+        "year": "2021",
+        "value": 81281413098.7658
+      },
+      {
+        "iso": "UKR",
+        "country": "Ukraine",
+        "year": "2020",
+        "value": 60801578067.778
+      },
+      {
+        "iso": "UKR",
+        "country": "Ukraine",
+        "year": "2019",
+        "value": 63448583044.48
+      },
+      {
+        "iso": "USA",
+        "country": "United States",
+        "year": "2023",
+        "value": 3073360000000
+      },
+      {
+        "iso": "USA",
+        "country": "United States",
+        "year": "2022",
+        "value": 3036430000000
+      },
+      {
+        "iso": "USA",
+        "country": "United States",
+        "year": "2021",
+        "value": 2568697000000
+      },
+      {
+        "iso": "USA",
+        "country": "United States",
+        "year": "2020",
+        "value": 2163837000000
+      },
+      {
+        "iso": "USA",
+        "country": "United States",
+        "year": "2019",
+        "value": 2539391000000
+      }
+    ]
+  },
+  "import": {
+    "indicator": "NE.IMP.GNFS.CD",
+    "url": "https://api.worldbank.org/v2/country/UKR;POL;DEU;CHN;USA/indicator/NE.IMP.GNFS.CD?format=json&date=2019:2023&per_page=100",
+    "label": "Imports of goods and services (current US$)",
+    "values": [
+      {
+        "iso": "CHN",
+        "country": "China",
+        "year": "2023",
+        "value": 3167502597270.62
+      },
+      {
+        "iso": "CHN",
+        "country": "China",
+        "year": "2022",
+        "value": 3166016135466.04
+      },
+      {
+        "iso": "CHN",
+        "country": "China",
+        "year": "2021",
+        "value": 3132116155608.99
+      },
+      {
+        "iso": "CHN",
+        "country": "China",
+        "year": "2020",
+        "value": 2409650385958.21
+      },
+      {
+        "iso": "CHN",
+        "country": "China",
+        "year": "2019",
+        "value": 2521036548135.69
+      },
+      {
+        "iso": "DEU",
+        "country": "Germany",
+        "year": "2023",
+        "value": 1807124257058.86
+      },
+      {
+        "iso": "DEU",
+        "country": "Germany",
+        "year": "2022",
+        "value": 1833017544278.22
+      },
+      {
+        "iso": "DEU",
+        "country": "Germany",
+        "year": "2021",
+        "value": 1642705651186.02
+      },
+      {
+        "iso": "DEU",
+        "country": "Germany",
+        "year": "2020",
+        "value": 1344640089495.72
+      },
+      {
+        "iso": "DEU",
+        "country": "Germany",
+        "year": "2019",
+        "value": 1463809196376.47
+      },
+      {
+        "iso": "POL",
+        "country": "Poland",
+        "year": "2023",
+        "value": 423641820629.422
+      },
+      {
+        "iso": "POL",
+        "country": "Poland",
+        "year": "2022",
+        "value": 422016820864.164
+      },
+      {
+        "iso": "POL",
+        "country": "Poland",
+        "year": "2021",
+        "value": 371023800786.561
+      },
+      {
+        "iso": "POL",
+        "country": "Poland",
+        "year": "2020",
+        "value": 283720588327.144
+      },
+      {
+        "iso": "POL",
+        "country": "Poland",
+        "year": "2019",
+        "value": 295123034348.038
+      },
+      {
+        "iso": "UKR",
+        "country": "Ukraine",
+        "year": "2023",
+        "value": 89177561166.1766
+      },
+      {
+        "iso": "UKR",
+        "country": "Ukraine",
+        "year": "2022",
+        "value": 84155821685.1726
+      },
+      {
+        "iso": "UKR",
+        "country": "Ukraine",
+        "year": "2021",
+        "value": 83920880266.57
+      },
+      {
+        "iso": "UKR",
+        "country": "Ukraine",
+        "year": "2020",
+        "value": 63171454470.3735
+      },
+      {
+        "iso": "UKR",
+        "country": "Ukraine",
+        "year": "2019",
+        "value": 75832862621.1614
+      },
+      {
+        "iso": "USA",
+        "country": "United States",
+        "year": "2023",
+        "value": 3859856000000
+      },
+      {
+        "iso": "USA",
+        "country": "United States",
+        "year": "2022",
+        "value": 3974319000000
+      },
+      {
+        "iso": "USA",
+        "country": "United States",
+        "year": "2021",
+        "value": 3417930000000
+      },
+      {
+        "iso": "USA",
+        "country": "United States",
+        "year": "2020",
+        "value": 2782391000000
+      },
+      {
+        "iso": "USA",
+        "country": "United States",
+        "year": "2019",
+        "value": 3116681000000
+      }
+    ]
+  },
+  "arrivals": {
+    "indicator": "ST.INT.ARVL",
+    "url": "https://api.worldbank.org/v2/country/FRA;ESP;USA;CHN;ITA;TUR;MEX;THA;UKR/indicator/ST.INT.ARVL?format=json&date=2019&per_page=100",
+    "label": "International tourism, number of arrivals",
+    "values": [
+      {
+        "iso": "CHN",
+        "country": "China",
+        "year": "2019",
+        "value": 162538000
+      },
+      {
+        "iso": "ESP",
+        "country": "Spain",
+        "year": "2019",
+        "value": 126170000
+      },
+      {
+        "iso": "FRA",
+        "country": "France",
+        "year": "2019",
+        "value": 217877000
+      },
+      {
+        "iso": "ITA",
+        "country": "Italy",
+        "year": "2019",
+        "value": 95399000
+      },
+      {
+        "iso": "MEX",
+        "country": "Mexico",
+        "year": "2019",
+        "value": 97406000
+      },
+      {
+        "iso": "THA",
+        "country": "Thailand",
+        "year": "2019",
+        "value": 39916000
+      },
+      {
+        "iso": "TUR",
+        "country": "Turkiye",
+        "year": "2019",
+        "value": 51747000
+      },
+      {
+        "iso": "UKR",
+        "country": "Ukraine",
+        "year": "2019",
+        "value": 13710000
+      },
+      {
+        "iso": "USA",
+        "country": "United States",
+        "year": "2019",
+        "value": 165478000
+      }
+    ]
+  },
+  "tourism_receipts": {
+    "indicator": "ST.INT.RCPT.CD",
+    "url": "https://api.worldbank.org/v2/country/FRA;ESP;USA;CHN;ITA;TUR;MEX;THA;UKR/indicator/ST.INT.RCPT.CD?format=json&date=2019&per_page=100",
+    "label": "International tourism, receipts (current US$)",
+    "values": [
+      {
+        "iso": "FRA",
+        "country": "France",
+        "year": "2019",
+        "value": 70776000000
+      },
+      {
+        "iso": "ITA",
+        "country": "Italy",
+        "year": "2019",
+        "value": 51910000000
+      },
+      {
+        "iso": "MEX",
+        "country": "Mexico",
+        "year": "2019",
+        "value": 25847000000
+      },
+      {
+        "iso": "THA",
+        "country": "Thailand",
+        "year": "2019",
+        "value": 64371000000
+      },
+      {
+        "iso": "TUR",
+        "country": "Turkiye",
+        "year": "2019",
+        "value": 41415000000
+      },
+      {
+        "iso": "UKR",
+        "country": "Ukraine",
+        "year": "2019",
+        "value": 2595000000
+      },
+      {
+        "iso": "USA",
+        "country": "United States",
+        "year": "2019",
+        "value": 239447000000
+      }
+    ]
+  },
+  "rd": {
+    "indicator": "GB.XPD.RSDV.GD.ZS",
+    "url": "https://api.worldbank.org/v2/country/USA;KOR;ISR;JPN;CHN;DEU;POL;UKR;GBR;SGP;FRA;CHE/indicator/GB.XPD.RSDV.GD.ZS?format=json&date=2022&per_page=100",
+    "label": "Research and development expenditure (% of GDP)",
+    "values": [
+      {
+        "iso": "CHN",
+        "country": "China",
+        "year": "2022",
+        "value": 2.4945
+      },
+      {
+        "iso": "DEU",
+        "country": "Germany",
+        "year": "2022",
+        "value": 3.0436
+      },
+      {
+        "iso": "FRA",
+        "country": "France",
+        "year": "2022",
+        "value": 2.22057
+      },
+      {
+        "iso": "GBR",
+        "country": "United Kingdom",
+        "year": "2022",
+        "value": 2.6941
+      },
+      {
+        "iso": "ISR",
+        "country": "Israel",
+        "year": "2022",
+        "value": 6.1786
+      },
+      {
+        "iso": "JPN",
+        "country": "Japan",
+        "year": "2022",
+        "value": 3.25871
+      },
+      {
+        "iso": "KOR",
+        "country": "Korea, Rep.",
+        "year": "2022",
+        "value": 4.84753
+      },
+      {
+        "iso": "POL",
+        "country": "Poland",
+        "year": "2022",
+        "value": 1.44162
+      },
+      {
+        "iso": "SGP",
+        "country": "Singapore",
+        "year": "2022",
+        "value": 1.7898
+      },
+      {
+        "iso": "UKR",
+        "country": "Ukraine",
+        "year": "2022",
+        "value": 0.32673
+      },
+      {
+        "iso": "USA",
+        "country": "United States",
+        "year": "2022",
+        "value": 3.48097
+      }
+    ]
+  },
+  "finance": {
+    "indicator": "FS.AST.PRVT.GD.ZS",
+    "url": "https://api.worldbank.org/v2/country/USA;DEU;GBR;CHE;SGP;JPN;CHN;UKR;POL/indicator/FS.AST.PRVT.GD.ZS?format=json&date=2022&per_page=100",
+    "label": "Domestic credit to private sector (% of GDP)",
+    "values": [
+      {
+        "iso": "CHE",
+        "country": "Switzerland",
+        "year": "2022",
+        "value": 151.516853945134
+      },
+      {
+        "iso": "CHN",
+        "country": "China",
+        "year": "2022",
+        "value": 181.785162429715
+      },
+      {
+        "iso": "DEU",
+        "country": "Germany",
+        "year": "2022",
+        "value": 80.6497981613861
+      },
+      {
+        "iso": "GBR",
+        "country": "United Kingdom",
+        "year": "2022",
+        "value": 125.648912653715
+      },
+      {
+        "iso": "JPN",
+        "country": "Japan",
+        "year": "2022",
+        "value": 186.54834684731
+      },
+      {
+        "iso": "POL",
+        "country": "Poland",
+        "year": "2022",
+        "value": 39.3159295032007
+      },
+      {
+        "iso": "UKR",
+        "country": "Ukraine",
+        "year": "2022",
+        "value": 23.3160378131568
+      },
+      {
+        "iso": "USA",
+        "country": "United States",
+        "year": "2022",
+        "value": 187.087355429321
+      }
+    ]
+  },
+  "ict": {
+    "indicator": "BX.GSR.CCIS.CD",
+    "url": "https://api.worldbank.org/v2/country/UKR;IND;IRL;USA;DEU;POL;CHN;GBR;ISR;SGP/indicator/BX.GSR.CCIS.CD?format=json&date=2022:2023&per_page=100",
+    "label": "ICT service exports (BoP, current US$)",
+    "values": [
+      {
+        "iso": "CHN",
+        "country": "China",
+        "year": "2023",
+        "value": 57967257522.42
+      },
+      {
+        "iso": "CHN",
+        "country": "China",
+        "year": "2022",
+        "value": 55893716412.98
+      },
+      {
+        "iso": "DEU",
+        "country": "Germany",
+        "year": "2023",
+        "value": 50415761702.0222
+      },
+      {
+        "iso": "DEU",
+        "country": "Germany",
+        "year": "2022",
+        "value": 43511557384.6456
+      },
+      {
+        "iso": "GBR",
+        "country": "United Kingdom",
+        "year": "2023",
+        "value": 53014649083.4825
+      },
+      {
+        "iso": "GBR",
+        "country": "United Kingdom",
+        "year": "2022",
+        "value": 46893039919.5162
+      },
+      {
+        "iso": "IND",
+        "country": "India",
+        "year": "2023",
+        "value": 162588882964.279
+      },
+      {
+        "iso": "IND",
+        "country": "India",
+        "year": "2022",
+        "value": 144798242741.809
+      },
+      {
+        "iso": "IRL",
+        "country": "Ireland",
+        "year": "2023",
+        "value": 246946257949.176
+      },
+      {
+        "iso": "IRL",
+        "country": "Ireland",
+        "year": "2022",
+        "value": 215747855467.979
+      },
+      {
+        "iso": "ISR",
+        "country": "Israel",
+        "year": "2023",
+        "value": 48555000000
+      },
+      {
+        "iso": "ISR",
+        "country": "Israel",
+        "year": "2022",
+        "value": 44295600000
+      },
+      {
+        "iso": "POL",
+        "country": "Poland",
+        "year": "2023",
+        "value": 16853000000
+      },
+      {
+        "iso": "POL",
+        "country": "Poland",
+        "year": "2022",
+        "value": 13481000000
+      },
+      {
+        "iso": "SGP",
+        "country": "Singapore",
+        "year": "2023",
+        "value": 28034580344.0657
+      },
+      {
+        "iso": "SGP",
+        "country": "Singapore",
+        "year": "2022",
+        "value": 24824492263.056
+      },
+      {
+        "iso": "UKR",
+        "country": "Ukraine",
+        "year": "2023",
+        "value": 6884000000
+      },
+      {
+        "iso": "UKR",
+        "country": "Ukraine",
+        "year": "2022",
+        "value": 7501000000
+      },
+      {
+        "iso": "USA",
+        "country": "United States",
+        "year": "2023",
+        "value": 79562000000
+      },
+      {
+        "iso": "USA",
+        "country": "United States",
+        "year": "2022",
+        "value": 71407000000
+      }
+    ]
+  }
+}
