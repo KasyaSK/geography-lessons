@@ -1,0 +1,103 @@
+{
+  "poland": {
+    "file": "poland.webp",
+    "title": "Цивільне автомобільне складання, Польща, 2015",
+    "author": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:002_Production_line_-_car_assembly_line_in_General_Motors_Manufacturing_Poland_-_Gliwice%2C_Poland.jpg",
+    "description": ""
+  },
+  "textile": {
+    "file": "textile.webp",
+    "title": "Прядильне виробництво в Італії, 1920",
+    "author": "Bernocchi",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Fashion_textile_spinning_production_in_the_Italian_factory_Mylius-Bernocchi_1920.jpg",
+    "description": ""
+  },
+  "bread": {
+    "file": "bread.webp",
+    "title": "Пакування хліба на автоматизованому виробництві в Німеччині",
+    "author": "KUKA Roboter GmbH, Bachmann",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Factory_Automation_Robotics_Palettizing_Bread.jpg",
+    "description": ""
+  },
+  "steelcoil": {
+    "file": "steelcoil.webp",
+    "title": "Рулони сталі у Фінляндії (2008)",
+    "author": "Methem (Mikko J. Putkonen)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Rolled_coils_in_Tornio_Sep2008.jpg",
+    "description": ""
+  },
+  "fields": {
+    "file": "fields.webp",
+    "title": "Поля, лісові насадження і водойми центральної України, 26 серпня 2016",
+    "author": "ISS Crew Earth Observations Facility, NASA JSC",
+    "source": "https://science.nasa.gov/earth/earth-observatory/agriculture-marks-the-landscape-in-central-ukraine-91646/",
+    "license": "Джерело: NASA/DOE media; умови використання та авторство на сторінці",
+    "description": ""
+  },
+  "paris": {
+    "credit": "NASA/JSC, ISS016-E-21564, 07.01.2008",
+    "license": "NASA public use",
+    "source": "https://science.nasa.gov/earth/earth-observatory/paris-france-8479/"
+  },
+  "london": {
+    "credit": "NASA/JSC, ISS045-E-32242, 27.09.2015",
+    "license": "NASA public use",
+    "source": "https://science.nasa.gov/earth/earth-observatory/london-at-night-87551/"
+  },
+  "silicon": {
+    "credit": "NASA EO/Jesse Allen, Landsat/USGS порівняння історичних даних",
+    "license": "NASA public use",
+    "source": "https://science.nasa.gov/earth/earth-observatory/a-clearer-view-of-silicon-valley-89554/"
+  },
+  "engineer": {
+    "file": "engineer.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Engineer_working_on_a_3d-model.jpg",
+    "author": "Digitalboyare",
+    "license": "CC BY 4.0",
+    "caption": "Інженерна робота з 3D-моделлю"
+  },
+  "lab": {
+    "file": "lab.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Technician_performing_laboratory_test.jpg",
+    "author": "Linda Bartlett, National Cancer Institute",
+    "license": "Public domain",
+    "caption": "Лабораторна працівниця виконує дослідження"
+  },
+  "meeting": {
+    "file": "meeting.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Team_Meeting.jpg",
+    "author": "woodleywonderworks",
+    "license": "CC BY 2.0",
+    "caption": "Команда за робочою зустріччю"
+  },
+  "designer": {
+    "file": "designer.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Graphic_Designer.jpg",
+    "author": "Amuzujoe",
+    "license": "CC BY-SA 4.0",
+    "caption": "Графічний дизайнер за роботою"
+  },
+  "maidan": {
+    "author": "Andrew Milligan sumo",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Independence_Square%2C_Maidan_Nezalezhnosti%2C_Kiev_%2841888394660%29.jpg",
+    "title": "Майдан Незалежності, Київ, 2018"
+  },
+  "europarl": {
+    "author": "jeffowenphotos",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hemicycle_of_Louise_Weiss_building_of_the_European_Parliament%2C_Strasbourg.jpg",
+    "title": "Зала Європейського парламенту, Страсбург, 2010"
+  },
+  "un": {
+    "author": "DinoSoupCanada",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:UNGA_Full_view.png",
+    "title": "Зала Генеральної Асамблеї ООН, 2023"
+  }
+}

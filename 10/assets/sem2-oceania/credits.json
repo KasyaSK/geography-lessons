@@ -1,0 +1,57 @@
+{
+  "aus": {
+    "credit": "NASA MODIS, Jeff Schmaltz, 2003",
+    "license": "NASA public use",
+    "source": "https://science.nasa.gov/earth/earth-observatory/southeastern-australia-3973/"
+  },
+  "farms": {
+    "credit": "NASA EO Joshua Stevens/Jesse Allen, EO-1 ALI 2013",
+    "license": "NASA public use",
+    "source": "https://science.nasa.gov/earth/earth-observatory/agriculture-in-southeast-australia-87578/"
+  },
+  "pilbara": {
+    "credit": "NASA EO Joshua Stevens, ASTER 2004",
+    "license": "NASA public use",
+    "source": "https://science.nasa.gov/earth/earth-observatory/assembling-australia-149654/"
+  },
+  "nz": {
+    "credit": "NASA/JSC ISS Crew Earth Observations",
+    "license": "NASA public use",
+    "source": "https://science.nasa.gov/earth/earth-observatory/the-spine-of-south-island-149512/"
+  },
+  "auckland": {
+    "credit": "NASA Landsat 7, 2002",
+    "license": "NASA public use",
+    "source": "https://science.nasa.gov/earth/earth-observatory/auckland-new-zealand-37245/"
+  },
+  "christchurch": {
+    "credit": "NASA/JSC ISS Crew Earth Observations",
+    "license": "NASA public use",
+    "source": "https://science.nasa.gov/earth/earth-observatory/banks-peninsula-new-zealand-148499/"
+  },
+  "tarawa": {
+    "credit": "NASA STS088-707-6, 1998",
+    "license": "NASA public use",
+    "source": "https://science.nasa.gov/earth/earth-observatory/tarawa-and-maiana-atolls-6148/"
+  },
+  "samoa": {
+    "credit": "NASA ISS055-E-70602, 2018",
+    "license": "NASA public use",
+    "source": "https://science.nasa.gov/earth/earth-observatory/savaii-and-upolu-in-sunglint-92821/"
+  },
+  "kiritimati": {
+    "credit": "NASA ISS photo mosaic, 2002",
+    "license": "NASA public use",
+    "source": "https://science.nasa.gov/earth/earth-observatory/kiritimati-kiribati-christmas-island-2301/"
+  },
+  "bay": {
+    "credit": "NASA/JSC ISS Crew Earth Observations",
+    "license": "NASA public use",
+    "source": "https://science.nasa.gov/earth/earth-observatory/port-stephens-bay-151616/"
+  },
+  "riverland": {
+    "credit": "NASA ISS050-E-36713 and ISS050-E-36717, 2017",
+    "license": "NASA public use",
+    "source": "https://science.nasa.gov/earth/earth-observatory/south-australia-wet-and-dry-90080/"
+  }
+}

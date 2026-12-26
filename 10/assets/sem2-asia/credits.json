@@ -1,0 +1,232 @@
+{
+  "fuji": {
+    "file": "fuji.webp",
+    "title": "Фудзі та озеро Каваґуті — природний ландшафт Японії",
+    "author": "Midori",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lake_Kawaguchiko_Sakura_Mount_Fuji_4.JPG",
+    "description": "File:Lake Kawaguchiko Sakura Mount Fuji 4.JPG"
+  },
+  "shinkansen": {
+    "file": "shinkansen.webp",
+    "title": "Японський швидкісний пасажирський поїзд Shinkansen",
+    "author": "Dllu",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Line_scan_photo_of_Shinkansen_N700A_Series_Set_G13_in_2017,_car_01.png",
+    "description": "File:Line scan photo of Shinkansen N700A Series Set G13 in 2017, car 01.png"
+  },
+  "seoul": {
+    "file": "seoul.webp",
+    "title": "Сеул — міський ландшафт Республіки Корея",
+    "author": "Jimmy McIntyre - Editor HDR One Magazine",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Seoul_Skyline_from_Namsan_(6907572103).jpg",
+    "description": "File:Seoul Skyline from Namsan (6907572103).jpg"
+  },
+  "korea-palace": {
+    "file": "korea-palace.webp",
+    "title": "Кьонбоккун, Сеул — культурний ландшафт",
+    "author": "Frank Schulenburg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gyeonghoeru_(Royal_Banquet_Hall)_at_Gyeongbokgung_Palace,_Seoul.jpg",
+    "description": "File:Gyeonghoeru (Royal Banquet Hall) at Gyeongbokgung Palace, Seoul.jpg"
+  },
+  "tokyo": {
+    "file": "tokyo.webp",
+    "title": "Токіо вночі, 23.12.2020 — знімок з МКС",
+    "author": "NASA / Earth Observatory; Astronaut photograph ISS064-E-15098 was acquired on December 23, 2020, with a Nikon D5 digital camera using a 400 millimeter focal length and is provided by the ISS Crew Earth Observations Facility and the Earth Science and Remote Sensing Unit, Johnson Space Center",
+    "license": "NASA image use guidelines",
+    "source": "https://science.nasa.gov/earth/earth-observatory/turning-on-the-lights-in-tokyo-148728/"
+  },
+  "singapore": {
+    "file": "singapore.webp",
+    "title": "Сінгапур і південь Малайзії вночі, 26.01.2024 — знімок МКС",
+    "author": "NASA / Earth Observatory; Astronaut photograph ISS070-E-80842 was acquired on January 26, 2024, with a Nikon D5 digital camera using a focal length of 116 millimeters",
+    "license": "NASA image use guidelines",
+    "source": "https://science.nasa.gov/earth/earth-observatory/singapore-and-malaysia-at-night-154170/"
+  },
+  "mekong": {
+    "file": "mekong.webp",
+    "title": "Повінь у басейні Меконгу, 2004 — знімок Terra/MODIS",
+    "author": "NASA / Earth Observatory; NASA image created by Jesse Allen, Earth Observatory using data obtained from the MODIS Rapid Response team",
+    "license": "NASA image use guidelines",
+    "source": "https://science.nasa.gov/earth/earth-observatory/flooding-on-the-mekong-river-13982/"
+  },
+  "busan": {
+    "file": "busan.webp",
+    "title": "Пусан, Республіка Корея — знімок NASA",
+    "author": "NASA / Earth Observatory; NASA Earth Observatory images by Lauren Dauphin, using Landsat data from the U",
+    "license": "NASA image use guidelines",
+    "source": "https://science.nasa.gov/earth/earth-observatory/decades-of-growth-at-port-of-busan-92703/"
+  },
+  "car": {
+    "file": "car.webp",
+    "title": "Лінія складання цивільних легкових автомобілів у Південній Кореї, 2006",
+    "author": "User: Anonyme ",
+    "license": "CC BY 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Hyundai_car_assembly_line.jpg",
+    "description": ""
+  },
+  "sewing": {
+    "file": "sewing.webp",
+    "title": "Швейне виробництво у Бангладеш, 2011",
+    "author": "Tareq Salahuddin from Dhaka, Bangladesh",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Garment_factory_in_Bangladesh_Women_working.jpg",
+    "description": ""
+  },
+  "jp-relief": {
+    "file": "jp-relief.webp",
+    "title": "Рельєф і морське дно",
+    "author": "NASA, National Geophysical Data Center, NOAA · Public domain",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Japan_Relief_Map_of_Land_and_Seabed.png"
+  },
+  "jp-climate": {
+    "file": "jp-climate.webp",
+    "title": "Клімат за Кеппеном—Гейгером",
+    "author": "Beck, H.E., Zimmermann, N. E., McVicar, T. R., Vergopolan, N., Berg, A., & Wood, E. F. · CC BY 4.0",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Koppen-Geiger_Map_JPN_present.svg"
+  },
+  "jp-density": {
+    "file": "jp-density.webp",
+    "title": "Густота населення префектур",
+    "author": "Austiger · CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Population_density_of_Japan_prefectures.png"
+  },
+  "jp-tokyo": {
+    "file": "jp-tokyo.webp",
+    "title": "Токіо",
+    "author": "Morio · CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Skyscrapers_of_Shinjuku_2009_January.jpg"
+  },
+  "jp-osaka": {
+    "file": "jp-osaka.webp",
+    "title": "Осака",
+    "author": "663highland · CC BY 2.5",
+    "license": "CC BY 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_03bs3200.jpg"
+  },
+  "jp-nagoya": {
+    "file": "jp-nagoya.webp",
+    "title": "Наґоя",
+    "author": "ウィキ太郎(WikiTaro) · Public domain",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Nagoya_Station_-_View_from_the_Main_Building_in_Nagoya_Campus_of_Aichi_University_2022-6-29.jpg"
+  },
+  "jp-rail": {
+    "file": "jp-rail.webp",
+    "title": "Карта мережі Шінкансен у 2024 році",
+    "author": "Texent · CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shinkansen_map_202405_en.png"
+  },
+  "cn-relief": {
+    "file": "cn-relief.webp",
+    "title": "Фізична карта",
+    "author": "Фото / карта: Wikimedia Commons · автор і ліцензія",
+    "license": "Ліцензія та авторство за першоджерелом",
+    "source": "https://commons.wikimedia.org/wiki/File:China_topography_full_res.jpg"
+  },
+  "cn-density": {
+    "file": "cn-density.webp",
+    "title": "Густота населення",
+    "author": "Фото / карта: Wikimedia Commons · автор і ліцензія",
+    "license": "Ліцензія та авторство за першоджерелом",
+    "source": "https://commons.wikimedia.org/wiki/File:China_Population_Density_Map_2020.png"
+  },
+  "cn-gdp": {
+    "file": "cn-gdp.webp",
+    "title": "Просторовий розподіл ВВП",
+    "author": "Фото / карта: Wikimedia Commons · автор і ліцензія",
+    "license": "Ліцензія та авторство за першоджерелом",
+    "source": "https://commons.wikimedia.org/wiki/File:ChinaGDPdist.jpg"
+  },
+  "cn-rice": {
+    "file": "cn-rice.webp",
+    "title": "Рисові тераси Луншен",
+    "author": "Фото / карта: Wikimedia Commons · автор і ліцензія",
+    "license": "Ліцензія та авторство за першоджерелом",
+    "source": "https://commons.wikimedia.org/wiki/File:LongshengRiceTerrace.jpg"
+  },
+  "cn-beijing": {
+    "file": "cn-beijing.webp",
+    "title": "Пекін",
+    "author": "Фото / карта: Wikimedia Commons · автор і ліцензія",
+    "license": "Ліцензія та авторство за першоджерелом",
+    "source": "https://commons.wikimedia.org/wiki/File:景山公园_(20315852831)-_cropped.jpg"
+  },
+  "cn-shanghai": {
+    "file": "cn-shanghai.webp",
+    "title": "Шанхай",
+    "author": "Фото / карта: Wikimedia Commons · автор і ліцензія",
+    "license": "Ліцензія та авторство за першоджерелом",
+    "source": "https://commons.wikimedia.org/wiki/File:Pudong_Shanghai_November_2017_HDR_panorama.jpg"
+  },
+  "cn-shenzhen": {
+    "file": "cn-shenzhen.webp",
+    "title": "Шеньчжень",
+    "author": "Фото / карта: Wikimedia Commons · автор і ліцензія",
+    "license": "Ліцензія та авторство за першоджерелом",
+    "source": "https://commons.wikimedia.org/wiki/File:Commercial_area_of_futian_to_east2020.jpg"
+  },
+  "cn-train": {
+    "file": "cn-train.webp",
+    "title": "Високошвидкісна залізниця",
+    "author": "Фото / карта: Wikimedia Commons · автор і ліцензія",
+    "license": "Ліцензія та авторство за першоджерелом",
+    "source": "https://commons.wikimedia.org/wiki/File:CR400BF-Z-0312@BJI_(20231009152047).jpg"
+  },
+  "cn-wall": {
+    "file": "cn-wall.webp",
+    "title": "Великий китайський мур",
+    "author": "Фото / карта: Wikimedia Commons · автор і ліцензія",
+    "license": "Ліцензія та авторство за першоджерелом",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_at_Jinshanling_11.jpg"
+  },
+  "mumbai": {
+    "file": "mumbai.webp",
+    "title": "Мумбаї, міський ландшафт, 2019",
+    "author": "Gkmand127",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mumbaicityskyline.jpeg"
+  },
+  "tea": {
+    "file": "tea.webp",
+    "title": "Чайні плантації Муннар, Індія",
+    "author": "Jee & Rani Nature Photography",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_tea_plantations_from_Munnar.jpg"
+  },
+  "agra": {
+    "file": "agra.webp",
+    "title": "Панорама Тадж-Махалу, Агра, 2017",
+    "author": "Автор у джерелі",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Agra2017_0997-Pano.jpg"
+  },
+  "dubai": {
+    "file": "dubai.webp",
+    "title": "Міський ландшафт Дубая, 2015",
+    "author": "Dudva",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dubai_landscape_from_the_Burj_Khalifa_2.jpg"
+  },
+  "petra": {
+    "file": "petra.webp",
+    "title": "Петра, Йорданія, 2015",
+    "author": "Alexey Komarov",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Petra%2C_the_Treasury_-_panoramio.jpg"
+  },
+  "vietnam": {
+    "file": "vietnam.webp",
+    "title": "Рисові тераси Муканчай, В’єтнам",
+    "author": "Автор на сторінці ліцензії",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rice_terrace.png"
+  }
+}

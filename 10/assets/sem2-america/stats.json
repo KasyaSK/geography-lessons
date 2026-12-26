@@ -1,0 +1,445 @@
+{
+  "GDP": {
+    "indicator": "NY.GDP.MKTP.CD",
+    "source": "https://api.worldbank.org/v2/country/USA;CAN;MEX;BRA;ARG;CHL;COL;PER;CRI;PAN;CUB;GTM;DOM;URY/indicator/NY.GDP.MKTP.CD?date=2023&format=json&per_page=200",
+    "values": {
+      "ARG": 654652873914.221,
+      "BRA": 2191131765684.63,
+      "CAN": 2196593836347.42,
+      "CHL": 335802745366.38,
+      "COL": 366901643683.302,
+      "CRI": 87512637055.7736,
+      "DOM": 120456239153.739,
+      "GTM": 104298081428.769,
+      "MEX": 1794672926259.26,
+      "PAN": 83816632314.5555,
+      "PER": 268025009709.319,
+      "URY": 79208725899.5531,
+      "USA": 27811517000000
+    },
+    "year": 2023
+  },
+  "GDPpc": {
+    "indicator": "NY.GDP.PCAP.CD",
+    "source": "https://api.worldbank.org/v2/country/USA;CAN;MEX;BRA;ARG;CHL;COL;PER;CRI;PAN;CUB;GTM;DOM;URY/indicator/NY.GDP.PCAP.CD?date=2023&format=json&per_page=200",
+    "values": {
+      "ARG": 14375.8423558662,
+      "BRA": 10377.5892792557,
+      "CAN": 54847.5370112652,
+      "CHL": 17081.5180740049,
+      "COL": 7012.49169137756,
+      "CRI": 17140.771430122,
+      "DOM": 10630.431743829,
+      "GTM": 5754.42833909847,
+      "MEX": 13832.8677353197,
+      "PAN": 18798.197506202,
+      "PER": 7919.04634828547,
+      "URY": 23378.6399733516,
+      "USA": 82586.7847707894
+    },
+    "year": 2023
+  },
+  "pop": {
+    "indicator": "SP.POP.TOTL",
+    "source": "https://api.worldbank.org/v2/country/USA;CAN;MEX;BRA;ARG;CHL;COL;PER;CRI;PAN;CUB;GTM;DOM;URY/indicator/SP.POP.TOTL?date=2023&format=json&per_page=200",
+    "values": {
+      "ARG": 45538401,
+      "BRA": 211140729,
+      "CAN": 40049088,
+      "CHL": 19658835,
+      "COL": 52321152,
+      "CRI": 5105525,
+      "CUB": 11019931,
+      "DOM": 11331265,
+      "GTM": 18124838,
+      "MEX": 129739759,
+      "PAN": 4458759,
+      "PER": 33845617,
+      "URY": 3388081,
+      "USA": 336755052
+    },
+    "year": 2023
+  },
+  "ag": {
+    "indicator": "NV.AGR.TOTL.ZS",
+    "source": "https://api.worldbank.org/v2/country/USA;CAN;MEX;BRA;ARG;CHL;COL;PER;CRI;PAN;CUB;GTM;DOM;URY/indicator/NV.AGR.TOTL.ZS?date=2023&format=json&per_page=200",
+    "values": {
+      "ARG": 5.8396480004143,
+      "BRA": 6.02306023526246,
+      "CHL": 3.39083152306151,
+      "COL": 8.79586693548387,
+      "CRI": 3.73326442310783,
+      "CUB": 1.40578740133741,
+      "DOM": 4.29425303998525,
+      "GTM": 9.62190880667852,
+      "MEX": 3.84558104741901,
+      "PAN": 2.49620527747859,
+      "PER": 7.22315955429279,
+      "URY": 6.01413612088737,
+      "USA": 1.0048714710528
+    },
+    "year": 2023
+  },
+  "industry": {
+    "indicator": "NV.IND.TOTL.ZS",
+    "source": "https://api.worldbank.org/v2/country/USA;CAN;MEX;BRA;ARG;CHL;COL;PER;CRI;PAN;CUB;GTM;DOM;URY/indicator/NV.IND.TOTL.ZS?date=2023&format=json&per_page=200",
+    "values": {
+      "ARG": 24.8312322115282,
+      "BRA": 22.1441739234284,
+      "CHL": 28.9994589242547,
+      "COL": 24.7568044354839,
+      "CRI": 20.4903900780684,
+      "CUB": 24.497265486032,
+      "DOM": 29.3086832346831,
+      "GTM": 22.3147364045658,
+      "MEX": 32.4895556795494,
+      "PAN": 27.1630010695786,
+      "PER": 34.2028763083755,
+      "URY": 16.8783176860769,
+      "USA": 17.7450945951636
+    },
+    "year": 2023
+  },
+  "service": {
+    "indicator": "NV.SRV.TOTL.ZS",
+    "source": "https://api.worldbank.org/v2/country/USA;CAN;MEX;BRA;ARG;CHL;COL;PER;CRI;PAN;CUB;GTM;DOM;URY/indicator/NV.SRV.TOTL.ZS?date=2023&format=json&per_page=200",
+    "values": {
+      "ARG": 53.9336986436196,
+      "BRA": 59.1789358567535,
+      "CHL": 57.4651419170878,
+      "COL": 56.7042590725806,
+      "CRI": 68.1448810802825,
+      "CUB": 73.2022454972474,
+      "DOM": 59.5911487632596,
+      "GTM": 61.4553039453908,
+      "MEX": 57.6590815040972,
+      "PAN": 67.747191899174,
+      "PER": 51.0150592113721,
+      "URY": 65.7540601516718,
+      "USA": 77.7468916923877
+    },
+    "year": 2023
+  },
+  "trade": {
+    "indicator": "NE.TRD.GNFS.ZS",
+    "source": "https://api.worldbank.org/v2/country/USA;CAN;MEX;BRA;ARG;CHL;COL;PER;CRI;PAN;CUB;GTM;DOM;URY/indicator/NE.TRD.GNFS.ZS?date=2023&format=json&per_page=200",
+    "values": {
+      "ARG": 26.3396152786159,
+      "BRA": 33.6662298301438,
+      "CAN": 66.5745425015033,
+      "CHL": 60.6766444736157,
+      "COL": 40.1333165322581,
+      "CRI": 71.4380310340536,
+      "CUB": 120.533878427187,
+      "DOM": 49.8436131764417,
+      "GTM": 48.3297978472591,
+      "MEX": 74.1519381465131,
+      "PAN": 88.3441913667403,
+      "PER": 50.9070307213493,
+      "URY": 52.3273108387018,
+      "USA": 24.9292981752847
+    },
+    "year": 2023
+  },
+  "export": {
+    "indicator": "NE.EXP.GNFS.ZS",
+    "source": "https://api.worldbank.org/v2/country/USA;CAN;MEX;BRA;ARG;CHL;COL;PER;CRI;PAN;CUB;GTM;DOM;URY/indicator/NE.EXP.GNFS.ZS?date=2023&format=json&per_page=200",
+    "values": {
+      "ARG": 12.6659079856378,
+      "BRA": 17.9693243032741,
+      "CAN": 33.3416520498948,
+      "CHL": 30.7750617433637,
+      "COL": 17.8077746975806,
+      "CRI": 38.0957487081207,
+      "CUB": 45.6267674849104,
+      "DOM": 21.3233165320401,
+      "GTM": 16.6174908714024,
+      "MEX": 36.142412095685,
+      "PAN": 45.6268067216974,
+      "PER": 27.1701618135233,
+      "URY": 27.9812486565884,
+      "USA": 11.0506737190927
+    },
+    "year": 2023
+  },
+  "urb": {
+    "indicator": "SP.URB.TOTL.IN.ZS",
+    "source": "https://api.worldbank.org/v2/country/USA;CAN;MEX;BRA;ARG;CHL;COL;PER;CRI;PAN;CUB;GTM;DOM;URY/indicator/SP.URB.TOTL.IN.ZS?date=2023&format=json&per_page=200",
+    "values": {
+      "ARG": 92.1945132257907,
+      "BRA": 87.6159710235763,
+      "CAN": 82.5250564408346,
+      "CHL": 88.8158617217972,
+      "COL": 78.275571579544,
+      "CRI": 78.8819393641702,
+      "CUB": 77.1259872296321,
+      "DOM": 72.3577991823338,
+      "GTM": 55.6082319565539,
+      "MEX": 79.4734935748046,
+      "PAN": 65.8601271176084,
+      "PER": 84.7810255849745,
+      "URY": 95.5439605712891,
+      "USA": 80.071561119178
+    },
+    "year": 2023
+  },
+  "internet": {
+    "indicator": "IT.NET.USER.ZS",
+    "source": "https://api.worldbank.org/v2/country/USA;CAN;MEX;BRA;ARG;CHL;COL;PER;CRI;PAN;CUB;GTM;DOM;URY/indicator/IT.NET.USER.ZS?date=2023&format=json&per_page=200",
+    "values": {
+      "ARG": 89.22897166,
+      "BRA": 84.15060238,
+      "CAN": 94.14530182,
+      "CHL": 94.45742345,
+      "COL": 77.33686322,
+      "CRI": 85.39514799,
+      "CUB": 69.55580139,
+      "DOM": 86.12689972,
+      "GTM": 56.72669983,
+      "MEX": 81.18318755,
+      "PAN": 68.54851592,
+      "PER": 79.48484477,
+      "URY": 90.92590332,
+      "USA": 93.52559662
+    },
+    "year": 2023
+  },
+  "manufacturing": {
+    "indicator": "NV.IND.MANF.ZS",
+    "source": "https://api.worldbank.org/v2/country/USA;CAN;MEX;BRA;ARG;CHL;COL;PER;CRI;PAN;CUB;GTM;DOM;URY/indicator/NV.IND.MANF.ZS?date=2023&format=json&per_page=200",
+    "values": {
+      "ARG": 16.4290818045814,
+      "BRA": 13.2531636224002,
+      "CHL": 9.58046626138871,
+      "COL": 10.8850806451613,
+      "CRI": 13.7752823524539,
+      "CUB": 11.0840976103906,
+      "DOM": 12.5266639934139,
+      "GTM": 14.0126956072668,
+      "MEX": 20.4621348013098,
+      "PAN": 4.95096148646933,
+      "PER": 12.6986294134472,
+      "URY": 9.91033857061979,
+      "USA": 10.1573747307635
+    },
+    "year": 2023
+  },
+  "yield": {
+    "indicator": "AG.YLD.CREL.KG",
+    "source": "https://api.worldbank.org/v2/country/USA;CAN;MEX;BRA;ARG;CHL;COL;PER;CRI;PAN;CUB;GTM;DOM;URY/indicator/AG.YLD.CREL.KG?date=2023&format=json&per_page=200",
+    "values": {
+      "ARG": 3992.9,
+      "BRA": 5336.5,
+      "CAN": 3800.5,
+      "CHL": 6382.3,
+      "COL": 4301.2,
+      "CRI": 4448.2,
+      "CUB": 1435.2,
+      "DOM": 4375.8,
+      "GTM": 1801.4,
+      "MEX": 4262.2,
+      "PAN": 4476.8,
+      "PER": 4797,
+      "URY": 4593.6,
+      "USA": 8330
+    },
+    "year": 2023
+  },
+  "cropland": {
+    "indicator": "AG.LND.ARBL.ZS",
+    "source": "https://api.worldbank.org/v2/country/USA;CAN;MEX;BRA;ARG;CHL;COL;PER;CRI;PAN;CUB;GTM;DOM;URY/indicator/AG.LND.ARBL.ZS?date=2023&format=json&per_page=200",
+    "values": {
+      "ARG": 16.8834168283583,
+      "BRA": 6.65722277923079,
+      "CAN": 4.34091503862915,
+      "CHL": 1.89396886756197,
+      "COL": 2.29780081117621,
+      "CRI": 3.30564477848101,
+      "CUB": 28.0211946050096,
+      "DOM": 20.6020911232453,
+      "GTM": 17.5058790593505,
+      "MEX": 10.3004679132694,
+      "PAN": 6.83270423294689,
+      "PER": 3.06065625,
+      "URY": 13.1483544737744,
+      "USA": 16.5689921311146
+    },
+    "year": 2023
+  },
+  "forest": {
+    "indicator": "AG.LND.FRST.ZS",
+    "source": "https://api.worldbank.org/v2/country/USA;CAN;MEX;BRA;ARG;CHL;COL;PER;CRI;PAN;CUB;GTM;DOM;URY/indicator/AG.LND.FRST.ZS?date=2023&format=json&per_page=200",
+    "values": {
+      "ARG": 17.158333607387,
+      "BRA": 58.9364069039284,
+      "CAN": 41.9673535335146,
+      "CHL": 24.4627032849597,
+      "COL": 53.8291392519153,
+      "CRI": 58.9912974683544,
+      "CUB": 34.8554913294798,
+      "DOM": 46.5624936460045,
+      "GTM": 33.2402948861516,
+      "MEX": 34.2195632603719,
+      "PAN": 62.2895659207334,
+      "PER": 52.93628125,
+      "URY": 11.3541880927894,
+      "USA": 33.7842801576838
+    },
+    "year": 2023
+  },
+  "area": {
+    "indicator": "AG.LND.TOTL.K2",
+    "source": "https://api.worldbank.org/v2/country/USA;CAN;MEX;BRA;ARG;CHL;COL;PER;CRI;PAN;CUB;GTM;DOM;URY/indicator/AG.LND.TOTL.K2?date=2023&format=json&per_page=200",
+    "values": {
+      "ARG": 2736690,
+      "BRA": 8358140,
+      "CAN": 8788700,
+      "CHL": 742831.64,
+      "COL": 1109500,
+      "CRI": 50560,
+      "CUB": 103800,
+      "DOM": 48198.02,
+      "GTM": 107160,
+      "MEX": 1943950,
+      "PAN": 74180,
+      "PER": 1280000,
+      "URY": 175020,
+      "USA": 9147420
+    },
+    "year": 2023
+  },
+  "food": {
+    "indicator": "TX.VAL.FOOD.ZS.UN",
+    "source": "https://api.worldbank.org/v2/country/USA;CAN;MEX;BRA;ARG;CHL;COL;PER;CRI;PAN;CUB;GTM;DOM;URY/indicator/TX.VAL.FOOD.ZS.UN?date=2022&format=json&per_page=200",
+    "values": {
+      "ARG": 59.9214408806748,
+      "BRA": 39.5273943444507,
+      "CAN": 11.7797220033621,
+      "CHL": 21.4698520979974,
+      "COL": 16.3954948038732,
+      "CRI": 35.3738235404708,
+      "CUB": 30.7320723377019,
+      "DOM": 12.1736812232516,
+      "GTM": 46.1691376037781,
+      "MEX": 8.26146688692636,
+      "PAN": 14.8295418556726,
+      "PER": 22.7253404206756,
+      "URY": 70.0156195485384,
+      "USA": 10.2695349977485
+    },
+    "year": 2022
+  },
+  "manufactured": {
+    "indicator": "TX.VAL.MANF.ZS.UN",
+    "source": "https://api.worldbank.org/v2/country/USA;CAN;MEX;BRA;ARG;CHL;COL;PER;CRI;PAN;CUB;GTM;DOM;URY/indicator/TX.VAL.MANF.ZS.UN?date=2022&format=json&per_page=200",
+    "values": {
+      "ARG": 15.7922514447346,
+      "BRA": 25.2910278666909,
+      "CAN": 40.5960226731841,
+      "CHL": 20.4858307761878,
+      "COL": 18.5275592329307,
+      "CRI": 61.3960610444448,
+      "CUB": 7.78885410870541,
+      "DOM": 68.8197138666462,
+      "GTM": 47.082372902241,
+      "MEX": 76.9870839555146,
+      "PAN": 3.91096109023201,
+      "PER": 9.86702797800273,
+      "URY": 17.4011495813218,
+      "USA": 53.4684413105369
+    },
+    "year": 2022
+  },
+  "fuel": {
+    "indicator": "TX.VAL.FUEL.ZS.UN",
+    "source": "https://api.worldbank.org/v2/country/USA;CAN;MEX;BRA;ARG;CHL;COL;PER;CRI;PAN;CUB;GTM;DOM;URY/indicator/TX.VAL.FUEL.ZS.UN?date=2022&format=json&per_page=200",
+    "values": {
+      "ARG": 6.17703046770052,
+      "BRA": 16.9977876592036,
+      "CAN": 30.1749905885513,
+      "CHL": 1.69325787359142,
+      "COL": 54.5165586087032,
+      "CRI": 0.0216194838400266,
+      "DOM": 1.09092148161125,
+      "GTM": 2.88982472719425,
+      "MEX": 6.47759287792692,
+      "PAN": 0.234048810950767,
+      "PER": 10.6830217836129,
+      "URY": 1.47390184229824,
+      "USA": 21.4101656084375
+    },
+    "year": 2022
+  },
+  "ores": {
+    "indicator": "TX.VAL.MMTL.ZS.UN",
+    "source": "https://api.worldbank.org/v2/country/USA;CAN;MEX;BRA;ARG;CHL;COL;PER;CRI;PAN;CUB;GTM;DOM;URY/indicator/TX.VAL.MMTL.ZS.UN?date=2022&format=json&per_page=200",
+    "values": {
+      "ARG": 0.279738031699619,
+      "BRA": 11.9487430335173,
+      "CAN": 7.20264166838275,
+      "CHL": 49.8300184342932,
+      "COL": 1.40491616097376,
+      "CRI": 1.45143574323115,
+      "CUB": 53.4234884310835,
+      "DOM": 2.53941382245587,
+      "GTM": 1.0314912584959,
+      "MEX": 2.13215492985207,
+      "PAN": 78.9089923340266,
+      "PER": 43.071188539675,
+      "URY": 0.304286345769239,
+      "USA": 3.07529985951185
+    },
+    "year": 2022
+  },
+  "vehicles": {
+    "indicator": "OICA 2024",
+    "source": "https://www.oica.net/wp-content/uploads/By-country-region-2024.pdf",
+    "year": 2024,
+    "values": {
+      "USA": 10562188,
+      "CAN": 1342647,
+      "BRA": 2549595,
+      "MEX": 4202642
+    }
+  },
+  "vehicles23": {
+    "indicator": "OICA 2023",
+    "source": "https://www.oica.net/wp-content/uploads/By-country-region-2024.pdf",
+    "year": 2023,
+    "values": {
+      "USA": 10639140,
+      "CAN": 1553758,
+      "BRA": 2324838,
+      "MEX": 4001964
+    }
+  },
+  "gni": {
+    "indicator": "NY.GNP.PCAP.CD",
+    "source": "https://api.worldbank.org/v2/country/USA;CAN;MEX;BRA;ARG;CHL;COL;PER;CRI;PAN;CUB;GTM;DOM;URY/indicator/NY.GNP.PCAP.CD?date=2023&format=json&per_page=200",
+    "year": 2023,
+    "values": {
+      "ARG": 12890,
+      "BRA": 9330,
+      "CAN": 55340,
+      "CHL": 15970,
+      "COL": 6760,
+      "CRI": 14330,
+      "DOM": 9700,
+      "GTM": 5470,
+      "MEX": 11990,
+      "PAN": 17830,
+      "PER": 7100,
+      "URY": 20080,
+      "USA": 79950,
+      "BOL": 4230,
+      "ECU": 6570,
+      "HND": 2870,
+      "HTI": 1740,
+      "JAM": 6870,
+      "NIC": 2360,
+      "PRY": 6200,
+      "SLV": 4930
+    },
+    "additional_source": "https://api.worldbank.org/v2/country/HTI;HND;NIC;BOL;PRY;ECU;SLV;JAM/indicator/NY.GNP.PCAP.CD?date=2023&format=json&per_page=100"
+  }
+}

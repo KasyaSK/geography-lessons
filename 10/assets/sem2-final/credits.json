@@ -1,0 +1,96 @@
+{
+  "photos": [
+    [
+      "rotterdam",
+      "Роттердам, 28.05.2005. Фото МКС ISS011-E-7380, NASA JSC.",
+      "https://science.nasa.gov/earth/earth-observatory/port-of-rotterdam-netherlands-5591/"
+    ],
+    [
+      "wind",
+      "Вітрова електростанція Fryslân, 08.07.2023. NASA Earth Observatory / Wanmei Liang, Landsat USGS.",
+      "https://science.nasa.gov/earth/earth-observatory/the-worlds-largest-freshwater-wind-farm-151635/"
+    ],
+    [
+      "baltic",
+      "Скандинавія й Балтика. NASA/JPL MISR, мозаїка 2003.",
+      "https://science.nasa.gov/earth/earth-observatory/scandinavia-and-the-baltic-region-3705/"
+    ],
+    [
+      "tokyo",
+      "Токіо, 23.12.2020, МКС ISS064-E-15098, NASA/JSC.",
+      "https://science.nasa.gov/earth/earth-observatory/turning-on-the-lights-in-tokyo-148728/"
+    ],
+    [
+      "singapore",
+      "Сінгапур і Малайзія, 26.01.2024, МКС ISS070-E-80842, NASA/JSC.",
+      "https://science.nasa.gov/earth/earth-observatory/singapore-and-malaysia-at-night-154170/"
+    ],
+    [
+      "busan",
+      "Порт Пусан, Landsat USGS; NASA Earth Observatory / Lauren Dauphin.",
+      "https://science.nasa.gov/earth/earth-observatory/decades-of-growth-at-port-of-busan-92703/"
+    ]
+  ],
+  "maps": "Natural Earth (public domain), recognized borders from repository assets/maps, transformed locally into SVG; UNGA 68/262",
+  "statistics": {
+    "Eurostat": {
+      "dataset": "sbs_ovw_act",
+      "indicator": "AV_MEUR",
+      "year": 2023,
+      "query": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_ovw_act?lang=en&time=2023&geo=AT&geo=DK&geo=FI&geo=NL&geo=BE&geo=SE&indic_sbs=AV_MEUR&nace_r2=C&nace_r2=C10&nace_r2=C20&nace_r2=C21&nace_r2=C24&nace_r2=C26&nace_r2=C28&nace_r2=C29",
+      "updated": "2026-09-30T11:00:00+0200"
+    },
+    "World Bank": {
+      "GDP": {
+        "indicator": "NY.GDP.MKTP.CD",
+        "year": 2023,
+        "source": "https://api.worldbank.org/v2/country/USA;CAN;MEX;BRA;ARG;CHL;CHN;JPN;IND;KOR;VNM;IDN;SGP;SAU;EGY;ZAF;NGA;KEN;ETH;MAR;DEU;FRA;POL;ITA;GBR;UKR;AUS;NZL;PNG;FJI/indicator/NY.GDP.MKTP.CD?date=2023&format=json&per_page=200"
+      },
+      "GDPpc": {
+        "indicator": "NY.GDP.PCAP.CD",
+        "year": 2023,
+        "source": "https://api.worldbank.org/v2/country/USA;CAN;MEX;BRA;ARG;CHL;CHN;JPN;IND;KOR;VNM;IDN;SGP;SAU;EGY;ZAF;NGA;KEN;ETH;MAR;DEU;FRA;POL;ITA;GBR;UKR;AUS;NZL;PNG;FJI/indicator/NY.GDP.PCAP.CD?date=2023&format=json&per_page=200"
+      },
+      "pop": {
+        "indicator": "SP.POP.TOTL",
+        "year": 2023,
+        "source": "https://api.worldbank.org/v2/country/USA;CAN;MEX;BRA;ARG;CHL;CHN;JPN;IND;KOR;VNM;IDN;SGP;SAU;EGY;ZAF;NGA;KEN;ETH;MAR;DEU;FRA;POL;ITA;GBR;UKR;AUS;NZL;PNG;FJI/indicator/SP.POP.TOTL?date=2023&format=json&per_page=200"
+      },
+      "ag": {
+        "indicator": "NV.AGR.TOTL.ZS",
+        "year": 2023,
+        "source": "https://api.worldbank.org/v2/country/USA;CAN;MEX;BRA;ARG;CHL;CHN;JPN;IND;KOR;VNM;IDN;SGP;SAU;EGY;ZAF;NGA;KEN;ETH;MAR;DEU;FRA;POL;ITA;GBR;UKR;AUS;NZL;PNG;FJI/indicator/NV.AGR.TOTL.ZS?date=2023&format=json&per_page=200"
+      },
+      "industry": {
+        "indicator": "NV.IND.TOTL.ZS",
+        "year": 2023,
+        "source": "https://api.worldbank.org/v2/country/USA;CAN;MEX;BRA;ARG;CHL;CHN;JPN;IND;KOR;VNM;IDN;SGP;SAU;EGY;ZAF;NGA;KEN;ETH;MAR;DEU;FRA;POL;ITA;GBR;UKR;AUS;NZL;PNG;FJI/indicator/NV.IND.TOTL.ZS?date=2023&format=json&per_page=200"
+      },
+      "service": {
+        "indicator": "NV.SRV.TOTL.ZS",
+        "year": 2023,
+        "source": "https://api.worldbank.org/v2/country/USA;CAN;MEX;BRA;ARG;CHL;CHN;JPN;IND;KOR;VNM;IDN;SGP;SAU;EGY;ZAF;NGA;KEN;ETH;MAR;DEU;FRA;POL;ITA;GBR;UKR;AUS;NZL;PNG;FJI/indicator/NV.SRV.TOTL.ZS?date=2023&format=json&per_page=200"
+      },
+      "trade": {
+        "indicator": "NE.TRD.GNFS.ZS",
+        "year": 2023,
+        "source": "https://api.worldbank.org/v2/country/USA;CAN;MEX;BRA;ARG;CHL;CHN;JPN;IND;KOR;VNM;IDN;SGP;SAU;EGY;ZAF;NGA;KEN;ETH;MAR;DEU;FRA;POL;ITA;GBR;UKR;AUS;NZL;PNG;FJI/indicator/NE.TRD.GNFS.ZS?date=2023&format=json&per_page=200"
+      },
+      "export": {
+        "indicator": "NE.EXP.GNFS.ZS",
+        "year": 2023,
+        "source": "https://api.worldbank.org/v2/country/USA;CAN;MEX;BRA;ARG;CHL;CHN;JPN;IND;KOR;VNM;IDN;SGP;SAU;EGY;ZAF;NGA;KEN;ETH;MAR;DEU;FRA;POL;ITA;GBR;UKR;AUS;NZL;PNG;FJI/indicator/NE.EXP.GNFS.ZS?date=2023&format=json&per_page=200"
+      },
+      "urb": {
+        "indicator": "SP.URB.TOTL.IN.ZS",
+        "year": 2023,
+        "source": "https://api.worldbank.org/v2/country/USA;CAN;MEX;BRA;ARG;CHL;CHN;JPN;IND;KOR;VNM;IDN;SGP;SAU;EGY;ZAF;NGA;KEN;ETH;MAR;DEU;FRA;POL;ITA;GBR;UKR;AUS;NZL;PNG;FJI/indicator/SP.URB.TOTL.IN.ZS?date=2023&format=json&per_page=200"
+      },
+      "internet": {
+        "indicator": "IT.NET.USER.ZS",
+        "year": 2023,
+        "source": "https://api.worldbank.org/v2/country/USA;CAN;MEX;BRA;ARG;CHL;CHN;JPN;IND;KOR;VNM;IDN;SGP;SAU;EGY;ZAF;NGA;KEN;ETH;MAR;DEU;FRA;POL;ITA;GBR;UKR;AUS;NZL;PNG;FJI/indicator/IT.NET.USER.ZS?date=2023&format=json&per_page=200"
+      }
+    }
+  }
+}

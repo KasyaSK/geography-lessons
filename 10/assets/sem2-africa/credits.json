@@ -1,0 +1,184 @@
+{
+  "satellite": {
+    "source": "https://commons.wikimedia.org/wiki/File:Africa_satellite.jpg",
+    "author": "Koyos",
+    "license": "Public domain",
+    "desc": "English: Satellite map of Africa. Land terrain and bathymetry (ocean-floor topography).",
+    "origin": "https://upload.wikimedia.org/wikipedia/commons/2/24/Africa_satellite.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20090315031939"
+  },
+  "landcover": {
+    "source": "https://commons.wikimedia.org/wiki/File:Africa-landcover.jpg",
+    "author": "Visible Earth, NASA",
+    "license": "CC0",
+    "desc": "Landcover map of Africa based on Visible Earth, NASA.",
+    "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Africa-landcover.jpg/960px-Africa-landcover.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20180811152616"
+  },
+  "rift": {
+    "source": "https://commons.wikimedia.org/wiki/File:East_African_Rift_(ASTER).jpg",
+    "author": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
+    "license": "Public domain",
+    "desc": "English: Places where the earth's crust has formed deep fissures and the plates have begun to move apart develop rift structures in which elongate blocks have subsided relative to the blocks on either side. The East African Rift is a world-famous example of such rifting. It is characterized by 1) topographic deep valleys in the rift zone, 2) sheer escarpments along the faulted walls of the rift zo",
+    "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/East_African_Rift_%28ASTER%29.jpg/960px-East_African_Rift_%28ASTER%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20230507191615"
+  },
+  "victoria": {
+    "source": "https://commons.wikimedia.org/wiki/File:Lake_Victoria_(NASA).jpg",
+    "author": "NASA",
+    "license": "Public domain",
+    "desc": "English: Lake Victoria on a NASA MODIS satellite picture.",
+    "origin": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Lake_Victoria_%28NASA%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20180815184315"
+  },
+  "sahara": {
+    "source": "https://commons.wikimedia.org/wiki/File:Dunes_at_Tassili_n%27Ajjer.jpg",
+    "author": "Dagelf",
+    "license": "CC BY-SA 4.0",
+    "desc": "English: Dunes at Tassili n'Ajjer in the Alegerian Sahara",
+    "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Dunes_at_Tassili_n%27Ajjer.jpg/960px-Dunes_at_Tassili_n%27Ajjer.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20190821194401"
+  },
+  "congo": {
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Congo_River_near_Kisangani.jpg",
+    "author": "MONUSCO/Myriam Asmani",
+    "license": "CC BY-SA 2.0",
+    "desc": "English: Aerial view of the Congo River near Kisangani, the capital of Orientale Province. Kisangani is an important commercial hub point for river and land transportation and a major marketing and distribution center for the north-eastern part of the country.Français : Vue aérienne du fleuve Congo près de Kisangani, le chef-lieu de la province Orientale. Kisangani constitue un point commercial de",
+    "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Aerial_view_of_the_Congo_River_near_Kisangani.jpg/960px-Aerial_view_of_the_Congo_River_near_Kisangani.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20140430083123"
+  },
+  "copperbelt": {
+    "source": "https://commons.wikimedia.org/wiki/File:Central_African_Copper_Belt.png",
+    "author": "Taylor, C.D., Schulz, K.J., Doebrich, J.L., Orris, G.J., Denning, P.D., and Kirschbaum, M.J.",
+    "license": "Public domain / PDM",
+    "desc": "English: Central African Copper Belt",
+    "origin": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Central_African_Copper_Belt.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20170220175350"
+  },
+  "cocoa": {
+    "source": "https://commons.wikimedia.org/wiki/File:A_cocoa_farm_in_Ghana.jpg",
+    "author": "King Bangaba",
+    "license": "CC BY-SA 4.0",
+    "desc": "English: Drying of the cocoa bean by a farmer at Nkyerepoaso in Juaben municipal of the Ashanti region of Ghana.",
+    "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/A_cocoa_farm_in_Ghana.jpg/960px-A_cocoa_farm_in_Ghana.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20191115183956"
+  },
+  "lagos": {
+    "source": "https://commons.wikimedia.org/wiki/File:Lagos_skyline.jpg",
+    "author": "Clara Sanchiz",
+    "license": "CC BY-SA 2.0",
+    "desc": "English: Skyline of Lagos, Nigeria.",
+    "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Lagos_skyline.jpg/960px-Lagos_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20150616193405"
+  },
+  "lagos-bridge": {
+    "source": "https://commons.wikimedia.org/wiki/File:Third_mainland_bridge,_Lagos.jpg",
+    "author": "Guze image concept",
+    "license": "CC BY-SA 4.0",
+    "desc": "English: Third mainland bridge landscape Igbo: Ọdịda ala akwa mmiri nke atọ This is an image with the theme \"Climate & Weather in Africa\" from: Nigeria",
+    "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Third_mainland_bridge%2C_Lagos.jpg/960px-Third_mainland_bridge%2C_Lagos.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20230426114950"
+  },
+  "johannesburg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Johannesburg_skyline.jpg",
+    "author": "Khaanya96",
+    "license": "CC BY-SA 4.0",
+    "desc": "English: The car was not in motion when I took this picture, I was stuck in slow-moving traffic. No lives were in danger. Igbo: Ụgbọ ala ahụ anaghị emegharị ahụ mgbe m sere foto a, m rapaara n'okporo ụzọ na-eji nwayọ nwayọ. Ọ dịghị ndụ nọ n'ihe ize ndụ. This is an image with the theme \"Home + Habitat in Africa\" from: South Africa",
+    "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Johannesburg_skyline.jpg/960px-Johannesburg_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20220221083044"
+  },
+  "cairo": {
+    "source": "https://commons.wikimedia.org/wiki/File:Cairo_skyline,_Nile_River,_Egypt.jpg",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "desc": "English: Cairo skyline, Nile River, Egypt. Русский: Каир, Нил, Египет.",
+    "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Cairo_skyline%2C_Nile_River%2C_Egypt.jpg/960px-Cairo_skyline%2C_Nile_River%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20220802193438"
+  },
+  "alexandria": {
+    "source": "https://commons.wikimedia.org/wiki/File:Port_of_Alexandria.jpg",
+    "author": "D-Stanley",
+    "license": "CC BY 2.0",
+    "desc": "English: The Mediterranean port of Alexandria was founded by Alexander the Great in 331 BC. Today it's Egypt's second largest city. This is a photo of a monument in Egypt identified by the ID EG-Alexandria",
+    "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Port_of_Alexandria.jpg/960px-Port_of_Alexandria.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20140927200531"
+  },
+  "nile-delta": {
+    "source": "https://commons.wikimedia.org/wiki/File:Satellite_picture_of_the_Nile_Delta,_Egypt.jpg",
+    "author": "National Aeronautics and Space Administration (NASA)",
+    "license": "Public domain",
+    "desc": "English: Satellite picture of the Nile Delta, Egypt. Português: Imagem de satélite do Delta do Nilo, Egito. Original caption — Ripples on the wind create intricate wave patterns in a thick plume of dust over Egypt (right) and Libya (left), in this image from the Moderate Resolution Imaging Spectroradiometer (MODIS) on NASA’s Aqua satellite.",
+    "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Satellite_picture_of_the_Nile_Delta%2C_Egypt.jpg/960px-Satellite_picture_of_the_Nile_Delta%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20060714201008"
+  },
+  "mombasa": {
+    "source": "https://commons.wikimedia.org/wiki/File:Port_of_Mombasa.jpg",
+    "author": "Andrew Thomas",
+    "license": "CC BY-SA 2.0",
+    "desc": "Kilindini Harbour, Mombasa, Kenya",
+    "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Port_of_Mombasa.jpg/960px-Port_of_Mombasa.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20130930012641"
+  },
+  "zambia": {
+    "source": "https://commons.wikimedia.org/wiki/File:Zambia_4.jpg",
+    "author": "BlueSalo",
+    "license": "CC BY-SA 3.0 / GFDL",
+    "desc": "English: Nchanga copper mine near Chingola, Zambia",
+    "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Zambia_4.jpg/960px-Zambia_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20080727165700"
+  },
+  "market": {
+    "source": "https://commons.wikimedia.org/wiki/File:Wide_Open_Market_with_routine_sales.jpg",
+    "author": "Adesolive",
+    "license": "CC BY-SA 4.0",
+    "desc": "English: African markets are vibrant hubs of commerce and culture, featuring large open-air trading spaces. They dominate trade with vast consumer goods, agriculture, and spices, with Nigeria, Egypt, and South Africa holding the largest economic footprints. This is an image with the theme \"Rites and Rituals\" from: Nigeria",
+    "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Wide_Open_Market_with_routine_sales.jpg/960px-Wide_Open_Market_with_routine_sales.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20260316112545"
+  },
+  "cape": {
+    "source": "https://commons.wikimedia.org/wiki/File:Cape_Town,_South_Africa.jpg",
+    "author": "tanysolovey",
+    "license": "CC BY-SA 2.0",
+    "desc": "English: Cape Town",
+    "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Cape_Town%2C_South_Africa.jpg/500px-Cape_Town%2C_South_Africa.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20231011190633"
+  },
+  "suez-satellite": {
+    "source": "https://commons.wikimedia.org/wiki/File:SuezCanal-EO.JPG",
+    "author": "NASA",
+    "license": "Public domain",
+    "desc": "English: NASA image of the Suez Canal, taken by the MISR instrument on the Terra satellite on January 30, 2001. Cropped.",
+    "origin": "https://upload.wikimedia.org/wikipedia/commons/6/6e/SuezCanal-EO.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20051029124305"
+  },
+  "pyramids": {
+    "source": "https://commons.wikimedia.org/wiki/File:Giza_pyramids.jpg",
+    "author": "Ashashyou",
+    "license": "CC BY-SA 3.0",
+    "desc": "pyramids from al-Haram st",
+    "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Giza_pyramids.jpg/500px-Giza_pyramids.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20171101032553"
+  },
+  "iron-train": {
+    "source": "https://commons.wikimedia.org/wiki/File:IronOreMauritaniaSahara2007.jpg",
+    "author": "TheMoonIsBlue",
+    "license": "CC BY 3.0",
+    "desc": "English: Train carrying iron ore through the western part of Sahara in Mauritania.",
+    "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/IronOreMauritaniaSahara2007.jpg/960px-IronOreMauritaniaSahara2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20080613101416"
+  },
+  "bauxite": {
+    "source": "https://commons.wikimedia.org/wiki/File:Transport_de_Bauxite_a_Boffa01.jpg",
+    "author": "Aboubacarkhoraa",
+    "license": "CC BY-SA 4.0",
+    "desc": "This is an image with the theme \"Africa on the Move or Transport\" from: Guinea",
+    "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Transport_de_Bauxite_a_Boffa01.jpg/960px-Transport_de_Bauxite_a_Boffa01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20200227133648"
+  },
+  "iron-mine": {
+    "source": "https://commons.wikimedia.org/wiki/File:Sishen_Mine_ZA_2008_I.jpg",
+    "author": "Graeme Williams, Media Club",
+    "license": "CC BY-SA 2.0",
+    "desc": "English: Sishen Mine, a Kumba Iron Ore mine. Conveyor system with tailings dump behind.",
+    "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Sishen_Mine_ZA_2008_I.jpg/500px-Sishen_Mine_ZA_2008_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20180318172059"
+  },
+  "steel": {
+    "source": "https://commons.wikimedia.org/wiki/File:VanderbijlparkSteelMill.jpg",
+    "author": "Kierano",
+    "license": "GFDL / CC BY-SA 4.0",
+    "desc": "The Mittal Steel mill at Vanderbijlpark, South Africa.",
+    "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/VanderbijlparkSteelMill.jpg/960px-VanderbijlparkSteelMill.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20080113011648"
+  },
+  "cape-port": {
+    "source": "https://commons.wikimedia.org/wiki/File:Cape_Town_container_port_(view_from_above)_2008-02-10.jpg",
+    "author": "Delgoff. from Paris, France",
+    "license": "CC BY 2.0",
+    "desc": "container port, Cape TownShipping containers",
+    "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Cape_Town_container_port_%28view_from_above%29_2008-02-10.jpg/960px-Cape_Town_container_port_%28view_from_above%29_2008-02-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20080213203353"
+  },
+  "oil": {
+    "source": "https://commons.wikimedia.org/wiki/File:Forcados_offshore_Nigeria,_shell_oil_field.jpg",
+    "author": "Chief Charles",
+    "license": "CC BY-SA 4.0",
+    "desc": "English: Forcados offshore Nigeria,shell oil field Français : Forcados au large du Nigeria, champ pétrolifère",
+    "origin": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Forcados_offshore_Nigeria%2C_shell_oil_field.jpg/960px-Forcados_offshore_Nigeria%2C_shell_oil_field.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20190524041226"
+  }
+}

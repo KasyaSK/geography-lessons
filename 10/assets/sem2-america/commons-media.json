@@ -1,0 +1,22 @@
+{
+  "usa-ford": {
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Motor_Company_assembly_line.jpg",
+    "credit": "Literary Digest, 1928 · public domain",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/86/Ford_Motor_Company_assembly_line.jpg"
+  },
+  "can-ford": {
+    "source": "https://commons.wikimedia.org/wiki/File:Oakville_Assembly.jpg",
+    "credit": "Ford Motor Company, 03.06.2008 · CC BY 2.0",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Oakville_Assembly.jpg"
+  },
+  "br-jeep": {
+    "source": "https://commons.wikimedia.org/wiki/File:Polo_automotivo_FCA.Jeep_GOIANA_%28PE%29.jpg",
+    "credit": "Rafael Neddermeyer/FOTOS PÚBLICAS, 27.04.2015 · CC0 1.0",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/94/Polo_automotivo_FCA.Jeep_GOIANA_%28PE%29.jpg"
+  },
+  "embraer": {
+    "source": "https://commons.wikimedia.org/wiki/File:Embraer_190.jpg",
+    "credit": "Antônio Milena/Agência Brasil, 09.02.2004 · CC BY 3.0 BR",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Embraer_190.jpg"
+  }
+}

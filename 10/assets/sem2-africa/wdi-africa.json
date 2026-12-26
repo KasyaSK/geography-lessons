@@ -1,0 +1,3817 @@
+{
+  "countries": {
+    "DZA": "Алжир",
+    "EGY": "Єгипет",
+    "MAR": "Марокко",
+    "TUN": "Туніс",
+    "LBY": "Лівія",
+    "MRT": "Мавританія",
+    "MLI": "Малі",
+    "NER": "Нігер",
+    "TCD": "Чад",
+    "SDN": "Судан",
+    "SSD": "Південний Судан",
+    "SEN": "Сенегал",
+    "GMB": "Гамбія",
+    "GNB": "Гвінея-Бісау",
+    "GIN": "Гвінея",
+    "SLE": "Сьєрра-Леоне",
+    "LBR": "Ліберія",
+    "CIV": "Кот-д’Івуар",
+    "GHA": "Гана",
+    "TGO": "Того",
+    "BEN": "Бенін",
+    "BFA": "Буркіна-Фасо",
+    "NGA": "Нігерія",
+    "CPV": "Кабо-Верде",
+    "CMR": "Камерун",
+    "CAF": "ЦАР",
+    "GNQ": "Екваторіальна Гвінея",
+    "GAB": "Габон",
+    "COG": "Респ. Конго",
+    "COD": "ДР Конго",
+    "STP": "Сан-Томе і Принсіпі",
+    "AGO": "Ангола",
+    "ETH": "Ефіопія",
+    "ERI": "Еритрея",
+    "DJI": "Джибуті",
+    "SOM": "Сомалі",
+    "KEN": "Кенія",
+    "UGA": "Уганда",
+    "RWA": "Руанда",
+    "BDI": "Бурунді",
+    "TZA": "Танзанія",
+    "ZMB": "Замбія",
+    "MWI": "Малаві",
+    "MOZ": "Мозамбік",
+    "ZWE": "Зімбабве",
+    "NAM": "Намібія",
+    "BWA": "Ботсвана",
+    "ZAF": "ПАР",
+    "LSO": "Лесото",
+    "SWZ": "Есватіні",
+    "MDG": "Мадагаскар",
+    "MUS": "Маврикій",
+    "COM": "Комори",
+    "SYC": "Сейшели"
+  },
+  "indicators": {
+    "population": {
+      "code": "SP.POP.TOTL",
+      "source": "https://api.worldbank.org/v2/country/DZA;EGY;MAR;TUN;LBY;MRT;MLI;NER;TCD;SDN;SSD;SEN;GMB;GNB;GIN;SLE;LBR;CIV;GHA;TGO;BEN;BFA;NGA;CPV;CMR;CAF;GNQ;GAB;COG;COD;STP;AGO;ETH;ERI;DJI;SOM;KEN;UGA;RWA;BDI;TZA;ZMB;MWI;MOZ;ZWE;NAM;BWA;ZAF;LSO;SWZ;MDG;MUS;COM;SYC/indicator/SP.POP.TOTL?date=2022:2024&format=json&per_page=500",
+      "values": {
+        "AGO": {
+          "year": 2024,
+          "value": 37885849
+        },
+        "BDI": {
+          "year": 2024,
+          "value": 14047786
+        },
+        "BEN": {
+          "year": 2024,
+          "value": 14462724
+        },
+        "BFA": {
+          "year": 2024,
+          "value": 23548781
+        },
+        "BWA": {
+          "year": 2024,
+          "value": 2521139
+        },
+        "CAF": {
+          "year": 2024,
+          "value": 5330690
+        },
+        "CIV": {
+          "year": 2024,
+          "value": 31934230
+        },
+        "CMR": {
+          "year": 2024,
+          "value": 29123744
+        },
+        "COD": {
+          "year": 2024,
+          "value": 109276265
+        },
+        "COG": {
+          "year": 2024,
+          "value": 6332961
+        },
+        "COM": {
+          "year": 2024,
+          "value": 866628
+        },
+        "CPV": {
+          "year": 2024,
+          "value": 524877
+        },
+        "DJI": {
+          "year": 2024,
+          "value": 1168722
+        },
+        "DZA": {
+          "year": 2024,
+          "value": 46814308
+        },
+        "EGY": {
+          "year": 2024,
+          "value": 116538258
+        },
+        "ERI": {
+          "year": 2024,
+          "value": 3535603
+        },
+        "ETH": {
+          "year": 2024,
+          "value": 132059767
+        },
+        "GAB": {
+          "year": 2024,
+          "value": 2538952
+        },
+        "GHA": {
+          "year": 2024,
+          "value": 34427414
+        },
+        "GIN": {
+          "year": 2024,
+          "value": 14754785
+        },
+        "GMB": {
+          "year": 2024,
+          "value": 2759988
+        },
+        "GNB": {
+          "year": 2024,
+          "value": 2201352
+        },
+        "GNQ": {
+          "year": 2024,
+          "value": 1892516
+        },
+        "KEN": {
+          "year": 2024,
+          "value": 56432944
+        },
+        "LBR": {
+          "year": 2024,
+          "value": 5612817
+        },
+        "LBY": {
+          "year": 2024,
+          "value": 7381023
+        },
+        "LSO": {
+          "year": 2024,
+          "value": 2337423
+        },
+        "MAR": {
+          "year": 2024,
+          "value": 38081173
+        },
+        "MDG": {
+          "year": 2024,
+          "value": 31964956
+        },
+        "MLI": {
+          "year": 2024,
+          "value": 24478595
+        },
+        "MOZ": {
+          "year": 2024,
+          "value": 34631766
+        },
+        "MRT": {
+          "year": 2024,
+          "value": 5169395
+        },
+        "MUS": {
+          "year": 2024,
+          "value": 1245779
+        },
+        "MWI": {
+          "year": 2024,
+          "value": 21655286
+        },
+        "NAM": {
+          "year": 2024,
+          "value": 3030131
+        },
+        "NER": {
+          "year": 2024,
+          "value": 27032412
+        },
+        "NGA": {
+          "year": 2024,
+          "value": 232679478
+        },
+        "RWA": {
+          "year": 2024,
+          "value": 14256567
+        },
+        "SDN": {
+          "year": 2024,
+          "value": 50448963
+        },
+        "SEN": {
+          "year": 2024,
+          "value": 18501984
+        },
+        "SLE": {
+          "year": 2024,
+          "value": 8642022
+        },
+        "SOM": {
+          "year": 2024,
+          "value": 19009151
+        },
+        "SSD": {
+          "year": 2024,
+          "value": 11943408
+        },
+        "STP": {
+          "year": 2024,
+          "value": 235536
+        },
+        "SWZ": {
+          "year": 2024,
+          "value": 1242822
+        },
+        "SYC": {
+          "year": 2024,
+          "value": 121354
+        },
+        "TCD": {
+          "year": 2024,
+          "value": 20299123
+        },
+        "TGO": {
+          "year": 2024,
+          "value": 8406558
+        },
+        "TUN": {
+          "year": 2024,
+          "value": 12277109
+        },
+        "TZA": {
+          "year": 2024,
+          "value": 68560157
+        },
+        "UGA": {
+          "year": 2024,
+          "value": 50015092
+        },
+        "ZAF": {
+          "year": 2024,
+          "value": 64007187
+        },
+        "ZMB": {
+          "year": 2024,
+          "value": 21314956
+        },
+        "ZWE": {
+          "year": 2024,
+          "value": 16634373
+        }
+      }
+    },
+    "gdp": {
+      "code": "NY.GDP.MKTP.CD",
+      "source": "https://api.worldbank.org/v2/country/DZA;EGY;MAR;TUN;LBY;MRT;MLI;NER;TCD;SDN;SSD;SEN;GMB;GNB;GIN;SLE;LBR;CIV;GHA;TGO;BEN;BFA;NGA;CPV;CMR;CAF;GNQ;GAB;COG;COD;STP;AGO;ETH;ERI;DJI;SOM;KEN;UGA;RWA;BDI;TZA;ZMB;MWI;MOZ;ZWE;NAM;BWA;ZAF;LSO;SWZ;MDG;MUS;COM;SYC/indicator/NY.GDP.MKTP.CD?date=2022:2024&format=json&per_page=500",
+      "values": {
+        "AGO": {
+          "year": 2024,
+          "value": 103080538044.04
+        },
+        "BDI": {
+          "year": 2024,
+          "value": 3044885483.27848
+        },
+        "BEN": {
+          "year": 2024,
+          "value": 25457375807.4253
+        },
+        "BFA": {
+          "year": 2024,
+          "value": 23136514855.7646
+        },
+        "BWA": {
+          "year": 2024,
+          "value": 19286250593.5681
+        },
+        "CAF": {
+          "year": 2024,
+          "value": 4290398570.88164
+        },
+        "CIV": {
+          "year": 2024,
+          "value": 87113179149.284
+        },
+        "CMR": {
+          "year": 2024,
+          "value": 53296694320.2057
+        },
+        "COD": {
+          "year": 2024,
+          "value": 76724026273.9919
+        },
+        "COG": {
+          "year": 2024,
+          "value": 15719986076.6464
+        },
+        "COM": {
+          "year": 2024,
+          "value": 1597366083.2681
+        },
+        "CPV": {
+          "year": 2024,
+          "value": 2713721857.39153
+        },
+        "DJI": {
+          "year": 2024,
+          "value": 4152145322.16227
+        },
+        "DZA": {
+          "year": 2024,
+          "value": 269322281664.773
+        },
+        "EGY": {
+          "year": 2024,
+          "value": 389059911003.566
+        },
+        "ETH": {
+          "year": 2024,
+          "value": 149740297952.986
+        },
+        "GAB": {
+          "year": 2024,
+          "value": 22739267337.2393
+        },
+        "GHA": {
+          "year": 2024,
+          "value": 83288585604.0268
+        },
+        "GIN": {
+          "year": 2024,
+          "value": 38517218038.6305
+        },
+        "GMB": {
+          "year": 2024,
+          "value": 2496254572.605
+        },
+        "GNB": {
+          "year": 2024,
+          "value": 2195806356.03445
+        },
+        "GNQ": {
+          "year": 2024,
+          "value": 13254388261.1258
+        },
+        "KEN": {
+          "year": 2024,
+          "value": 120397537849.826
+        },
+        "LBR": {
+          "year": 2024,
+          "value": 4779300900
+        },
+        "LBY": {
+          "year": 2024,
+          "value": 49472415094.7145
+        },
+        "LSO": {
+          "year": 2024,
+          "value": 2391161409.63512
+        },
+        "MAR": {
+          "year": 2024,
+          "value": 162398355747.942
+        },
+        "MDG": {
+          "year": 2024,
+          "value": 17592832696.1336
+        },
+        "MLI": {
+          "year": 2024,
+          "value": 26815093732.2845
+        },
+        "MOZ": {
+          "year": 2024,
+          "value": 22799917987.6379
+        },
+        "MRT": {
+          "year": 2024,
+          "value": 10813496067.9459
+        },
+        "MUS": {
+          "year": 2024,
+          "value": 16302968834.7489
+        },
+        "MWI": {
+          "year": 2024,
+          "value": 11314304653.4655
+        },
+        "NAM": {
+          "year": 2024,
+          "value": 13641190686.1921
+        },
+        "NER": {
+          "year": 2024,
+          "value": 19729786046.7618
+        },
+        "NGA": {
+          "year": 2024,
+          "value": 252261880140.271
+        },
+        "RWA": {
+          "year": 2024,
+          "value": 15111064181.9687
+        },
+        "SDN": {
+          "year": 2024,
+          "value": 49672435513.1126
+        },
+        "SEN": {
+          "year": 2024,
+          "value": 37513090437.1258
+        },
+        "SLE": {
+          "year": 2024,
+          "value": 6971127234.07241
+        },
+        "SOM": {
+          "year": 2024,
+          "value": 12348000000
+        },
+        "STP": {
+          "year": 2024,
+          "value": 824992558.045383
+        },
+        "SWZ": {
+          "year": 2024,
+          "value": 4960560795.69435
+        },
+        "SYC": {
+          "year": 2024,
+          "value": 2228608684.29911
+        },
+        "TCD": {
+          "year": 2024,
+          "value": 19861595443.2022
+        },
+        "TGO": {
+          "year": 2024,
+          "value": 10643440332.2445
+        },
+        "TUN": {
+          "year": 2024,
+          "value": 51441760929.3794
+        },
+        "TZA": {
+          "year": 2024,
+          "value": 84678219229.4094
+        },
+        "UGA": {
+          "year": 2024,
+          "value": 53911907079.0485
+        },
+        "ZAF": {
+          "year": 2024,
+          "value": 420338283522.994
+        },
+        "ZMB": {
+          "year": 2024,
+          "value": 25303185342.2511
+        },
+        "ZWE": {
+          "year": 2024,
+          "value": 41539412071.7839
+        }
+      }
+    },
+    "gdp_pc": {
+      "code": "NY.GDP.PCAP.CD",
+      "source": "https://api.worldbank.org/v2/country/DZA;EGY;MAR;TUN;LBY;MRT;MLI;NER;TCD;SDN;SSD;SEN;GMB;GNB;GIN;SLE;LBR;CIV;GHA;TGO;BEN;BFA;NGA;CPV;CMR;CAF;GNQ;GAB;COG;COD;STP;AGO;ETH;ERI;DJI;SOM;KEN;UGA;RWA;BDI;TZA;ZMB;MWI;MOZ;ZWE;NAM;BWA;ZAF;LSO;SWZ;MDG;MUS;COM;SYC/indicator/NY.GDP.PCAP.CD?date=2022:2024&format=json&per_page=500",
+      "values": {
+        "AGO": {
+          "year": 2024,
+          "value": 2720.81900669666
+        },
+        "BDI": {
+          "year": 2024,
+          "value": 216.751983784383
+        },
+        "BEN": {
+          "year": 2024,
+          "value": 1760.20615531523
+        },
+        "BFA": {
+          "year": 2024,
+          "value": 982.493100418428
+        },
+        "BWA": {
+          "year": 2024,
+          "value": 7649.8164494572
+        },
+        "CAF": {
+          "year": 2024,
+          "value": 804.848635145101
+        },
+        "CIV": {
+          "year": 2024,
+          "value": 2727.8935220697
+        },
+        "CMR": {
+          "year": 2024,
+          "value": 1830.00833684727
+        },
+        "COD": {
+          "year": 2024,
+          "value": 702.110620947668
+        },
+        "COG": {
+          "year": 2024,
+          "value": 2482.2489948456
+        },
+        "COM": {
+          "year": 2024,
+          "value": 1843.19694640388
+        },
+        "CPV": {
+          "year": 2024,
+          "value": 5170.20531932535
+        },
+        "DJI": {
+          "year": 2024,
+          "value": 3552.72282216153
+        },
+        "DZA": {
+          "year": 2024,
+          "value": 5752.99076651465
+        },
+        "EGY": {
+          "year": 2024,
+          "value": 3338.47371395895
+        },
+        "ETH": {
+          "year": 2024,
+          "value": 1133.88279681719
+        },
+        "GAB": {
+          "year": 2024,
+          "value": 8956.16275425422
+        },
+        "GHA": {
+          "year": 2024,
+          "value": 2419.2518672482
+        },
+        "GIN": {
+          "year": 2024,
+          "value": 2610.48995553852
+        },
+        "GMB": {
+          "year": 2024,
+          "value": 904.443994903238
+        },
+        "GNB": {
+          "year": 2024,
+          "value": 997.480800905283
+        },
+        "GNQ": {
+          "year": 2024,
+          "value": 7003.58055684906
+        },
+        "KEN": {
+          "year": 2024,
+          "value": 2133.46193404026
+        },
+        "LBR": {
+          "year": 2024,
+          "value": 851.497723870206
+        },
+        "LBY": {
+          "year": 2024,
+          "value": 6702.65017392772
+        },
+        "LSO": {
+          "year": 2024,
+          "value": 1022.99045129406
+        },
+        "MAR": {
+          "year": 2024,
+          "value": 4199.4130859375
+        },
+        "MDG": {
+          "year": 2024,
+          "value": 550.37875528856
+        },
+        "MLI": {
+          "year": 2024,
+          "value": 1095.45068792897
+        },
+        "MOZ": {
+          "year": 2024,
+          "value": 658.352738570649
+        },
+        "MRT": {
+          "year": 2024,
+          "value": 2091.83010157782
+        },
+        "MUS": {
+          "year": 2024,
+          "value": 13086.5657831356
+        },
+        "MWI": {
+          "year": 2024,
+          "value": 522.473111344061
+        },
+        "NAM": {
+          "year": 2024,
+          "value": 4501.84849638253
+        },
+        "NER": {
+          "year": 2024,
+          "value": 729.856664168989
+        },
+        "NGA": {
+          "year": 2024,
+          "value": 1084.16041805058
+        },
+        "RWA": {
+          "year": 2024,
+          "value": 1059.93709298801
+        },
+        "SDN": {
+          "year": 2024,
+          "value": 984.607666015625
+        },
+        "SEN": {
+          "year": 2024,
+          "value": 2027.51718070483
+        },
+        "SLE": {
+          "year": 2024,
+          "value": 806.654650274255
+        },
+        "SOM": {
+          "year": 2024,
+          "value": 649.581877696695
+        },
+        "STP": {
+          "year": 2024,
+          "value": 3502.6176807171
+        },
+        "SWZ": {
+          "year": 2024,
+          "value": 3991.36867201767
+        },
+        "SYC": {
+          "year": 2024,
+          "value": 18364.5259678223
+        },
+        "TCD": {
+          "year": 2024,
+          "value": 978.445987208523
+        },
+        "TGO": {
+          "year": 2024,
+          "value": 1266.08777721447
+        },
+        "TUN": {
+          "year": 2024,
+          "value": 4190.05491678696
+        },
+        "TZA": {
+          "year": 2024,
+          "value": 1192.60668945313
+        },
+        "UGA": {
+          "year": 2024,
+          "value": 1077.91278438613
+        },
+        "ZAF": {
+          "year": 2024,
+          "value": 6567.04822105359
+        },
+        "ZMB": {
+          "year": 2024,
+          "value": 1187.10943350064
+        },
+        "ZWE": {
+          "year": 2024,
+          "value": 2497.20335547266
+        }
+      }
+    },
+    "urban": {
+      "code": "SP.URB.TOTL.IN.ZS",
+      "source": "https://api.worldbank.org/v2/country/DZA;EGY;MAR;TUN;LBY;MRT;MLI;NER;TCD;SDN;SSD;SEN;GMB;GNB;GIN;SLE;LBR;CIV;GHA;TGO;BEN;BFA;NGA;CPV;CMR;CAF;GNQ;GAB;COG;COD;STP;AGO;ETH;ERI;DJI;SOM;KEN;UGA;RWA;BDI;TZA;ZMB;MWI;MOZ;ZWE;NAM;BWA;ZAF;LSO;SWZ;MDG;MUS;COM;SYC/indicator/SP.URB.TOTL.IN.ZS?date=2022:2024&format=json&per_page=500",
+      "values": {
+        "AGO": {
+          "year": 2024,
+          "value": 70.6551379036435
+        },
+        "BDI": {
+          "year": 2024,
+          "value": 24.8302838651025
+        },
+        "BEN": {
+          "year": 2024,
+          "value": 52.5455354818423
+        },
+        "BFA": {
+          "year": 2024,
+          "value": 28.3352514896662
+        },
+        "BWA": {
+          "year": 2024,
+          "value": 67.4623537838418
+        },
+        "CAF": {
+          "year": 2024,
+          "value": 44.1243555638904
+        },
+        "CIV": {
+          "year": 2024,
+          "value": 53.9733113940142
+        },
+        "CMR": {
+          "year": 2024,
+          "value": 55.4031748609078
+        },
+        "COD": {
+          "year": 2024,
+          "value": 44.7455804408753
+        },
+        "COG": {
+          "year": 2024,
+          "value": 63.8866111699904
+        },
+        "COM": {
+          "year": 2024,
+          "value": 33.5392215673301
+        },
+        "CPV": {
+          "year": 2024,
+          "value": 76.7721471004354
+        },
+        "DJI": {
+          "year": 2024,
+          "value": 72.9052635052978
+        },
+        "DZA": {
+          "year": 2024,
+          "value": 75.2792907190618
+        },
+        "EGY": {
+          "year": 2024,
+          "value": 42.8004363938404
+        },
+        "ERI": {
+          "year": 2024,
+          "value": 34.5365524291992
+        },
+        "ETH": {
+          "year": 2024,
+          "value": 23.6222839355469
+        },
+        "GAB": {
+          "year": 2024,
+          "value": 91.8632094677575
+        },
+        "GHA": {
+          "year": 2024,
+          "value": 58.3654868038581
+        },
+        "GIN": {
+          "year": 2024,
+          "value": 38.0713036688655
+        },
+        "GMB": {
+          "year": 2024,
+          "value": 64.2994103409645
+        },
+        "GNB": {
+          "year": 2024,
+          "value": 46.113204421822
+        },
+        "GNQ": {
+          "year": 2024,
+          "value": 71.3574028749806
+        },
+        "KEN": {
+          "year": 2024,
+          "value": 31.8937831721599
+        },
+        "LBR": {
+          "year": 2024,
+          "value": 55.5387986654968
+        },
+        "LBY": {
+          "year": 2024,
+          "value": 87.8854066107749
+        },
+        "LSO": {
+          "year": 2024,
+          "value": 43.6780334209246
+        },
+        "MAR": {
+          "year": 2024,
+          "value": 62.7998124018197
+        },
+        "MDG": {
+          "year": 2024,
+          "value": 32.4339893339844
+        },
+        "MLI": {
+          "year": 2024,
+          "value": 31.6075621182225
+        },
+        "MOZ": {
+          "year": 2024,
+          "value": 36.4332337447237
+        },
+        "MRT": {
+          "year": 2024,
+          "value": 60.6068586411829
+        },
+        "MUS": {
+          "year": 2024,
+          "value": 39.0162147027917
+        },
+        "MWI": {
+          "year": 2024,
+          "value": 17.268503531213
+        },
+        "NAM": {
+          "year": 2024,
+          "value": 50.4088030252155
+        },
+        "NER": {
+          "year": 2024,
+          "value": 18.0497398450803
+        },
+        "NGA": {
+          "year": 2024,
+          "value": 62.9755675573659
+        },
+        "RWA": {
+          "year": 2024,
+          "value": 29.8849714294083
+        },
+        "SDN": {
+          "year": 2024,
+          "value": 34.8673015510839
+        },
+        "SEN": {
+          "year": 2024,
+          "value": 55.2368169057304
+        },
+        "SLE": {
+          "year": 2024,
+          "value": 45.3626823156371
+        },
+        "SOM": {
+          "year": 2024,
+          "value": 54.6176465524521
+        },
+        "SSD": {
+          "year": 2024,
+          "value": 21.3768190444906
+        },
+        "STP": {
+          "year": 2024,
+          "value": 68.8710170184884
+        },
+        "SWZ": {
+          "year": 2024,
+          "value": 26.2498461258639
+        },
+        "SYC": {
+          "year": 2024,
+          "value": 45.2898622460415
+        },
+        "TCD": {
+          "year": 2024,
+          "value": 26.9315292389497
+        },
+        "TGO": {
+          "year": 2024,
+          "value": 43.8148491605996
+        },
+        "TUN": {
+          "year": 2024,
+          "value": 70.3585355691955
+        },
+        "TZA": {
+          "year": 2024,
+          "value": 36.1684458862992
+        },
+        "UGA": {
+          "year": 2024,
+          "value": 31.2777698213557
+        },
+        "ZAF": {
+          "year": 2024,
+          "value": 63.6917984858172
+        },
+        "ZMB": {
+          "year": 2024,
+          "value": 45.4703838491279
+        },
+        "ZWE": {
+          "year": 2024,
+          "value": 39.8933716820696
+        }
+      }
+    },
+    "density": {
+      "code": "EN.POP.DNST",
+      "source": "https://api.worldbank.org/v2/country/DZA;EGY;MAR;TUN;LBY;MRT;MLI;NER;TCD;SDN;SSD;SEN;GMB;GNB;GIN;SLE;LBR;CIV;GHA;TGO;BEN;BFA;NGA;CPV;CMR;CAF;GNQ;GAB;COG;COD;STP;AGO;ETH;ERI;DJI;SOM;KEN;UGA;RWA;BDI;TZA;ZMB;MWI;MOZ;ZWE;NAM;BWA;ZAF;LSO;SWZ;MDG;MUS;COM;SYC/indicator/EN.POP.DNST?date=2022:2024&format=json&per_page=500",
+      "values": {
+        "AGO": {
+          "year": 2024,
+          "value": 30.3889059116066
+        },
+        "BDI": {
+          "year": 2024,
+          "value": 547.032165109034
+        },
+        "BEN": {
+          "year": 2024,
+          "value": 128.261120964881
+        },
+        "BFA": {
+          "year": 2024,
+          "value": 86.070105994152
+        },
+        "BWA": {
+          "year": 2024,
+          "value": 4.44857163022956
+        },
+        "CAF": {
+          "year": 2024,
+          "value": 8.55675944653119
+        },
+        "CIV": {
+          "year": 2024,
+          "value": 100.422106918239
+        },
+        "CMR": {
+          "year": 2024,
+          "value": 61.6101711408686
+        },
+        "COD": {
+          "year": 2024,
+          "value": 48.2019651088419
+        },
+        "COG": {
+          "year": 2024,
+          "value": 18.544541727672
+        },
+        "COM": {
+          "year": 2024,
+          "value": 463.511793335829
+        },
+        "CPV": {
+          "year": 2024,
+          "value": 130.242431761787
+        },
+        "DJI": {
+          "year": 2024,
+          "value": 50.4194132873167
+        },
+        "DZA": {
+          "year": 2024,
+          "value": 19.6555073181791
+        },
+        "EGY": {
+          "year": 2024,
+          "value": 117.070930734844
+        },
+        "ERI": {
+          "year": 2024,
+          "value": 29.2682367549669
+        },
+        "ETH": {
+          "year": 2024,
+          "value": 117.686187969574
+        },
+        "GAB": {
+          "year": 2024,
+          "value": 9.8535025420111
+        },
+        "GHA": {
+          "year": 2024,
+          "value": 151.30734442916
+        },
+        "GIN": {
+          "year": 2024,
+          "value": 60.0471471593684
+        },
+        "GMB": {
+          "year": 2024,
+          "value": 272.726086956522
+        },
+        "GNB": {
+          "year": 2024,
+          "value": 78.2842105263158
+        },
+        "GNQ": {
+          "year": 2024,
+          "value": 67.4657683189847
+        },
+        "KEN": {
+          "year": 2024,
+          "value": 97.1507781297342
+        },
+        "LBR": {
+          "year": 2024,
+          "value": 58.272601744186
+        },
+        "LBY": {
+          "year": 2024,
+          "value": 4.1948594519022
+        },
+        "LSO": {
+          "year": 2024,
+          "value": 76.9902173913043
+        },
+        "MAR": {
+          "year": 2024,
+          "value": 85.3264015236388
+        },
+        "MDG": {
+          "year": 2024,
+          "value": 54.9414850464077
+        },
+        "MLI": {
+          "year": 2024,
+          "value": 20.0612978306657
+        },
+        "MOZ": {
+          "year": 2024,
+          "value": 44.0394796408861
+        },
+        "MRT": {
+          "year": 2024,
+          "value": 5.01542155816435
+        },
+        "MUS": {
+          "year": 2024,
+          "value": 622.8895
+        },
+        "MWI": {
+          "year": 2024,
+          "value": 229.691196436148
+        },
+        "NAM": {
+          "year": 2024,
+          "value": 3.68051476393494
+        },
+        "NER": {
+          "year": 2024,
+          "value": 21.340816294308
+        },
+        "NGA": {
+          "year": 2024,
+          "value": 255.47556243618
+        },
+        "RWA": {
+          "year": 2024,
+          "value": 599.948415578041
+        },
+        "SDN": {
+          "year": 2024,
+          "value": 27.0069395074946
+        },
+        "SEN": {
+          "year": 2024,
+          "value": 96.0992260946346
+        },
+        "SLE": {
+          "year": 2024,
+          "value": 119.728761429759
+        },
+        "SOM": {
+          "year": 2024,
+          "value": 30.3011939299264
+        },
+        "SSD": {
+          "year": 2024,
+          "value": 18.8998908106911
+        },
+        "STP": {
+          "year": 2024,
+          "value": 245.35
+        },
+        "SWZ": {
+          "year": 2024,
+          "value": 72.2570930232558
+        },
+        "SYC": {
+          "year": 2024,
+          "value": 265.544857768053
+        },
+        "TCD": {
+          "year": 2024,
+          "value": 16.1206504129606
+        },
+        "TGO": {
+          "year": 2024,
+          "value": 154.560728075014
+        },
+        "TUN": {
+          "year": 2024,
+          "value": 79.0236161174047
+        },
+        "TZA": {
+          "year": 2024,
+          "value": 77.5567386877828
+        },
+        "UGA": {
+          "year": 2024,
+          "value": 249.426949930182
+        },
+        "ZAF": {
+          "year": 2024,
+          "value": 52.7637578415451
+        },
+        "ZMB": {
+          "year": 2024,
+          "value": 28.6726428926943
+        },
+        "ZWE": {
+          "year": 2024,
+          "value": 42.9995424583172
+        }
+      }
+    },
+    "area": {
+      "code": "AG.LND.TOTL.K2",
+      "source": "https://api.worldbank.org/v2/country/DZA;EGY;MAR;TUN;LBY;MRT;MLI;NER;TCD;SDN;SSD;SEN;GMB;GNB;GIN;SLE;LBR;CIV;GHA;TGO;BEN;BFA;NGA;CPV;CMR;CAF;GNQ;GAB;COG;COD;STP;AGO;ETH;ERI;DJI;SOM;KEN;UGA;RWA;BDI;TZA;ZMB;MWI;MOZ;ZWE;NAM;BWA;ZAF;LSO;SWZ;MDG;MUS;COM;SYC/indicator/AG.LND.TOTL.K2?date=2022:2024&format=json&per_page=500",
+      "values": {
+        "AGO": {
+          "year": 2024,
+          "value": 1246700
+        },
+        "BDI": {
+          "year": 2024,
+          "value": 25680
+        },
+        "BEN": {
+          "year": 2024,
+          "value": 112760
+        },
+        "BFA": {
+          "year": 2024,
+          "value": 273600
+        },
+        "BWA": {
+          "year": 2024,
+          "value": 566730
+        },
+        "CAF": {
+          "year": 2024,
+          "value": 622980
+        },
+        "CIV": {
+          "year": 2024,
+          "value": 318000
+        },
+        "CMR": {
+          "year": 2024,
+          "value": 472710
+        },
+        "COD": {
+          "year": 2024,
+          "value": 2267050
+        },
+        "COG": {
+          "year": 2024,
+          "value": 341500
+        },
+        "COM": {
+          "year": 2024,
+          "value": 1869.7
+        },
+        "CPV": {
+          "year": 2024,
+          "value": 4030
+        },
+        "DJI": {
+          "year": 2024,
+          "value": 23180
+        },
+        "DZA": {
+          "year": 2024,
+          "value": 2381740
+        },
+        "EGY": {
+          "year": 2024,
+          "value": 995450
+        },
+        "ERI": {
+          "year": 2024,
+          "value": 120800
+        },
+        "ETH": {
+          "year": 2024,
+          "value": 1122134.8
+        },
+        "GAB": {
+          "year": 2024,
+          "value": 257670
+        },
+        "GHA": {
+          "year": 2024,
+          "value": 227533
+        },
+        "GIN": {
+          "year": 2024,
+          "value": 245720
+        },
+        "GMB": {
+          "year": 2024,
+          "value": 10120
+        },
+        "GNB": {
+          "year": 2024,
+          "value": 28120
+        },
+        "GNQ": {
+          "year": 2024,
+          "value": 28051.5
+        },
+        "KEN": {
+          "year": 2024,
+          "value": 580880
+        },
+        "LBR": {
+          "year": 2024,
+          "value": 96320
+        },
+        "LBY": {
+          "year": 2024,
+          "value": 1759540
+        },
+        "LSO": {
+          "year": 2024,
+          "value": 30360
+        },
+        "MAR": {
+          "year": 2024,
+          "value": 446300
+        },
+        "MDG": {
+          "year": 2024,
+          "value": 581800
+        },
+        "MLI": {
+          "year": 2024,
+          "value": 1220190
+        },
+        "MOZ": {
+          "year": 2024,
+          "value": 786380
+        },
+        "MRT": {
+          "year": 2024,
+          "value": 1030700
+        },
+        "MUS": {
+          "year": 2024,
+          "value": 2000
+        },
+        "MWI": {
+          "year": 2024,
+          "value": 94280
+        },
+        "NAM": {
+          "year": 2024,
+          "value": 823290
+        },
+        "NER": {
+          "year": 2024,
+          "value": 1266700
+        },
+        "NGA": {
+          "year": 2024,
+          "value": 910770
+        },
+        "RWA": {
+          "year": 2024,
+          "value": 23762.988
+        },
+        "SDN": {
+          "year": 2024,
+          "value": 1868000
+        },
+        "SEN": {
+          "year": 2024,
+          "value": 192530
+        },
+        "SLE": {
+          "year": 2024,
+          "value": 72180
+        },
+        "SOM": {
+          "year": 2024,
+          "value": 627340
+        },
+        "SSD": {
+          "year": 2024,
+          "value": 631930
+        },
+        "STP": {
+          "year": 2024,
+          "value": 960
+        },
+        "SWZ": {
+          "year": 2024,
+          "value": 17200
+        },
+        "SYC": {
+          "year": 2024,
+          "value": 457
+        },
+        "TCD": {
+          "year": 2024,
+          "value": 1259200
+        },
+        "TGO": {
+          "year": 2024,
+          "value": 54390
+        },
+        "TUN": {
+          "year": 2024,
+          "value": 155360
+        },
+        "TZA": {
+          "year": 2024,
+          "value": 884000
+        },
+        "UGA": {
+          "year": 2024,
+          "value": 200520
+        },
+        "ZAF": {
+          "year": 2024,
+          "value": 1213090
+        },
+        "ZMB": {
+          "year": 2024,
+          "value": 743390
+        },
+        "ZWE": {
+          "year": 2024,
+          "value": 386850
+        }
+      }
+    },
+    "life": {
+      "code": "SP.DYN.LE00.IN",
+      "source": "https://api.worldbank.org/v2/country/DZA;EGY;MAR;TUN;LBY;MRT;MLI;NER;TCD;SDN;SSD;SEN;GMB;GNB;GIN;SLE;LBR;CIV;GHA;TGO;BEN;BFA;NGA;CPV;CMR;CAF;GNQ;GAB;COG;COD;STP;AGO;ETH;ERI;DJI;SOM;KEN;UGA;RWA;BDI;TZA;ZMB;MWI;MOZ;ZWE;NAM;BWA;ZAF;LSO;SWZ;MDG;MUS;COM;SYC/indicator/SP.DYN.LE00.IN?date=2022:2024&format=json&per_page=500",
+      "values": {
+        "AGO": {
+          "year": 2024,
+          "value": 64.805
+        },
+        "BDI": {
+          "year": 2024,
+          "value": 63.818
+        },
+        "BEN": {
+          "year": 2024,
+          "value": 60.961
+        },
+        "BFA": {
+          "year": 2024,
+          "value": 61.292
+        },
+        "BWA": {
+          "year": 2024,
+          "value": 69.293
+        },
+        "CAF": {
+          "year": 2024,
+          "value": 57.671
+        },
+        "CIV": {
+          "year": 2024,
+          "value": 62.11
+        },
+        "CMR": {
+          "year": 2024,
+          "value": 63.968
+        },
+        "COD": {
+          "year": 2024,
+          "value": 62.074
+        },
+        "COG": {
+          "year": 2024,
+          "value": 66.001
+        },
+        "COM": {
+          "year": 2024,
+          "value": 67.023
+        },
+        "CPV": {
+          "year": 2024,
+          "value": 76.224
+        },
+        "DJI": {
+          "year": 2024,
+          "value": 66.202
+        },
+        "DZA": {
+          "year": 2024,
+          "value": 76.475
+        },
+        "EGY": {
+          "year": 2024,
+          "value": 71.806
+        },
+        "ERI": {
+          "year": 2024,
+          "value": 68.893
+        },
+        "ETH": {
+          "year": 2024,
+          "value": 67.603
+        },
+        "GAB": {
+          "year": 2024,
+          "value": 68.511
+        },
+        "GHA": {
+          "year": 2024,
+          "value": 65.695
+        },
+        "GIN": {
+          "year": 2024,
+          "value": 60.904
+        },
+        "GMB": {
+          "year": 2024,
+          "value": 66.057
+        },
+        "GNB": {
+          "year": 2024,
+          "value": 64.254
+        },
+        "GNQ": {
+          "year": 2024,
+          "value": 63.906
+        },
+        "KEN": {
+          "year": 2024,
+          "value": 63.834
+        },
+        "LBR": {
+          "year": 2024,
+          "value": 62.324
+        },
+        "LBY": {
+          "year": 2024,
+          "value": 71.121
+        },
+        "LSO": {
+          "year": 2024,
+          "value": 57.798
+        },
+        "MAR": {
+          "year": 2024,
+          "value": 75.493
+        },
+        "MDG": {
+          "year": 2024,
+          "value": 63.835
+        },
+        "MLI": {
+          "year": 2024,
+          "value": 60.675
+        },
+        "MOZ": {
+          "year": 2024,
+          "value": 63.797
+        },
+        "MRT": {
+          "year": 2024,
+          "value": 68.713
+        },
+        "MUS": {
+          "year": 2024,
+          "value": 73.7890243902439
+        },
+        "MWI": {
+          "year": 2024,
+          "value": 67.561
+        },
+        "NAM": {
+          "year": 2024,
+          "value": 67.516
+        },
+        "NER": {
+          "year": 2024,
+          "value": 61.433
+        },
+        "NGA": {
+          "year": 2024,
+          "value": 54.635
+        },
+        "RWA": {
+          "year": 2024,
+          "value": 68.017
+        },
+        "SDN": {
+          "year": 2024,
+          "value": 66.521
+        },
+        "SEN": {
+          "year": 2024,
+          "value": 68.924
+        },
+        "SLE": {
+          "year": 2024,
+          "value": 61.964
+        },
+        "SOM": {
+          "year": 2024,
+          "value": 58.967
+        },
+        "SSD": {
+          "year": 2024,
+          "value": 57.738
+        },
+        "STP": {
+          "year": 2024,
+          "value": 69.905
+        },
+        "SWZ": {
+          "year": 2024,
+          "value": 64.264
+        },
+        "SYC": {
+          "year": 2024,
+          "value": 76.2951219512195
+        },
+        "TCD": {
+          "year": 2024,
+          "value": 55.238
+        },
+        "TGO": {
+          "year": 2024,
+          "value": 62.935
+        },
+        "TUN": {
+          "year": 2024,
+          "value": 76.711
+        },
+        "TZA": {
+          "year": 2024,
+          "value": 67.212
+        },
+        "UGA": {
+          "year": 2024,
+          "value": 68.487
+        },
+        "ZAF": {
+          "year": 2024,
+          "value": 66.312
+        },
+        "ZMB": {
+          "year": 2024,
+          "value": 66.528
+        },
+        "ZWE": {
+          "year": 2024,
+          "value": 63.064
+        }
+      }
+    },
+    "fertility": {
+      "code": "SP.DYN.TFRT.IN",
+      "source": "https://api.worldbank.org/v2/country/DZA;EGY;MAR;TUN;LBY;MRT;MLI;NER;TCD;SDN;SSD;SEN;GMB;GNB;GIN;SLE;LBR;CIV;GHA;TGO;BEN;BFA;NGA;CPV;CMR;CAF;GNQ;GAB;COG;COD;STP;AGO;ETH;ERI;DJI;SOM;KEN;UGA;RWA;BDI;TZA;ZMB;MWI;MOZ;ZWE;NAM;BWA;ZAF;LSO;SWZ;MDG;MUS;COM;SYC/indicator/SP.DYN.TFRT.IN?date=2022:2024&format=json&per_page=500",
+      "values": {
+        "AGO": {
+          "year": 2024,
+          "value": 5.048
+        },
+        "BDI": {
+          "year": 2024,
+          "value": 4.789
+        },
+        "BEN": {
+          "year": 2024,
+          "value": 4.48
+        },
+        "BFA": {
+          "year": 2024,
+          "value": 4.11
+        },
+        "BWA": {
+          "year": 2024,
+          "value": 2.703
+        },
+        "CAF": {
+          "year": 2024,
+          "value": 5.954
+        },
+        "CIV": {
+          "year": 2024,
+          "value": 4.23
+        },
+        "CMR": {
+          "year": 2024,
+          "value": 4.261
+        },
+        "COD": {
+          "year": 2024,
+          "value": 5.981
+        },
+        "COG": {
+          "year": 2024,
+          "value": 4.109
+        },
+        "COM": {
+          "year": 2024,
+          "value": 3.822
+        },
+        "CPV": {
+          "year": 2024,
+          "value": 1.511
+        },
+        "DJI": {
+          "year": 2024,
+          "value": 2.618
+        },
+        "DZA": {
+          "year": 2024,
+          "value": 2.723
+        },
+        "EGY": {
+          "year": 2024,
+          "value": 2.735
+        },
+        "ERI": {
+          "year": 2024,
+          "value": 3.68
+        },
+        "ETH": {
+          "year": 2024,
+          "value": 3.909
+        },
+        "GAB": {
+          "year": 2024,
+          "value": 3.592
+        },
+        "GHA": {
+          "year": 2024,
+          "value": 3.344
+        },
+        "GIN": {
+          "year": 2024,
+          "value": 4.131
+        },
+        "GMB": {
+          "year": 2024,
+          "value": 3.907
+        },
+        "GNB": {
+          "year": 2024,
+          "value": 3.757
+        },
+        "GNQ": {
+          "year": 2024,
+          "value": 4.116
+        },
+        "KEN": {
+          "year": 2024,
+          "value": 3.167
+        },
+        "LBR": {
+          "year": 2024,
+          "value": 3.864
+        },
+        "LBY": {
+          "year": 2024,
+          "value": 2.298
+        },
+        "LSO": {
+          "year": 2024,
+          "value": 2.664
+        },
+        "MAR": {
+          "year": 2024,
+          "value": 2.208
+        },
+        "MDG": {
+          "year": 2024,
+          "value": 3.912
+        },
+        "MLI": {
+          "year": 2024,
+          "value": 5.51
+        },
+        "MOZ": {
+          "year": 2024,
+          "value": 4.69
+        },
+        "MRT": {
+          "year": 2024,
+          "value": 4.625
+        },
+        "MUS": {
+          "year": 2024,
+          "value": 1.44
+        },
+        "MWI": {
+          "year": 2024,
+          "value": 3.59
+        },
+        "NAM": {
+          "year": 2024,
+          "value": 3.211
+        },
+        "NER": {
+          "year": 2024,
+          "value": 5.935
+        },
+        "NGA": {
+          "year": 2024,
+          "value": 4.382
+        },
+        "RWA": {
+          "year": 2024,
+          "value": 3.645
+        },
+        "SDN": {
+          "year": 2024,
+          "value": 4.264
+        },
+        "SEN": {
+          "year": 2024,
+          "value": 3.765
+        },
+        "SLE": {
+          "year": 2024,
+          "value": 3.703
+        },
+        "SOM": {
+          "year": 2024,
+          "value": 6.013
+        },
+        "SSD": {
+          "year": 2024,
+          "value": 3.785
+        },
+        "STP": {
+          "year": 2024,
+          "value": 3.596
+        },
+        "SWZ": {
+          "year": 2024,
+          "value": 2.718
+        },
+        "SYC": {
+          "year": 2024,
+          "value": 1.85
+        },
+        "TCD": {
+          "year": 2024,
+          "value": 6.028
+        },
+        "TGO": {
+          "year": 2024,
+          "value": 4.121673
+        },
+        "TUN": {
+          "year": 2024,
+          "value": 1.818
+        },
+        "TZA": {
+          "year": 2024,
+          "value": 4.541
+        },
+        "UGA": {
+          "year": 2024,
+          "value": 4.165
+        },
+        "ZAF": {
+          "year": 2024,
+          "value": 2.205
+        },
+        "ZMB": {
+          "year": 2024,
+          "value": 4.036
+        },
+        "ZWE": {
+          "year": 2024,
+          "value": 3.674
+        }
+      }
+    },
+    "agr": {
+      "code": "NV.AGR.TOTL.ZS",
+      "source": "https://api.worldbank.org/v2/country/DZA;EGY;MAR;TUN;LBY;MRT;MLI;NER;TCD;SDN;SSD;SEN;GMB;GNB;GIN;SLE;LBR;CIV;GHA;TGO;BEN;BFA;NGA;CPV;CMR;CAF;GNQ;GAB;COG;COD;STP;AGO;ETH;ERI;DJI;SOM;KEN;UGA;RWA;BDI;TZA;ZMB;MWI;MOZ;ZWE;NAM;BWA;ZAF;LSO;SWZ;MDG;MUS;COM;SYC/indicator/NV.AGR.TOTL.ZS?date=2022:2024&format=json&per_page=500",
+      "values": {
+        "AGO": {
+          "year": 2024,
+          "value": 21.5526709882871
+        },
+        "BDI": {
+          "year": 2024,
+          "value": 35.2140875065616
+        },
+        "BEN": {
+          "year": 2024,
+          "value": 25.9155243432555
+        },
+        "BFA": {
+          "year": 2024,
+          "value": 20.9246381216982
+        },
+        "BWA": {
+          "year": 2024,
+          "value": 1.76210010863351
+        },
+        "CAF": {
+          "year": 2024,
+          "value": 21.01367576629
+        },
+        "CIV": {
+          "year": 2024,
+          "value": 15.8594343780948
+        },
+        "CMR": {
+          "year": 2024,
+          "value": 18.4616384352121
+        },
+        "COD": {
+          "year": 2024,
+          "value": 10.1553607628424
+        },
+        "COG": {
+          "year": 2024,
+          "value": 9.44033974046224
+        },
+        "COM": {
+          "year": 2024,
+          "value": 34.2234116255143
+        },
+        "CPV": {
+          "year": 2024,
+          "value": 4.94662582763129
+        },
+        "DJI": {
+          "year": 2024,
+          "value": 2.51193318002337
+        },
+        "DZA": {
+          "year": 2024,
+          "value": 13.9597061505767
+        },
+        "EGY": {
+          "year": 2024,
+          "value": 13.7121128792805
+        },
+        "ETH": {
+          "year": 2024,
+          "value": 34.7737782043855
+        },
+        "GAB": {
+          "year": 2024,
+          "value": 6.85816836148574
+        },
+        "GHA": {
+          "year": 2024,
+          "value": 20.5752049371863
+        },
+        "GIN": {
+          "year": 2024,
+          "value": 31.4972599514939
+        },
+        "GMB": {
+          "year": 2024,
+          "value": 21.354377037585
+        },
+        "GNB": {
+          "year": 2024,
+          "value": 41.2640491264958
+        },
+        "GNQ": {
+          "year": 2024,
+          "value": 2.73242769203816
+        },
+        "KEN": {
+          "year": 2024,
+          "value": 22.4419960332165
+        },
+        "LBR": {
+          "year": 2024,
+          "value": 33.8327264558714
+        },
+        "LBY": {
+          "year": 2024,
+          "value": 1.96965100957496
+        },
+        "LSO": {
+          "year": 2024,
+          "value": 6.6242469099321
+        },
+        "MAR": {
+          "year": 2024,
+          "value": 10.6793825472928
+        },
+        "MDG": {
+          "year": 2024,
+          "value": 21.9198701119618
+        },
+        "MLI": {
+          "year": 2024,
+          "value": 32.562949260868
+        },
+        "MOZ": {
+          "year": 2024,
+          "value": 25.0945311642953
+        },
+        "MRT": {
+          "year": 2024,
+          "value": 19.4481375783597
+        },
+        "MUS": {
+          "year": 2024,
+          "value": 4.20868590730504
+        },
+        "MWI": {
+          "year": 2024,
+          "value": 31.7496336359832
+        },
+        "NAM": {
+          "year": 2024,
+          "value": 7.15434549265854
+        },
+        "NER": {
+          "year": 2024,
+          "value": 47.8856209316962
+        },
+        "NGA": {
+          "year": 2024,
+          "value": 25.8733343606303
+        },
+        "RWA": {
+          "year": 2024,
+          "value": 20.7932870939229
+        },
+        "SDN": {
+          "year": 2024,
+          "value": 22.1813816000123
+        },
+        "SEN": {
+          "year": 2024,
+          "value": 14.9463555739266
+        },
+        "SLE": {
+          "year": 2024,
+          "value": 28.9379007723268
+        },
+        "STP": {
+          "year": 2024,
+          "value": 12.4515703883627
+        },
+        "SWZ": {
+          "year": 2024,
+          "value": 7.32287104087337
+        },
+        "SYC": {
+          "year": 2024,
+          "value": 2.63411383218554
+        },
+        "TCD": {
+          "year": 2024,
+          "value": 37.24474455461
+        },
+        "TGO": {
+          "year": 2024,
+          "value": 21.344334944837
+        },
+        "TUN": {
+          "year": 2024,
+          "value": 9.56386723527347
+        },
+        "TZA": {
+          "year": 2024,
+          "value": 24.6537624899322
+        },
+        "UGA": {
+          "year": 2024,
+          "value": 24.618950598633
+        },
+        "ZAF": {
+          "year": 2024,
+          "value": 2.80915364401015
+        },
+        "ZMB": {
+          "year": 2024,
+          "value": 2.83370764465019
+        },
+        "ZWE": {
+          "year": 2024,
+          "value": 8.68845084890171
+        }
+      }
+    },
+    "ind": {
+      "code": "NV.IND.TOTL.ZS",
+      "source": "https://api.worldbank.org/v2/country/DZA;EGY;MAR;TUN;LBY;MRT;MLI;NER;TCD;SDN;SSD;SEN;GMB;GNB;GIN;SLE;LBR;CIV;GHA;TGO;BEN;BFA;NGA;CPV;CMR;CAF;GNQ;GAB;COG;COD;STP;AGO;ETH;ERI;DJI;SOM;KEN;UGA;RWA;BDI;TZA;ZMB;MWI;MOZ;ZWE;NAM;BWA;ZAF;LSO;SWZ;MDG;MUS;COM;SYC/indicator/NV.IND.TOTL.ZS?date=2022:2024&format=json&per_page=500",
+      "values": {
+        "AGO": {
+          "year": 2024,
+          "value": 33.8842284287378
+        },
+        "BDI": {
+          "year": 2024,
+          "value": 17.221555541864
+        },
+        "BEN": {
+          "year": 2024,
+          "value": 18.2804307593223
+        },
+        "BFA": {
+          "year": 2024,
+          "value": 26.5128276060609
+        },
+        "BWA": {
+          "year": 2024,
+          "value": 29.0804641383636
+        },
+        "CAF": {
+          "year": 2024,
+          "value": 22.7411268197933
+        },
+        "CIV": {
+          "year": 2024,
+          "value": 24.0438599104554
+        },
+        "CMR": {
+          "year": 2024,
+          "value": 23.2350957105105
+        },
+        "COD": {
+          "year": 2024,
+          "value": 38.6165719959448
+        },
+        "COG": {
+          "year": 2024,
+          "value": 40.121557238814
+        },
+        "COM": {
+          "year": 2024,
+          "value": 11.3912299718611
+        },
+        "CPV": {
+          "year": 2024,
+          "value": 10.7133600078346
+        },
+        "DJI": {
+          "year": 2024,
+          "value": 15.9138953186994
+        },
+        "DZA": {
+          "year": 2024,
+          "value": 36.1956789537864
+        },
+        "EGY": {
+          "year": 2024,
+          "value": 32.5624789967949
+        },
+        "ETH": {
+          "year": 2024,
+          "value": 25.3549716564031
+        },
+        "GAB": {
+          "year": 2024,
+          "value": 51.5190627270762
+        },
+        "GHA": {
+          "year": 2024,
+          "value": 29.1998890163787
+        },
+        "GIN": {
+          "year": 2024,
+          "value": 36.6381535134604
+        },
+        "GMB": {
+          "year": 2024,
+          "value": 16.6050612676618
+        },
+        "GNB": {
+          "year": 2024,
+          "value": 15.9269203870145
+        },
+        "GNQ": {
+          "year": 2024,
+          "value": 48.4114570890471
+        },
+        "KEN": {
+          "year": 2024,
+          "value": 16.3272229835646
+        },
+        "LBR": {
+          "year": 2024,
+          "value": 21.9697403860887
+        },
+        "LBY": {
+          "year": 2024,
+          "value": 51.7503161536177
+        },
+        "LSO": {
+          "year": 2024,
+          "value": 28.1009147473365
+        },
+        "MAR": {
+          "year": 2024,
+          "value": 25.6011975951477
+        },
+        "MDG": {
+          "year": 2024,
+          "value": 22.9199286228223
+        },
+        "MLI": {
+          "year": 2024,
+          "value": 25.563972804084
+        },
+        "MOZ": {
+          "year": 2024,
+          "value": 22.0023011021432
+        },
+        "MRT": {
+          "year": 2024,
+          "value": 30.4235756326546
+        },
+        "MUS": {
+          "year": 2024,
+          "value": 16.5656795256225
+        },
+        "MWI": {
+          "year": 2024,
+          "value": 17.0894357067328
+        },
+        "NAM": {
+          "year": 2024,
+          "value": 29.5325900392534
+        },
+        "NER": {
+          "year": 2024,
+          "value": 17.3014469622036
+        },
+        "NGA": {
+          "year": 2024,
+          "value": 18.1967486362453
+        },
+        "RWA": {
+          "year": 2024,
+          "value": 22.0688127135735
+        },
+        "SDN": {
+          "year": 2024,
+          "value": 23.1519847472801
+        },
+        "SEN": {
+          "year": 2024,
+          "value": 25.1425686385661
+        },
+        "SLE": {
+          "year": 2024,
+          "value": 25.5643098640533
+        },
+        "STP": {
+          "year": 2024,
+          "value": 2.25414592437041
+        },
+        "SWZ": {
+          "year": 2024,
+          "value": 33.4514559901393
+        },
+        "SYC": {
+          "year": 2024,
+          "value": 13.4190142367438
+        },
+        "TCD": {
+          "year": 2024,
+          "value": 28.4561510290015
+        },
+        "TGO": {
+          "year": 2024,
+          "value": 20.444604561795
+        },
+        "TUN": {
+          "year": 2024,
+          "value": 22.3329978161145
+        },
+        "TZA": {
+          "year": 2024,
+          "value": 27.6357239376697
+        },
+        "UGA": {
+          "year": 2024,
+          "value": 24.8658125296098
+        },
+        "ZAF": {
+          "year": 2024,
+          "value": 23.9522301443928
+        },
+        "ZMB": {
+          "year": 2024,
+          "value": 35.2465830565142
+        },
+        "ZWE": {
+          "year": 2024,
+          "value": 34.9926113904559
+        }
+      }
+    },
+    "serv": {
+      "code": "NV.SRV.TOTL.ZS",
+      "source": "https://api.worldbank.org/v2/country/DZA;EGY;MAR;TUN;LBY;MRT;MLI;NER;TCD;SDN;SSD;SEN;GMB;GNB;GIN;SLE;LBR;CIV;GHA;TGO;BEN;BFA;NGA;CPV;CMR;CAF;GNQ;GAB;COG;COD;STP;AGO;ETH;ERI;DJI;SOM;KEN;UGA;RWA;BDI;TZA;ZMB;MWI;MOZ;ZWE;NAM;BWA;ZAF;LSO;SWZ;MDG;MUS;COM;SYC/indicator/NV.SRV.TOTL.ZS?date=2022:2024&format=json&per_page=500",
+      "values": {
+        "AGO": {
+          "year": 2024,
+          "value": 44.6075572777638
+        },
+        "BDI": {
+          "year": 2024,
+          "value": 43.2291047504656
+        },
+        "BEN": {
+          "year": 2024,
+          "value": 48.1718730624232
+        },
+        "BFA": {
+          "year": 2024,
+          "value": 43.961173085479
+        },
+        "BWA": {
+          "year": 2024,
+          "value": 63.5075554244497
+        },
+        "CAF": {
+          "year": 2024,
+          "value": 52.2889620186795
+        },
+        "CIV": {
+          "year": 2024,
+          "value": 51.8581209074307
+        },
+        "CMR": {
+          "year": 2024,
+          "value": 50.7191439587575
+        },
+        "COD": {
+          "year": 2024,
+          "value": 47.5993950046995
+        },
+        "COG": {
+          "year": 2024,
+          "value": 45.0183730208308
+        },
+        "COM": {
+          "year": 2024,
+          "value": 48.9992989376633
+        },
+        "CPV": {
+          "year": 2024,
+          "value": 68.8339507034776
+        },
+        "DJI": {
+          "year": 2024,
+          "value": 76.0847707087298
+        },
+        "DZA": {
+          "year": 2024,
+          "value": 46.7949847002474
+        },
+        "EGY": {
+          "year": 2024,
+          "value": 48.932455490468
+        },
+        "ETH": {
+          "year": 2024,
+          "value": 37.4719406432574
+        },
+        "GAB": {
+          "year": 2024,
+          "value": 37.2125653952566
+        },
+        "GHA": {
+          "year": 2024,
+          "value": 43.6467320276353
+        },
+        "GIN": {
+          "year": 2024,
+          "value": 25.2213357891979
+        },
+        "GMB": {
+          "year": 2024,
+          "value": 54.8695898868231
+        },
+        "GNB": {
+          "year": 2024,
+          "value": 38.5825310016036
+        },
+        "GNQ": {
+          "year": 2024,
+          "value": 49.3417725803112
+        },
+        "KEN": {
+          "year": 2024,
+          "value": 55.6862723354892
+        },
+        "LBR": {
+          "year": 2024,
+          "value": 43.2908503417309
+        },
+        "LBY": {
+          "year": 2024,
+          "value": 50.4253344125558
+        },
+        "LSO": {
+          "year": 2024,
+          "value": 51.3526913317795
+        },
+        "MAR": {
+          "year": 2024,
+          "value": 52.9325163557581
+        },
+        "MDG": {
+          "year": 2024,
+          "value": 49.2953656188809
+        },
+        "MLI": {
+          "year": 2024,
+          "value": 35.0412990646653
+        },
+        "MOZ": {
+          "year": 2024,
+          "value": 41.0941242238033
+        },
+        "MRT": {
+          "year": 2024,
+          "value": 42.2455784983662
+        },
+        "MUS": {
+          "year": 2024,
+          "value": 66.7489100657198
+        },
+        "MWI": {
+          "year": 2024,
+          "value": 44.2097338267576
+        },
+        "NAM": {
+          "year": 2024,
+          "value": 54.0604480423877
+        },
+        "NER": {
+          "year": 2024,
+          "value": 32.2470507762101
+        },
+        "NGA": {
+          "year": 2024,
+          "value": 53.7295617367143
+        },
+        "RWA": {
+          "year": 2024,
+          "value": 52.1933573536168
+        },
+        "SDN": {
+          "year": 2024,
+          "value": 54.6666336527076
+        },
+        "SEN": {
+          "year": 2024,
+          "value": 52.6642004624485
+        },
+        "SLE": {
+          "year": 2024,
+          "value": 42.0131975202681
+        },
+        "STP": {
+          "year": 2024,
+          "value": 81.053939821981
+        },
+        "SWZ": {
+          "year": 2024,
+          "value": 52.2032443378161
+        },
+        "SYC": {
+          "year": 2024,
+          "value": 68.9157410209691
+        },
+        "TCD": {
+          "year": 2024,
+          "value": 31.1639348550214
+        },
+        "TGO": {
+          "year": 2024,
+          "value": 49.1964794843188
+        },
+        "TUN": {
+          "year": 2024,
+          "value": 62.9616515704771
+        },
+        "TZA": {
+          "year": 2024,
+          "value": 39.8984479162694
+        },
+        "UGA": {
+          "year": 2024,
+          "value": 43.1413581135321
+        },
+        "ZAF": {
+          "year": 2024,
+          "value": 63.7335343464735
+        },
+        "ZMB": {
+          "year": 2024,
+          "value": 57.1882934058153
+        },
+        "ZWE": {
+          "year": 2024,
+          "value": 50.6052962081473
+        }
+      }
+    },
+    "elec": {
+      "code": "EG.ELC.ACCS.ZS",
+      "source": "https://api.worldbank.org/v2/country/DZA;EGY;MAR;TUN;LBY;MRT;MLI;NER;TCD;SDN;SSD;SEN;GMB;GNB;GIN;SLE;LBR;CIV;GHA;TGO;BEN;BFA;NGA;CPV;CMR;CAF;GNQ;GAB;COG;COD;STP;AGO;ETH;ERI;DJI;SOM;KEN;UGA;RWA;BDI;TZA;ZMB;MWI;MOZ;ZWE;NAM;BWA;ZAF;LSO;SWZ;MDG;MUS;COM;SYC/indicator/EG.ELC.ACCS.ZS?date=2022:2024&format=json&per_page=500",
+      "values": {
+        "AGO": {
+          "year": 2024,
+          "value": 55.5
+        },
+        "BDI": {
+          "year": 2024,
+          "value": 20.1
+        },
+        "BEN": {
+          "year": 2024,
+          "value": 59
+        },
+        "BFA": {
+          "year": 2024,
+          "value": 34
+        },
+        "BWA": {
+          "year": 2024,
+          "value": 80.2
+        },
+        "CAF": {
+          "year": 2024,
+          "value": 18.2
+        },
+        "CIV": {
+          "year": 2024,
+          "value": 72.9
+        },
+        "CMR": {
+          "year": 2024,
+          "value": 72
+        },
+        "COD": {
+          "year": 2024,
+          "value": 22.5
+        },
+        "COG": {
+          "year": 2024,
+          "value": 53
+        },
+        "COM": {
+          "year": 2024,
+          "value": 91.7
+        },
+        "CPV": {
+          "year": 2024,
+          "value": 98.4
+        },
+        "DJI": {
+          "year": 2024,
+          "value": 69.2
+        },
+        "DZA": {
+          "year": 2024,
+          "value": 100
+        },
+        "EGY": {
+          "year": 2024,
+          "value": 100
+        },
+        "ERI": {
+          "year": 2024,
+          "value": 55.3
+        },
+        "ETH": {
+          "year": 2024,
+          "value": 56.6
+        },
+        "GAB": {
+          "year": 2024,
+          "value": 95.1
+        },
+        "GHA": {
+          "year": 2024,
+          "value": 91.9
+        },
+        "GIN": {
+          "year": 2024,
+          "value": 53.8
+        },
+        "GMB": {
+          "year": 2024,
+          "value": 69
+        },
+        "GNB": {
+          "year": 2024,
+          "value": 43.7
+        },
+        "GNQ": {
+          "year": 2024,
+          "value": 65.1
+        },
+        "KEN": {
+          "year": 2024,
+          "value": 77
+        },
+        "LBR": {
+          "year": 2024,
+          "value": 34.9
+        },
+        "LBY": {
+          "year": 2024,
+          "value": 77.4
+        },
+        "LSO": {
+          "year": 2024,
+          "value": 60.6
+        },
+        "MAR": {
+          "year": 2024,
+          "value": 100
+        },
+        "MDG": {
+          "year": 2024,
+          "value": 42.5
+        },
+        "MLI": {
+          "year": 2024,
+          "value": 49.5
+        },
+        "MOZ": {
+          "year": 2024,
+          "value": 36.9
+        },
+        "MRT": {
+          "year": 2024,
+          "value": 52.2
+        },
+        "MUS": {
+          "year": 2024,
+          "value": 100
+        },
+        "MWI": {
+          "year": 2024,
+          "value": 15.6
+        },
+        "NAM": {
+          "year": 2024,
+          "value": 59.3
+        },
+        "NER": {
+          "year": 2024,
+          "value": 21.3
+        },
+        "NGA": {
+          "year": 2024,
+          "value": 62.5
+        },
+        "RWA": {
+          "year": 2024,
+          "value": 72
+        },
+        "SDN": {
+          "year": 2024,
+          "value": 66
+        },
+        "SEN": {
+          "year": 2024,
+          "value": 82.9
+        },
+        "SLE": {
+          "year": 2024,
+          "value": 39.2
+        },
+        "SOM": {
+          "year": 2024,
+          "value": 54.4
+        },
+        "SSD": {
+          "year": 2024,
+          "value": 5.4
+        },
+        "STP": {
+          "year": 2024,
+          "value": 77.7
+        },
+        "SWZ": {
+          "year": 2024,
+          "value": 89.3
+        },
+        "SYC": {
+          "year": 2024,
+          "value": 100
+        },
+        "TCD": {
+          "year": 2024,
+          "value": 13.4
+        },
+        "TGO": {
+          "year": 2024,
+          "value": 61.1
+        },
+        "TUN": {
+          "year": 2024,
+          "value": 100
+        },
+        "TZA": {
+          "year": 2024,
+          "value": 52.4
+        },
+        "UGA": {
+          "year": 2024,
+          "value": 55.3
+        },
+        "ZAF": {
+          "year": 2024,
+          "value": 90.2
+        },
+        "ZMB": {
+          "year": 2024,
+          "value": 53.6
+        },
+        "ZWE": {
+          "year": 2024,
+          "value": 62
+        }
+      }
+    },
+    "arable": {
+      "code": "AG.LND.ARBL.ZS",
+      "source": "https://api.worldbank.org/v2/country/DZA;EGY;MAR;TUN;LBY;MRT;MLI;NER;TCD;SDN;SSD;SEN;GMB;GNB;GIN;SLE;LBR;CIV;GHA;TGO;BEN;BFA;NGA;CPV;CMR;CAF;GNQ;GAB;COG;COD;STP;AGO;ETH;ERI;DJI;SOM;KEN;UGA;RWA;BDI;TZA;ZMB;MWI;MOZ;ZWE;NAM;BWA;ZAF;LSO;SWZ;MDG;MUS;COM;SYC/indicator/AG.LND.ARBL.ZS?date=2022:2024&format=json&per_page=500",
+      "values": {
+        "AGO": {
+          "year": 2024,
+          "value": 3.66351167081094
+        },
+        "BDI": {
+          "year": 2024,
+          "value": 43.6577102803738
+        },
+        "BEN": {
+          "year": 2024,
+          "value": 32.3363781482795
+        },
+        "BFA": {
+          "year": 2024,
+          "value": 28.9012792397661
+        },
+        "BWA": {
+          "year": 2024,
+          "value": 0.458772254865633
+        },
+        "CAF": {
+          "year": 2024,
+          "value": 2.88933834151979
+        },
+        "CIV": {
+          "year": 2024,
+          "value": 15.6606289308176
+        },
+        "CMR": {
+          "year": 2024,
+          "value": 13.1158638488714
+        },
+        "COD": {
+          "year": 2024,
+          "value": 7.2850885512009
+        },
+        "COG": {
+          "year": 2024,
+          "value": 1.61054172767204
+        },
+        "COM": {
+          "year": 2024,
+          "value": 29.6036797347168
+        },
+        "CPV": {
+          "year": 2024,
+          "value": 17.9727047146402
+        },
+        "DJI": {
+          "year": 2024,
+          "value": 0.156039689387403
+        },
+        "DZA": {
+          "year": 2024,
+          "value": 3.16197401899452
+        },
+        "EGY": {
+          "year": 2024,
+          "value": 3.28896478979356
+        },
+        "ERI": {
+          "year": 2024,
+          "value": 5.71192052980132
+        },
+        "ETH": {
+          "year": 2024,
+          "value": 14.6149731743459
+        },
+        "GAB": {
+          "year": 2024,
+          "value": 1.26130321729344
+        },
+        "GHA": {
+          "year": 2024,
+          "value": 20.6998545265961
+        },
+        "GIN": {
+          "year": 2024,
+          "value": 24.7049487221227
+        },
+        "GMB": {
+          "year": 2024,
+          "value": 58.102766798419
+        },
+        "GNB": {
+          "year": 2024,
+          "value": 16.1219772403983
+        },
+        "GNQ": {
+          "year": 2024,
+          "value": 1.88938202948149
+        },
+        "KEN": {
+          "year": 2024,
+          "value": 11.5132901804159
+        },
+        "LBR": {
+          "year": 2024,
+          "value": 5.19102990033223
+        },
+        "LBY": {
+          "year": 2024,
+          "value": 0.977528217602328
+        },
+        "LSO": {
+          "year": 2024,
+          "value": 19.0052700922266
+        },
+        "MAR": {
+          "year": 2024,
+          "value": 15.836029576518
+        },
+        "MDG": {
+          "year": 2024,
+          "value": 5.15641113784806
+        },
+        "MLI": {
+          "year": 2024,
+          "value": 5.49713921602373
+        },
+        "MOZ": {
+          "year": 2024,
+          "value": 10.5286248378646
+        },
+        "MRT": {
+          "year": 2024,
+          "value": 0.436596487823809
+        },
+        "MUS": {
+          "year": 2024,
+          "value": 35.31
+        },
+        "MWI": {
+          "year": 2024,
+          "value": 42.4268137462877
+        },
+        "NAM": {
+          "year": 2024,
+          "value": 0.96987695708681
+        },
+        "NER": {
+          "year": 2024,
+          "value": 13.9916396936923
+        },
+        "NGA": {
+          "year": 2024,
+          "value": 40.8270254839312
+        },
+        "RWA": {
+          "year": 2024,
+          "value": 48.917164794259
+        },
+        "SDN": {
+          "year": 2024,
+          "value": 11.2392933618844
+        },
+        "SEN": {
+          "year": 2024,
+          "value": 19.893003687737
+        },
+        "SLE": {
+          "year": 2024,
+          "value": 21.9451371571072
+        },
+        "SOM": {
+          "year": 2024,
+          "value": 1.75343513884018
+        },
+        "SSD": {
+          "year": 2024,
+          "value": 3.789502001804
+        },
+        "STP": {
+          "year": 2024,
+          "value": 4.16666666666667
+        },
+        "SWZ": {
+          "year": 2024,
+          "value": 10.2906976744186
+        },
+        "SYC": {
+          "year": 2024,
+          "value": 0.328227571115974
+        },
+        "TCD": {
+          "year": 2024,
+          "value": 4.20902160101652
+        },
+        "TGO": {
+          "year": 2024,
+          "value": 48.7221915793344
+        },
+        "TUN": {
+          "year": 2024,
+          "value": 17.8437178166838
+        },
+        "TZA": {
+          "year": 2024,
+          "value": 15.4997737556561
+        },
+        "UGA": {
+          "year": 2024,
+          "value": 43.6431278675444
+        },
+        "ZAF": {
+          "year": 2024,
+          "value": 9.89209374407505
+        },
+        "ZMB": {
+          "year": 2024,
+          "value": 5.11171794078478
+        },
+        "ZWE": {
+          "year": 2024,
+          "value": 10.3926845030374
+        }
+      }
+    },
+    "oil": {
+      "code": "NY.GDP.PETR.RT.ZS",
+      "source": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PETR.RT.ZS?date=2021&format=json&per_page=500",
+      "values": {
+        "DZA": {
+          "year": 2021,
+          "value": 14.4615654623053
+        },
+        "AGO": {
+          "year": 2021,
+          "value": 28.2744398825844
+        },
+        "BEN": {
+          "year": 2021,
+          "value": 0
+        },
+        "BWA": {
+          "year": 2021,
+          "value": 0
+        },
+        "BFA": {
+          "year": 2021,
+          "value": 0
+        },
+        "BDI": {
+          "year": 2021,
+          "value": 0
+        },
+        "CPV": {
+          "year": 2021,
+          "value": 0
+        },
+        "CMR": {
+          "year": 2021,
+          "value": 2.36159953238547
+        },
+        "CAF": {
+          "year": 2021,
+          "value": 0
+        },
+        "TCD": {
+          "year": 2021,
+          "value": 16.7515661611417
+        },
+        "COM": {
+          "year": 2021,
+          "value": 0
+        },
+        "COD": {
+          "year": 2021,
+          "value": 0.649836903019219
+        },
+        "COG": {
+          "year": 2021,
+          "value": 34.3828809069635
+        },
+        "CIV": {
+          "year": 2021,
+          "value": 0.70017290136454
+        },
+        "DJI": {
+          "year": 2021,
+          "value": 0
+        },
+        "EGY": {
+          "year": 2021,
+          "value": 2.98581458250197
+        },
+        "GNQ": {
+          "year": 2021,
+          "value": 14.9400221325798
+        },
+        "SWZ": {
+          "year": 2021,
+          "value": 0
+        },
+        "ETH": {
+          "year": 2021,
+          "value": 0
+        },
+        "GAB": {
+          "year": 2021,
+          "value": 15.5565091491463
+        },
+        "GMB": {
+          "year": 2021,
+          "value": 0
+        },
+        "GHA": {
+          "year": 2021,
+          "value": 4.05501917796431
+        },
+        "GIN": {
+          "year": 2021,
+          "value": 0
+        },
+        "GNB": {
+          "year": 2021,
+          "value": 0
+        },
+        "KEN": {
+          "year": 2021,
+          "value": 0
+        },
+        "LSO": {
+          "year": 2021,
+          "value": 0
+        },
+        "LBR": {
+          "year": 2021,
+          "value": 0
+        },
+        "LBY": {
+          "year": 2021,
+          "value": 56.3779371892049
+        },
+        "MDG": {
+          "year": 2021,
+          "value": 0.0838298700394072
+        },
+        "MWI": {
+          "year": 2021,
+          "value": 0
+        },
+        "MLI": {
+          "year": 2021,
+          "value": 0
+        },
+        "MRT": {
+          "year": 2021,
+          "value": 0
+        },
+        "MUS": {
+          "year": 2021,
+          "value": 0
+        },
+        "MAR": {
+          "year": 2021,
+          "value": 0.00101118511153249
+        },
+        "MOZ": {
+          "year": 2021,
+          "value": 0.0793125662089328
+        },
+        "NAM": {
+          "year": 2021,
+          "value": 0
+        },
+        "NER": {
+          "year": 2021,
+          "value": 0.622678205533793
+        },
+        "NGA": {
+          "year": 2021,
+          "value": 6.24674969005013
+        },
+        "RWA": {
+          "year": 2021,
+          "value": 0
+        },
+        "STP": {
+          "year": 2021,
+          "value": 0
+        },
+        "SEN": {
+          "year": 2021,
+          "value": 0
+        },
+        "SYC": {
+          "year": 2021,
+          "value": 0
+        },
+        "SLE": {
+          "year": 2021,
+          "value": 0
+        },
+        "SOM": {
+          "year": 2021,
+          "value": 0
+        },
+        "ZAF": {
+          "year": 2021,
+          "value": 0.395954206545834
+        },
+        "SDN": {
+          "year": 2021,
+          "value": 3.30226845710475
+        },
+        "TZA": {
+          "year": 2021,
+          "value": 0
+        },
+        "TGO": {
+          "year": 2021,
+          "value": 0
+        },
+        "TUN": {
+          "year": 2021,
+          "value": 1.5489621013289
+        },
+        "UGA": {
+          "year": 2021,
+          "value": 0
+        },
+        "ZMB": {
+          "year": 2021,
+          "value": 0
+        },
+        "ZWE": {
+          "year": 2021,
+          "value": 0.0477688089316108
+        }
+      }
+    },
+    "minerals": {
+      "code": "NY.GDP.MINR.RT.ZS",
+      "source": "https://api.worldbank.org/v2/country/DZA;EGY;MAR;TUN;LBY;MRT;MLI;NER;TCD;SDN;SSD;SEN;GMB;GNB;GIN;SLE;LBR;CIV;GHA;TGO;BEN;BFA;NGA;CPV;CMR;CAF;GNQ;GAB;COG;COD;STP;AGO;ETH;ERI;DJI;SOM;KEN;UGA;RWA;BDI;TZA;ZMB;MWI;MOZ;ZWE;NAM;BWA;ZAF;LSO;SWZ;MDG;MUS;COM;SYC/indicator/NY.GDP.MINR.RT.ZS?date=2019:2021&format=json&per_page=500",
+      "values": {
+        "AGO": {
+          "year": 2021,
+          "value": 0
+        },
+        "BDI": {
+          "year": 2021,
+          "value": 0
+        },
+        "BEN": {
+          "year": 2021,
+          "value": 0
+        },
+        "BFA": {
+          "year": 2021,
+          "value": 15.4526004842572
+        },
+        "BWA": {
+          "year": 2021,
+          "value": 0.242401015769655
+        },
+        "CAF": {
+          "year": 2021,
+          "value": 0.76804803651011
+        },
+        "CIV": {
+          "year": 2021,
+          "value": 2.50107699952363
+        },
+        "CMR": {
+          "year": 2021,
+          "value": 0
+        },
+        "COD": {
+          "year": 2021,
+          "value": 28.8127978039482
+        },
+        "COG": {
+          "year": 2021,
+          "value": 0
+        },
+        "COM": {
+          "year": 2021,
+          "value": 0
+        },
+        "CPV": {
+          "year": 2021,
+          "value": 0
+        },
+        "DJI": {
+          "year": 2021,
+          "value": 0
+        },
+        "DZA": {
+          "year": 2021,
+          "value": 0.00378676836519861
+        },
+        "EGY": {
+          "year": 2021,
+          "value": 0
+        },
+        "ETH": {
+          "year": 2021,
+          "value": 0.264587228725472
+        },
+        "GAB": {
+          "year": 2021,
+          "value": 0.0225266342101698
+        },
+        "GHA": {
+          "year": 2021,
+          "value": 5.165049712175
+        },
+        "GIN": {
+          "year": 2021,
+          "value": 0
+        },
+        "GMB": {
+          "year": 2021,
+          "value": 0
+        },
+        "GNB": {
+          "year": 2021,
+          "value": 0
+        },
+        "GNQ": {
+          "year": 2021,
+          "value": 0
+        },
+        "KEN": {
+          "year": 2021,
+          "value": 0.00566243092389293
+        },
+        "LBR": {
+          "year": 2021,
+          "value": 5.43515850046016
+        },
+        "LBY": {
+          "year": 2021,
+          "value": 0
+        },
+        "LSO": {
+          "year": 2021,
+          "value": 0
+        },
+        "MAR": {
+          "year": 2021,
+          "value": 0.265907979887688
+        },
+        "MDG": {
+          "year": 2021,
+          "value": 0
+        },
+        "MLI": {
+          "year": 2021,
+          "value": 16.1833154644134
+        },
+        "MOZ": {
+          "year": 2021,
+          "value": 0.140484013033913
+        },
+        "MRT": {
+          "year": 2021,
+          "value": 9.58503577077492
+        },
+        "MUS": {
+          "year": 2021,
+          "value": 0
+        },
+        "MWI": {
+          "year": 2021,
+          "value": 0.00564591527235387
+        },
+        "NAM": {
+          "year": 2021,
+          "value": 3.16791637362429
+        },
+        "NER": {
+          "year": 2021,
+          "value": 0.830100168425339
+        },
+        "NGA": {
+          "year": 2021,
+          "value": 0.00800831809870735
+        },
+        "RWA": {
+          "year": 2021,
+          "value": 0
+        },
+        "SDN": {
+          "year": 2021,
+          "value": 6.63404867647466
+        },
+        "SEN": {
+          "year": 2021,
+          "value": 2.89566328207721
+        },
+        "SLE": {
+          "year": 2021,
+          "value": 0.212781118346023
+        },
+        "SOM": {
+          "year": 2021,
+          "value": 0
+        },
+        "STP": {
+          "year": 2021,
+          "value": 0
+        },
+        "SWZ": {
+          "year": 2021,
+          "value": 0
+        },
+        "SYC": {
+          "year": 2021,
+          "value": 0
+        },
+        "TCD": {
+          "year": 2021,
+          "value": 0
+        },
+        "TGO": {
+          "year": 2021,
+          "value": 4.880592026997
+        },
+        "TUN": {
+          "year": 2021,
+          "value": 0
+        },
+        "TZA": {
+          "year": 2021,
+          "value": 4.02780413757632
+        },
+        "UGA": {
+          "year": 2021,
+          "value": 0
+        },
+        "ZAF": {
+          "year": 2021,
+          "value": 3.83186872976266
+        },
+        "ZMB": {
+          "year": 2021,
+          "value": 28.2490949914965
+        },
+        "ZWE": {
+          "year": 2021,
+          "value": 4.24065959200093
+        }
+      }
+    },
+    "exports": {
+      "code": "NE.EXP.GNFS.ZS",
+      "source": "https://api.worldbank.org/v2/country/DZA;EGY;MAR;TUN;LBY;MRT;MLI;NER;TCD;SDN;SSD;SEN;GMB;GNB;GIN;SLE;LBR;CIV;GHA;TGO;BEN;BFA;NGA;CPV;CMR;CAF;GNQ;GAB;COG;COD;STP;AGO;ETH;ERI;DJI;SOM;KEN;UGA;RWA;BDI;TZA;ZMB;MWI;MOZ;ZWE;NAM;BWA;ZAF;LSO;SWZ;MDG;MUS;COM;SYC/indicator/NE.EXP.GNFS.ZS?date=2022:2024&format=json&per_page=500",
+      "values": {
+        "AGO": {
+          "year": 2024,
+          "value": 30.8795219046351
+        },
+        "BEN": {
+          "year": 2024,
+          "value": 24.1975230132116
+        },
+        "BFA": {
+          "year": 2024,
+          "value": 28.56446679662
+        },
+        "BWA": {
+          "year": 2024,
+          "value": 27.0767041570041
+        },
+        "CAF": {
+          "year": 2024,
+          "value": 12.1767636133975
+        },
+        "CIV": {
+          "year": 2024,
+          "value": 26.028011108531
+        },
+        "CMR": {
+          "year": 2024,
+          "value": 15.6732536622499
+        },
+        "COD": {
+          "year": 2024,
+          "value": 45.0966805252899
+        },
+        "COG": {
+          "year": 2024,
+          "value": 52.7796430530581
+        },
+        "COM": {
+          "year": 2024,
+          "value": 9.86583402314745
+        },
+        "CPV": {
+          "year": 2024,
+          "value": 42.6792709353695
+        },
+        "DJI": {
+          "year": 2024,
+          "value": 126.415285954332
+        },
+        "DZA": {
+          "year": 2024,
+          "value": 19.8523800653814
+        },
+        "EGY": {
+          "year": 2024,
+          "value": 16.3762422101126
+        },
+        "ETH": {
+          "year": 2024,
+          "value": 5.53927082166415
+        },
+        "GAB": {
+          "year": 2024,
+          "value": 55.9082731191987
+        },
+        "GHA": {
+          "year": 2024,
+          "value": 36.1627381896785
+        },
+        "GIN": {
+          "year": 2024,
+          "value": 30.2707127956054
+        },
+        "GMB": {
+          "year": 2024,
+          "value": 8.88537878580454
+        },
+        "GNB": {
+          "year": 2024,
+          "value": 12.7098975214246
+        },
+        "GNQ": {
+          "year": 2024,
+          "value": 44.9766162904941
+        },
+        "KEN": {
+          "year": 2024,
+          "value": 16.8549548908518
+        },
+        "LBY": {
+          "year": 2024,
+          "value": 70.2978319341089
+        },
+        "LSO": {
+          "year": 2024,
+          "value": 41.9803438124841
+        },
+        "MAR": {
+          "year": 2024,
+          "value": 41.6364367208834
+        },
+        "MDG": {
+          "year": 2024,
+          "value": 24.0079179466347
+        },
+        "MLI": {
+          "year": 2024,
+          "value": 22.4032034528623
+        },
+        "MOZ": {
+          "year": 2024,
+          "value": 41.7141833780372
+        },
+        "MRT": {
+          "year": 2024,
+          "value": 39.5592473190097
+        },
+        "MUS": {
+          "year": 2024,
+          "value": 66.0827253180599
+        },
+        "MWI": {
+          "year": 2024,
+          "value": 13.1293021541266
+        },
+        "NAM": {
+          "year": 2024,
+          "value": 41.0651913109961
+        },
+        "NER": {
+          "year": 2024,
+          "value": 8.99782940205197
+        },
+        "RWA": {
+          "year": 2024,
+          "value": 28.4212300769621
+        },
+        "SDN": {
+          "year": 2024,
+          "value": 0.720930190156301
+        },
+        "SEN": {
+          "year": 2024,
+          "value": 23.4111918084879
+        },
+        "SLE": {
+          "year": 2024,
+          "value": 17.2656483673859
+        },
+        "SOM": {
+          "year": 2024,
+          "value": 20.5053449951409
+        },
+        "STP": {
+          "year": 2024,
+          "value": 15.5622080265962
+        },
+        "SWZ": {
+          "year": 2024,
+          "value": 52.6863733409636
+        },
+        "SYC": {
+          "year": 2024,
+          "value": 80.5778845619345
+        },
+        "TCD": {
+          "year": 2024,
+          "value": 28.0565989246022
+        },
+        "TGO": {
+          "year": 2024,
+          "value": 24.7902435818768
+        },
+        "TUN": {
+          "year": 2024,
+          "value": 49.9675013309128
+        },
+        "TZA": {
+          "year": 2024,
+          "value": 18.8938551345957
+        },
+        "UGA": {
+          "year": 2024,
+          "value": 16.7575931152554
+        },
+        "ZAF": {
+          "year": 2024,
+          "value": 30.449532526126
+        },
+        "ZMB": {
+          "year": 2024,
+          "value": 34.9818727491304
+        },
+        "ZWE": {
+          "year": 2024,
+          "value": 18.0488418870684
+        }
+      }
+    },
+    "manuf": {
+      "code": "NV.IND.MANF.ZS",
+      "source": "https://api.worldbank.org/v2/country/DZA;EGY;MAR;TUN;LBY;MRT;MLI;NER;TCD;SDN;SSD;SEN;GMB;GNB;GIN;SLE;LBR;CIV;GHA;TGO;BEN;BFA;NGA;CPV;CMR;CAF;GNQ;GAB;COG;COD;STP;AGO;ETH;ERI;DJI;SOM;KEN;UGA;RWA;BDI;TZA;ZMB;MWI;MOZ;ZWE;NAM;BWA;ZAF;LSO;SWZ;MDG;MUS;COM;SYC/indicator/NV.IND.MANF.ZS?date=2022:2024&format=json&per_page=500",
+      "values": {
+        "AGO": {
+          "year": 2024,
+          "value": 6.57616259794857
+        },
+        "BDI": {
+          "year": 2024,
+          "value": 12.2265235089878
+        },
+        "BEN": {
+          "year": 2024,
+          "value": 9.1730489492207
+        },
+        "BFA": {
+          "year": 2024,
+          "value": 9.49879234134125
+        },
+        "BWA": {
+          "year": 2024,
+          "value": 5.5799170251968
+        },
+        "CIV": {
+          "year": 2024,
+          "value": 12.918437529424
+        },
+        "CMR": {
+          "year": 2024,
+          "value": 12.880227254442
+        },
+        "COD": {
+          "year": 2024,
+          "value": 8.66152179074941
+        },
+        "COM": {
+          "year": 2024,
+          "value": 8.58519009257053
+        },
+        "CPV": {
+          "year": 2024,
+          "value": 5.16025422926084
+        },
+        "DJI": {
+          "year": 2024,
+          "value": 5.28432101577855
+        },
+        "DZA": {
+          "year": 2024,
+          "value": 9.45462250569716
+        },
+        "EGY": {
+          "year": 2024,
+          "value": 13.8934615296088
+        },
+        "ETH": {
+          "year": 2024,
+          "value": 4.39391406328772
+        },
+        "GAB": {
+          "year": 2024,
+          "value": 17.1836383577
+        },
+        "GHA": {
+          "year": 2024,
+          "value": 10.5715045949358
+        },
+        "GIN": {
+          "year": 2024,
+          "value": 9.60780447056359
+        },
+        "GMB": {
+          "year": 2024,
+          "value": 1.35897566513803
+        },
+        "GNB": {
+          "year": 2024,
+          "value": 9.10130580468308
+        },
+        "GNQ": {
+          "year": 2024,
+          "value": 25.8098188120152
+        },
+        "KEN": {
+          "year": 2024,
+          "value": 7.29301063096746
+        },
+        "LSO": {
+          "year": 2024,
+          "value": 12.0679991461933
+        },
+        "MAR": {
+          "year": 2024,
+          "value": 15.2707626617382
+        },
+        "MDG": {
+          "year": 2024,
+          "value": 13.1203166063729
+        },
+        "MLI": {
+          "year": 2024,
+          "value": 7.26036683464125
+        },
+        "MOZ": {
+          "year": 2024,
+          "value": 6.58343771236433
+        },
+        "MRT": {
+          "year": 2024,
+          "value": 6.19025355520218
+        },
+        "MUS": {
+          "year": 2024,
+          "value": 10.1447475013116
+        },
+        "MWI": {
+          "year": 2024,
+          "value": 10.9847672985905
+        },
+        "NAM": {
+          "year": 2024,
+          "value": 10.2895381398585
+        },
+        "NER": {
+          "year": 2024,
+          "value": 6.98726571949007
+        },
+        "NGA": {
+          "year": 2024,
+          "value": 8.65727818023026
+        },
+        "RWA": {
+          "year": 2024,
+          "value": 8.12432309976712
+        },
+        "SEN": {
+          "year": 2024,
+          "value": 11.4921001538476
+        },
+        "SLE": {
+          "year": 2024,
+          "value": 6.95777965373964
+        },
+        "STP": {
+          "year": 2024,
+          "value": 0.637185275766883
+        },
+        "SWZ": {
+          "year": 2024,
+          "value": 28.348337111791
+        },
+        "SYC": {
+          "year": 2024,
+          "value": 5.05727278342238
+        },
+        "TCD": {
+          "year": 2024,
+          "value": 7.72028695543505
+        },
+        "TGO": {
+          "year": 2024,
+          "value": 11.4183866369158
+        },
+        "TUN": {
+          "year": 2024,
+          "value": 14.5668481045362
+        },
+        "TZA": {
+          "year": 2024,
+          "value": 6.79534209226785
+        },
+        "UGA": {
+          "year": 2024,
+          "value": 15.1091911678522
+        },
+        "ZAF": {
+          "year": 2024,
+          "value": 11.9792579182851
+        },
+        "ZMB": {
+          "year": 2024,
+          "value": 9.04858570665344
+        },
+        "ZWE": {
+          "year": 2024,
+          "value": 15.5645508580993
+        }
+      }
+    },
+    "renew": {
+      "code": "EG.FEC.RNEW.ZS",
+      "source": "https://api.worldbank.org/v2/country/DZA;EGY;MAR;TUN;LBY;MRT;MLI;NER;TCD;SDN;SSD;SEN;GMB;GNB;GIN;SLE;LBR;CIV;GHA;TGO;BEN;BFA;NGA;CPV;CMR;CAF;GNQ;GAB;COG;COD;STP;AGO;ETH;ERI;DJI;SOM;KEN;UGA;RWA;BDI;TZA;ZMB;MWI;MOZ;ZWE;NAM;BWA;ZAF;LSO;SWZ;MDG;MUS;COM;SYC/indicator/EG.FEC.RNEW.ZS?date=2022:2024&format=json&per_page=500",
+      "values": {
+        "BDI": {
+          "year": 2022,
+          "value": 83
+        },
+        "BFA": {
+          "year": 2022,
+          "value": 71.4
+        },
+        "CAF": {
+          "year": 2022,
+          "value": 90.9
+        },
+        "COM": {
+          "year": 2022,
+          "value": 39.3
+        },
+        "CPV": {
+          "year": 2022,
+          "value": 21.8
+        },
+        "DJI": {
+          "year": 2022,
+          "value": 26.9
+        },
+        "GIN": {
+          "year": 2022,
+          "value": 66.6
+        },
+        "GMB": {
+          "year": 2022,
+          "value": 47.7
+        },
+        "GNB": {
+          "year": 2022,
+          "value": 87.4
+        },
+        "GNQ": {
+          "year": 2022,
+          "value": 4.2
+        },
+        "LBR": {
+          "year": 2022,
+          "value": 92.8
+        },
+        "LSO": {
+          "year": 2022,
+          "value": 34.9
+        },
+        "MDG": {
+          "year": 2022,
+          "value": 83.1
+        },
+        "MLI": {
+          "year": 2022,
+          "value": 71.1
+        },
+        "MRT": {
+          "year": 2022,
+          "value": 19.6
+        },
+        "MWI": {
+          "year": 2022,
+          "value": 62.9
+        },
+        "RWA": {
+          "year": 2022,
+          "value": 79.9
+        },
+        "SLE": {
+          "year": 2022,
+          "value": 71.6
+        },
+        "SOM": {
+          "year": 2022,
+          "value": 95.4
+        },
+        "STP": {
+          "year": 2022,
+          "value": 42.5
+        },
+        "SWZ": {
+          "year": 2022,
+          "value": 64.7
+        },
+        "SYC": {
+          "year": 2022,
+          "value": 1.9
+        },
+        "TCD": {
+          "year": 2022,
+          "value": 70
+        },
+        "UGA": {
+          "year": 2022,
+          "value": 90.9
+        }
+      }
+    }
+  },
+  "notes": "Latest non-null 2022–2024, oil and mineral rents 2019–2021 (historical). World Bank WDI; date recorded individually."
+}

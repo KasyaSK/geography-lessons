@@ -1,0 +1,47 @@
+{
+  "brazil-fields": {
+    "source": "https://science.nasa.gov/earth/earth-observatory/agricultural-fields-and-flat-lands-brazil-91360/",
+    "original": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/91000/91360/iss052e016508.jpg?w=720&h=480&fit=clip",
+    "credit": "NASA/JSC, ISS052-E-16508, 19.07.2017",
+    "size": [
+      720,
+      480
+    ]
+  },
+  "brazil-soy": {
+    "source": "https://science.nasa.gov/earth/earth-observatory/soybeans-in-the-brazilian-cerrado-85364/",
+    "original": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/85000/85364/cerradosoy_tmo_2001_2013.jpg?w=720&h=720&fit=clip",
+    "credit": "NASA Earth Observatory / Jesse Allen, D. Morton, P. Noojipady; MODIS",
+    "size": [
+      700,
+      700
+    ]
+  },
+  "cerrado": {
+    "source": "https://science.nasa.gov/earth/earth-observatory/converting-savannahs-into-soybeans-92717/",
+    "original": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/92000/92717/cerradobrazil_amo_2018244.jpg?w=720&h=900&fit=clip",
+    "credit": "NASA Earth Observatory / Lauren Dauphin, MODIS Aqua, 01.09.2018",
+    "size": [
+      560,
+      700
+    ]
+  },
+  "amazon-change": {
+    "source": "https://science.nasa.gov/earth/earth-observatory/making-sense-of-amazon-deforestation-patterns-145888/",
+    "original": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/145000/145888/braziltypesofdeforestation_oli_2019.png?w=720&h=720&fit=clip",
+    "credit": "NASA Earth Observatory / Lauren Dauphin; Landsat USGS / MODIS",
+    "size": [
+      700,
+      700
+    ]
+  },
+  "bahia": {
+    "source": "https://science.nasa.gov/earth/earth-observatory/a-slice-of-iowa-in-brazil-87033/",
+    "original": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/87000/87033/brazil_ali_2015186.jpg?w=720&h=720&fit=clip",
+    "credit": "NASA Earth Observatory / Jesse Allen; EO-1 ALI, 05.07.2015",
+    "size": [
+      700,
+      700
+    ]
+  }
+}
